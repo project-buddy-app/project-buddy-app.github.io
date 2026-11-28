@@ -1,0 +1,1514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d1826">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Guitar Buddy">
+<link rel="manifest" href="guitar-buddy-manifest.webmanifest">
+<link rel="apple-touch-icon" href="guitar-buddy-icon-512.png">
+<link rel="icon" href="guitar-buddy-icon-192.png">
+<title>Guitar Buddy</title>
+<style>
+:root{
+  --bg:#0d1826; --panel:#16283d; --panel2:#223c59; --line:#365a80;
+  --ink:#eaf3ff; --muted:#8fb8dd; --amber:#f2b705; --amber2:#ffd23f;
+  --green:#7bc47f; --red:#e4572e; --blue:#5aa9e6;
+  --wood:#4a2c14; --wood2:#5d3a1a; --fretwire:#c8c2b4;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Geneva,Tahoma,sans-serif;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+button{min-height:44px;min-width:44px;cursor:pointer;font-family:inherit}
+a{min-height:44px;display:inline-flex;align-items:center}
+
+/* Header */
+header{display:flex;align-items:center;gap:10px;padding:6px 12px;background:var(--panel);border-bottom:2px solid var(--line);flex:0 0 auto;flex-wrap:wrap}
+header .song{font-size:15px;font-weight:bold;letter-spacing:.2px}
+header .song small{display:block;font-weight:normal;color:var(--muted);font-size:11px}
+header .spacer{flex:1}
+.pill{font-size:11px;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted)}
+#statusLine{font-size:12px;color:var(--amber2)}
+
+/* Fretboard */
+#boardWrap{flex:1 1 auto;display:flex;flex-direction:column;padding:8px 10px 4px;min-height:0}
+#nowLine{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;padding:0 2px 6px}
+#nowNote{font-size:20px;font-weight:bold;color:var(--amber2)}
+#nextLine{font-size:13px;color:var(--muted)}
+#boardBox{flex:1;min-height:60px;background:var(--wood);border:3px solid #2a1808;border-radius:10px;position:relative;overflow:hidden}
+svg#neck{width:100%;height:100%;display:block;pointer-events:none}
+#tabStrip{flex:0 0 auto;margin-top:6px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-family:"Courier New",monospace;font-size:13px;white-space:nowrap;overflow:hidden;color:var(--muted)}
+#tabStrip b{color:var(--amber2)}
+
+/* Transport */
+#transport{flex:0 0 auto;position:relative;background:var(--panel);border-top:2px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+#progRow{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+#progTime{font-size:12px;color:var(--muted);min-width:86px;text-align:center;font-variant-numeric:tabular-nums}
+input[type=range]{flex:1;accent-color:var(--amber);height:36px}
+.ctrlRow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;justify-content:center}
+.btn{background:var(--panel2);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14px;font-weight:bold}
+.btn:active{transform:scale(.97)}
+#playBtn{background:var(--amber);border-color:#8a5c00;color:#1c1200;font-size:19px;padding:8px 26px;border-radius:12px;min-width:132px}
+.btn.small{font-size:12px;padding:6px 10px}
+.seg{display:flex;border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{background:var(--panel2);color:var(--muted);border:0;padding:8px 12px;font-size:13px;font-weight:bold}
+.seg button.on{background:var(--amber);color:#1c1200}
+.grp{display:flex;flex-direction:column;gap:2px;align-items:center}
+.grp>span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.switchRow{display:flex;align-items:center;gap:8px;background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:4px 10px}
+.switchRow .lab{font-size:12px;font-weight:bold}
+.tgl{width:56px;height:32px;border-radius:999px;background:#4a3a24;border:2px solid var(--line);position:relative;padding:0;min-width:56px;min-height:32px}
+.tgl::after{content:"";position:absolute;top:2px;left:3px;width:24px;height:24px;border-radius:50%;background:#c9b896;transition:left .15s,background .15s}
+.tgl[aria-checked="true"]{background:#7a5200}
+.tgl[aria-checked="true"]::after{left:25px;background:var(--amber2)}
+#tempoVal{font-size:13px;color:var(--amber2);font-weight:bold;min-width:74px;text-align:center}
+#tempoSlider{width:110px;flex:0 0 auto}
+
+/* Mixer + library row */
+#lowerRow{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;justify-content:center;align-items:stretch}
+.mix{display:flex;gap:6px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:4px 8px}
+.mix .mlab{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-right:2px}
+.mix button{border:2px solid var(--line);background:var(--panel);color:var(--muted);border-radius:8px;font-size:13px;font-weight:bold;padding:6px 10px;min-height:40px}
+.mix button.on{color:#14100c;background:var(--amber);border-color:#8a5c00}
+.mix button[data-track="guitar"].on{background:var(--amber);border-color:#8a5c00}
+.mix button[data-track="bass"].on{background:var(--blue);border-color:#2c5f8a}
+.mix button[data-track="drums"].on{background:var(--green);border-color:#356b38}
+.mix button[data-track="rhythm"].on{background:#d98cb3;border-color:#8a4a6b}
+#ugLink{background:#e4572e;color:#fff;text-decoration:none;border-radius:10px;padding:8px 14px;font-weight:bold;font-size:14px;border:2px solid #8f3013}
+#loadBtn{background:var(--ink);color:#14100c;border-color:#8a7a5c}
+
+/* Tuner sheet */
+#tunerSheet{position:fixed;inset:0;background:rgba(10,7,4,.86);display:none;z-index:20;padding:12px;overflow:auto}
+#tunerSheet.open{display:block}
+#tunerCard{max-width:560px;margin:3vh auto;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:16px 18px;text-align:center}
+#tunerCard h2{margin:0 0 4px;font-size:19px}
+#tunerCard p.sub{margin:0 0 12px;color:var(--muted);font-size:13px}
+.strRow{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.strBtn{background:var(--panel2);color:var(--muted);border:2px solid var(--line);border-radius:10px;font-size:16px;font-weight:bold;padding:8px 13px;min-width:52px}
+.strBtn small{display:block;font-size:10px;font-weight:normal}
+.strBtn.on{background:var(--amber);color:#1c1200;border-color:#8a5c00}
+#tuneNote{font-size:56px;font-weight:bold;line-height:1;color:var(--ink);min-height:60px}
+#tuneHz{font-size:13px;color:var(--muted);min-height:18px}
+#tuneVerdict{font-size:21px;font-weight:bold;min-height:28px;margin:6px 0 10px}
+#tuneVerdict.low{color:var(--blue)} #tuneVerdict.high{color:var(--red)} #tuneVerdict.good{color:var(--green)}
+#gauge{position:relative;height:26px;background:var(--panel2);border:2px solid var(--line);border-radius:999px;margin:4px 8px 4px;overflow:hidden}
+#gauge .zone{position:absolute;top:0;bottom:0;left:44%;width:12%;background:var(--green);opacity:.5}
+#gauge .mid{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--ink)}
+#needle{position:absolute;top:2px;bottom:2px;width:8px;border-radius:4px;background:var(--amber2);left:calc(50% - 4px);transition:left .08s linear}
+.gLabels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:0 10px 12px}
+#micBtn{background:var(--amber);border:2px solid #8a5c00;color:#1c1200;border-radius:12px;font-size:17px;font-weight:bold;padding:10px 24px}
+#micBtn.listening{background:var(--red);border-color:#7c2410;color:#fff}
+#tuneMsg{font-size:13px;color:var(--amber2);min-height:18px;margin-top:8px;line-height:1.45}
+#rotateHint{display:none}
+@media (orientation:portrait) and (max-width:600px){
+  #rotateHint{display:block;flex:0 0 auto;background:#7a5200;color:#ffe9b0;font-size:12px;text-align:center;padding:4px 8px}
+}
+@media (prefers-reduced-motion:reduce){ #needle{transition:none} }
+
+/* Help sheet */
+#helpSheet{position:fixed;inset:0;background:rgba(10,7,4,.82);display:none;z-index:20;padding:14px;overflow:auto}
+#helpSheet.open{display:block}
+#helpCard{max-width:640px;margin:4vh auto;background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:18px 20px;line-height:1.55;font-size:14px}
+#helpCard h2{margin:0 0 8px;font-size:19px}
+#helpCard h3{margin:16px 0 4px;font-size:15px;color:var(--amber2)}
+#helpCard ol,#helpCard ul{margin:4px 0;padding-left:22px}
+#helpCard a{color:var(--amber2);min-height:0;display:inline}
+.kbd{background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-family:"Courier New",monospace}
+
+@media (max-height:480px) and (orientation:landscape){
+  header{padding:3px 10px}
+  #boardWrap{padding:4px 8px 2px}
+  #nowNote{font-size:16px}
+  #tabStrip{display:none}
+  #transport{padding:5px 8px}
+  .btn{padding:5px 10px}
+  #playBtn{padding:5px 18px;font-size:16px;min-width:108px}
+  .ctrlRow{gap:6px}
+  .seg button{padding:6px 8px}
+  #tempoSlider{width:78px}
+  .switchRow{padding:2px 8px}
+  #progRow{margin-bottom:4px}
+  #lowerRow{margin-top:5px}
+  .mix button{min-height:36px;padding:4px 8px}
+}
+@media (prefers-reduced-motion:reduce){ .tgl::after{transition:none} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="song">🎸 Crazy Train — Ozzy Osbourne
+    <small id="songSub">Main riff · teaching version · standard tuning E A D G B e</small>
+  </div>
+  <div class="spacer"></div>
+  <span id="statusLine" role="status"></span>
+  <span class="pill">Example song loaded</span>
+  <button class="btn small" id="helpBtn" type="button">? Help</button>
+</header>
+
+<div id="rotateHint">📱 Tip: turn your phone sideways — the neck gets wide and easy to follow.</div>
+
+<div id="boardWrap">
+  <div id="nowLine">
+    <span id="nowNote">Press Play ▶</span>
+    <span id="nextLine">The dot on the neck is the note to play. Big button below — that's all you need to start.</span>
+  </div>
+  <div id="boardBox">
+    <svg id="neck" viewBox="0 0 960 220" preserveAspectRatio="none" aria-label="Guitar neck display"></svg>
+  </div>
+  <div id="tabStrip" aria-hidden="true"></div>
+</div>
+
+<div id="transport">
+  <div id="progRow">
+    <span id="progTime">0:00 / 0:00</span>
+    <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Song position">
+  </div>
+
+  <div class="ctrlRow">
+    <button class="btn" id="back10" type="button" title="Jump back 10 seconds">⏪ −10s</button>
+    <button id="playBtn" type="button">▶ Play</button>
+    <button class="btn" id="restartBtn" type="button" title="Back to the start">⏮ Start</button>
+
+    <div class="grp"><span>Tempo</span>
+      <div class="switchRow">
+        <input type="range" id="tempoSlider" min="40" max="200" value="138" aria-label="Tempo in beats per minute">
+        <span id="tempoVal">138 BPM</span>
+      </div>
+    </div>
+
+    <div class="grp"><span>Neck</span>
+      <div class="seg" role="group" aria-label="Left or right handed neck">
+        <button type="button" id="handR" class="on">Right hand</button>
+        <button type="button" id="handL">Left hand</button>
+      </div>
+    </div>
+
+    <div class="grp"><span>Notes coming up</span>
+      <div class="switchRow">
+        <span class="lab" id="upLab">ON</span>
+        <button class="tgl" id="upToggle" type="button" role="switch" aria-checked="true" aria-label="Show notes coming up"></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="lowerRow">
+    <div class="mix" role="group" aria-label="Band mixer — tap an instrument to turn it off or on">
+      <span class="mlab">Band:</span>
+      <button type="button" data-track="guitar" class="on" aria-pressed="true">🎸 Guitar</button>
+      <button type="button" data-track="rhythm" class="on" aria-pressed="true">🎸 Rhythm</button>
+      <button type="button" data-track="bass" class="on" aria-pressed="true">🎵 Bass</button>
+      <button type="button" data-track="drums" class="on" aria-pressed="true">🥁 Drums</button>
+    </div>
+    <button class="btn" id="tunerBtn" type="button" style="background:var(--blue);border-color:#2c5f8a;color:#0d1c29">🎤 Tuner</button>
+    <label class="btn" id="loadBtn" for="fileInput" role="button" tabindex="0">📂 Load file</label>
+    <input type="file" id="fileInput" accept=".txt,.tab,.json,.gp,.gp3,.gp4,.gp5,.gpx,.gp7" hidden>
+    <a id="ugLink" href="https://www.ultimate-guitar.com/" target="_blank" rel="noopener">Find songs — Ultimate Guitar ↗</a>
+  </div>
+</div>
+
+<div id="tunerSheet" role="dialog" aria-modal="true" aria-labelledby="tunerTitle">
+  <div id="tunerCard">
+    <h2 id="tunerTitle">🎤 Guitar Tuner</h2>
+    <p class="sub">Standard tuning — E A D G B e. Pick a string, tap Start listening, and play just that one string, nice and clear.</p>
+    <div class="strRow" role="group" aria-label="Pick the string you are tuning">
+      <button type="button" class="strBtn" data-str="6">E<small>low · 82 Hz</small></button>
+      <button type="button" class="strBtn" data-str="5">A<small>110 Hz</small></button>
+      <button type="button" class="strBtn" data-str="4">D<small>147 Hz</small></button>
+      <button type="button" class="strBtn" data-str="3">G<small>196 Hz</small></button>
+      <button type="button" class="strBtn" data-str="2">B<small>247 Hz</small></button>
+      <button type="button" class="strBtn" data-str="1">e<small>high · 330 Hz</small></button>
+    </div>
+    <div id="tuneNote">—</div>
+    <div id="tuneHz">The note you play will show up here</div>
+    <div id="tuneVerdict">Pick a string to tune</div>
+    <div id="gauge" aria-hidden="true"><div class="zone"></div><div class="mid"></div><div id="needle"></div></div>
+    <div class="gLabels"><span>▼ too low</span><span>in tune</span><span>too high ▲</span></div>
+    <button id="micBtn" type="button">🎤 Start listening</button>
+    <div id="tuneMsg" role="status"></div>
+    <p style="margin:14px 0 0"><button class="btn" id="tunerClose" type="button">Done — back to the song</button></p>
+  </div>
+</div>
+
+<div id="helpSheet" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+  <div id="helpCard">
+    <h2 id="helpTitle">How Guitar Buddy works</h2>
+    <p>Watch the neck. When a dot lights up <b style="color:var(--amber2)">bright</b>, play that string at that fret — the number in the dot is the fret. The sound you hear is the note you're playing.</p>
+    <h3>Getting a new song (one at a time)</h3>
+    <ol>
+      <li>Tap <b>Find songs — Ultimate Guitar</b>. It opens the biggest tab library there is.</li>
+      <li>Search the song you want and open its tab. Guitar Pro tabs download as a file — on the song page use the <span class="kbd">Download Guitar Pro Tab</span> button. Plain text tabs: copy the tab text and save it as a <span class="kbd">.txt</span> file.</li>
+      <li>Come back here and tap <b>📂 Load file</b>, pick that one file, and press Play. One song at a time — nothing big gets downloaded.</li>
+    </ol>
+    <p><b>Good to know:</b> Guitar Pro files (<span class="kbd">.gp3</span>, <span class="kbd">.gp4</span>, <span class="kbd">.gp5</span>) play fully — every instrument in the file sounds, and each one gets its own Band button so you can shut the others off and hear just the guitar. Plain text tabs (<span class="kbd">.txt</span>) play note-for-note too. Newer <span class="kbd">.gp</span> / <span class="kbd">.gpx</span> files can't be read yet — if Ultimate Guitar offers a <span class="kbd">.gp5</span> download of the song, grab that one.</p>
+    <h3>The buttons</h3>
+    <ul>
+      <li><b>▶ Play</b> — starts and pauses. That's the main button.</li>
+      <li><b>⏪ −10s</b> — jumps back 10 seconds, any time, so you can redo the bit that just went by.</li>
+      <li><b>Tempo</b> — slide it down to slow the song down while you learn it. The pitch stays the same.</li>
+      <li><b>Band buttons</b> — tap Bass, Drums or Rhythm off to hear just your guitar part on its own. Tap again to bring them back.</li>
+      <li><b>Right hand / Left hand</b> — flips the whole neck over, so a left-handed guitar sits the way you hold it.</li>
+      <li><b>Notes coming up</b> — ON shows the next notes early as dim dots, so your fingers can get there in time. OFF shows only the note playing right now.</li>
+      <li><b>🎤 Tuner</b> — tunes your real guitar through the phone's microphone. Standard tuning (E A D G B e): pick a string, play it on its own, and it tells you plainly — too low, too high, or in tune.</li>
+    </ul>
+    <h3>Built by a Tradesman, for Tradesmen.</h3>
+    <p>$25 one-time. No Ads. No Bloatware. No Subscriptions. During Installation, please be patient — Android Play Protect scans the app during Installation. The scan is there to protect you and your device. It's your reassurance that our products are clean and safe. Only Permission required is Location, to assist the built-in browser function that you have full control of.</p>
+    <p style="text-align:center;margin-top:16px"><button class="btn" id="helpClose" type="button" style="background:var(--amber);color:#1c1200;border-color:#8a5c00">Got it — back to playing</button></p>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* ============ Song data ============
+   Guitar part: {b: beat, s: string 6=low E .. 1=high e, f: fret}
+   One step = half a beat (8th note). Riff is 32 steps = 16 beats, loops. */
+var OPEN = {6:40,5:45,4:50,3:55,2:59,1:64}; /* MIDI open-string pitches */
+var NOTE_NAMES = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+var STR_NAME = {6:"Low E",5:"A",4:"D",3:"G",2:"B",1:"High e"};
+
+function riff(){
+  /* Crazy Train main riff — teaching version of the famous F# riff.
+     Two passes (32 beats, ~14 seconds) so the −10s replay has room to work. */
+  var pass1 = [
+    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
+    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[6,5],[6,4],
+    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
+    [6,2],[5,4],[4,4],[5,4],[4,7],[4,6],[4,5],[4,4]
+  ];
+  var pass2 = [
+    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
+    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[6,5],[6,4],
+    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
+    [6,2],[5,4],[4,4],[5,4],[6,0],[6,2],[6,4],[6,5]
+  ];
+  var pat=pass1.concat(pass2), out=[];
+  for(var i=0;i<pat.length;i++) out.push({b:i*0.5, s:pat[i][0], f:pat[i][1]});
+  return out;
+}
+function bassLine(){
+  /* F# — F# — A — E roots, one per bar (4 beats), over both passes */
+  var roots=[{b:0,s:6,f:2},{b:4,s:6,f:2},{b:8,s:5,f:0},{b:12,s:6,f:0},
+             {b:16,s:6,f:2},{b:20,s:6,f:2},{b:24,s:5,f:0},{b:28,s:6,f:0}];
+  var out=[];
+  roots.forEach(function(r){ for(var i=0;i<4;i++) out.push({b:r.b+i, s:r.s, f:r.f}); });
+  return out;
+}
+function rhythmLine(){
+  /* Power-chord chugs on the beat: F#5, A5, E5 */
+  var chords=[{b:0,f:2},{b:4,f:2},{b:8,f:0},{b:12,f:0},
+              {b:16,f:2},{b:20,f:2},{b:24,f:0},{b:28,f:0}];
+  var out=[];
+  chords.forEach(function(c){
+    for(var i=0;i<4;i++){
+      var b=c.b+i;
+      if(c.f===2){ out.push({b:b,s:6,f:2}); out.push({b:b,s:5,f:4}); out.push({b:b,s:4,f:4}); }
+      else { out.push({b:b,s:5,f:0}); out.push({b:b,s:4,f:2}); out.push({b:b,s:3,f:2}); }
+    }
+  });
+  return out;
+}
+function withMidi(notes){
+  return notes.map(function(n){ return {b:n.b, s:n.s, f:n.f, m:OPEN[n.s]+n.f}; });
+}
+function builtinSong(){
+  return {
+    title:"Crazy Train — Ozzy Osbourne",
+    sub:"Main riff · teaching version · standard tuning E A D G B e",
+    bpm:138, totalBeats:32, follow:0,
+    tracks:[
+      {key:"g", name:"Guitar", kind:"lead", notes:withMidi(riff())},
+      {key:"r", name:"Rhythm", kind:"pluck", notes:withMidi(rhythmLine())},
+      {key:"b", name:"Bass", kind:"bass", notes:withMidi(bassLine())},
+      {key:"d", name:"Drums", kind:"drums", pattern:true, notes:[]}
+    ]
+  };
+}
+var song = builtinSong();
+function followNotes(){ return song.tracks[song.follow].notes; }
+
+/* ============ State ============ */
+var state = {
+  playing:false, beat:0, lastTs:null,
+  bpm:138, lefty:false, upcoming:true,
+  trackOn:{},
+  custom:false
+};
+
+/* ============ Audio ============ */
+var AC=null, master=null, trackGains={};
+function audio(){
+  if(AC) { if(AC.state==="suspended") AC.resume(); return AC; }
+  AC = new (window.AudioContext||window.webkitAudioContext)();
+  master = AC.createGain(); master.gain.value=0.9; master.connect(AC.destination);
+  ensureGains();
+  return AC;
+}
+function ensureGains(){
+  if(!AC || !master) return;
+  song.tracks.forEach(function(tr){
+    if(!trackGains[tr.key]){
+      var g=AC.createGain();
+      g.gain.value = state.trackOn[tr.key]===false ? 0 : 0.9;
+      g.connect(master); trackGains[tr.key]=g;
+    }
+  });
+}
+function midiHz(m){ return 440*Math.pow(2,(m-69)/12); }
+function pluck(midi, dest, vol, bright){
+  var t=AC.currentTime, f=midiHz(midi);
+  var o=AC.createOscillator(); o.type = bright? "sawtooth":"triangle"; o.frequency.value=f;
+  var o2=AC.createOscillator(); o2.type="square"; o2.frequency.value=f*2.001;
+  var flt=AC.createBiquadFilter(); flt.type="lowpass"; flt.frequency.setValueAtTime(bright?3800:1600,t);
+  flt.frequency.exponentialRampToValueAtTime(500,t+0.35);
+  var g=AC.createGain(); g.gain.setValueAtTime(0.0001,t);
+  g.gain.exponentialRampToValueAtTime(vol,t+0.012);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+0.55);
+  var g2=AC.createGain(); g2.gain.value=0.25;
+  o.connect(flt); o2.connect(g2); g2.connect(flt); flt.connect(g); g.connect(dest);
+  o.start(t); o2.start(t); o.stop(t+0.6); o2.stop(t+0.6);
+}
+function bassNote(midi, dest){
+  var t=AC.currentTime, f=midiHz(midi);
+  var o=AC.createOscillator(); o.type="triangle"; o.frequency.value=f;
+  var g=AC.createGain(); g.gain.setValueAtTime(0.0001,t);
+  g.gain.exponentialRampToValueAtTime(0.55,t+0.015);
+  g.gain.exponentialRampToValueAtTime(0.0001,t+0.5);
+  o.connect(g); g.connect(dest); o.start(t); o.stop(t+0.55);
+}
+function drum(kind, dest){
+  var t=AC.currentTime;
+  if(kind==="kick"){
+    var o=AC.createOscillator(), g=AC.createGain();
+    o.frequency.setValueAtTime(150,t); o.frequency.exponentialRampToValueAtTime(45,t+0.12);
+    g.gain.setValueAtTime(0.8,t); g.gain.exponentialRampToValueAtTime(0.0001,t+0.22);
+    o.connect(g); g.connect(dest); o.start(t); o.stop(t+0.25);
+  } else {
+    var dur = kind==="crash"? 0.5 : kind==="openhat"? 0.3 : 0.08;
+    var len=Math.floor(AC.sampleRate*dur), buf=AC.createBuffer(1,len,AC.sampleRate), d=buf.getChannelData(0);
+    for(var i=0;i<len;i++) d[i]=(Math.random()*2-1)*(1-i/len);
+    var src=AC.createBufferSource(); src.buffer=buf;
+    var flt=AC.createBiquadFilter(); flt.type = kind==="snare"? "bandpass":"highpass";
+    flt.frequency.value = kind==="snare"? 1800:7000;
+    var g2=AC.createGain(); g2.gain.value = kind==="snare"? 0.5 : kind==="crash"? 0.3 : 0.22;
+    src.connect(flt); flt.connect(g2); g2.connect(dest); src.start(t);
+  }
+}
+/* Real drum sounds from a Guitar Pro file: the note number says which drum */
+function drumHit(id, dest){
+  if(id===35||id===36) drum("kick", dest);
+  else if(id===38||id===40) drum("snare", dest);
+  else if(id===42||id===44) drum("hat", dest);
+  else if(id===46) drum("openhat", dest);
+  else if(id===49||id===57) drum("crash", dest);
+  else if(id===51||id===59) drum("hat", dest);
+  else if(id>=41&&id<=50){ /* toms: pitch drops as the number drops */
+    var t=AC.currentTime, o=AC.createOscillator(), g=AC.createGain();
+    o.type="sine"; o.frequency.setValueAtTime(90+(id-41)*14,t);
+    o.frequency.exponentialRampToValueAtTime(55,t+0.16);
+    g.gain.setValueAtTime(0.5,t); g.gain.exponentialRampToValueAtTime(0.0001,t+0.2);
+    o.connect(g); g.connect(dest); o.start(t); o.stop(t+0.22);
+  }
+  else drum("hat", dest);
+}
+/* Drums pattern per beat (built-in example only): kick on 0, snare on 1 & 3 of each 4, hats on 8ths */
+function drumsAt(beat, dest){
+  var inBar = ((beat % 4)+4)%4;
+  if(Math.abs(inBar-Math.round(inBar))<0.001){
+    var q=Math.round(inBar);
+    if(q===0) drum("kick", dest); if(q===1||q===3) drum("snare", dest); if(q===2) drum("kick", dest);
+  }
+  drum("hat", dest);
+}
+
+/* Scheduling: fire every note whose beat we cross */
+var fired = {}; /* key beat-index per loop pass */
+var loopPass = 0;
+function fireDue(fromBeat, toBeat){
+  song.tracks.forEach(function(tr){
+    var dest=trackGains[tr.key];
+    if(!dest) return;
+    if(tr.kind==="drums" && tr.pattern){
+      for(var b=Math.ceil(fromBeat*2)/2; b<toBeat; b+=0.5){
+        var dk="d:"+loopPass+":"+tr.key+":"+b;
+        if(!fired[dk]){ fired[dk]=1; if(state.trackOn[tr.key]) drumsAt(b, dest); }
+      }
+      return;
+    }
+    tr.notes.forEach(function(n, idx){
+      var k = tr.key+":"+loopPass+":"+idx;
+      if(n.b>=fromBeat && n.b<toBeat && !fired[k]){
+        fired[k]=1;
+        if(!state.trackOn[tr.key]) return;
+        if(tr.kind==="drums") drumHit(n.d, dest);
+        else if(tr.kind==="bass") bassNote(n.m, dest);
+        else {
+          var v = tr.kind==="lead"? 0.5 : 0.22;
+          if(n.dead) v*=0.35;
+          pluck(n.m, dest, v, tr.kind==="lead");
+        }
+      }
+    });
+  });
+}
+
+/* ============ Neck rendering (SVG) ============ */
+var svg=document.getElementById("neck");
+var NS="http://www.w3.org/2000/svg";
+var FRETS=22, W=960, H=220, PADL=46, PADR=14, TOP=26, BOT=18;
+var fretX=[], stringY={};
+function fx(f){ /* x of fret f centre, honouring handedness */
+  var usable=W-PADL-PADR, widths=[], tot=0, i;
+  for(i=0;i<FRETS;i++){ var w=Math.pow(0.965,i); widths.push(w); tot+=w; }
+  var edges=[0]; for(i=0;i<FRETS;i++) edges.push(edges[i]+widths[i]/tot*usable);
+  var cx = PADL + (edges[f]+edges[f+1])/2;
+  return state.lefty ? (W-cx) : cx;
+}
+function fretEdgeX(f){
+  var usable=W-PADL-PADR, widths=[], tot=0, i;
+  for(i=0;i<FRETS;i++){ var w=Math.pow(0.965,i); widths.push(w); tot+=w; }
+  var edges=[0]; for(i=0;i<FRETS;i++) edges.push(edges[i]+widths[i]/tot*usable);
+  var x=PADL+edges[f];
+  return state.lefty ? (W-x) : x;
+}
+function sy(s){ var step=(H-TOP-BOT)/5; return TOP + (6-s)*step; } /* string 6 at bottom visually? no: 6 = low E on top like holding guitar looking down */
+function el(tag,attrs){ var e=document.createElementNS(NS,tag); for(var k in attrs) e.setAttribute(k,attrs[k]); return e; }
+
+function drawNeck(active, upcoming){
+  while(svg.firstChild) svg.removeChild(svg.firstChild);
+  /* board */
+  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"#4a2c14"}));
+  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"none"}));
+  /* nut */
+  var nutX = state.lefty ? fretEdgeX(0)+3 : fretEdgeX(0)-5;
+  svg.appendChild(el("rect",{x:nutX,y:TOP-8,width:5,height:H-TOP-BOT+16,fill:"#e8e0cc",rx:2}));
+  /* fret wires + numbers */
+  for(var f=1;f<=FRETS;f++){
+    var x=fretEdgeX(f);
+    svg.appendChild(el("line",{x1:x,y1:TOP-6,x2:x,y2:H-BOT+6,stroke:"#c8c2b4","stroke-width":2}));
+    var t=el("text",{x:fx(f-1),y:H-3,"text-anchor":"middle","font-size":11,fill:"#c9b896"});
+    t.textContent=f; svg.appendChild(t);
+  }
+  /* inlay dots */
+  [3,5,7,9,15,17,19,21].forEach(function(f){
+    svg.appendChild(el("circle",{cx:fx(f-1),cy:H/2,r:5,fill:"#d8cdb2",opacity:.55}));
+  });
+  [12].forEach(function(f){
+    svg.appendChild(el("circle",{cx:fx(f-1),cy:H/2-26,r:5,fill:"#d8cdb2",opacity:.55}));
+    svg.appendChild(el("circle",{cx:fx(f-1),cy:H/2+26,r:5,fill:"#d8cdb2",opacity:.55}));
+  });
+  /* strings: string 6 (low E) drawn at top — the view looking down at your own neck */
+  for(var s=1;s<=6;s++){
+    var y=sy(s);
+    svg.appendChild(el("line",{x1:6,y1:y,x2:W-6,y2:y,stroke:"#ddd6c4","stroke-width":(7-s)*0.7+0.8,opacity:.9}));
+    var lab=el("text",{x:state.lefty?W-16:16,y:y+4,"text-anchor":"middle","font-size":12,"font-weight":"bold",fill:"#f5ecdd"});
+    lab.textContent = ({6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"})[s]; svg.appendChild(lab);
+  }
+  function dot(n, kind){
+    var x = n.f===0 ? (state.lefty? W-26 : 26) : fx(n.f-1);
+    if(n.f===0) x = state.lefty? fretEdgeX(0)+22 : fretEdgeX(0)-24;
+    var y=sy(n.s);
+    if(kind==="next"){
+      svg.appendChild(el("circle",{cx:x,cy:y,r:13,fill:"#ffd166",opacity:.38,stroke:"#ffd166","stroke-width":2}));
+      var tt=el("text",{x:x,y:y+4,"text-anchor":"middle","font-size":12,"font-weight":"bold",fill:"#14100c",opacity:.75});
+      tt.textContent=n.f; svg.appendChild(tt);
+    } else {
+      svg.appendChild(el("circle",{cx:x,cy:y,r:16,fill:"#f5a623",stroke:"#fff2cf","stroke-width":3}));
+      var t2=el("text",{x:x,y:y+5,"text-anchor":"middle","font-size":15,"font-weight":"bold",fill:"#1c1200"});
+      t2.textContent=n.f; svg.appendChild(t2);
+    }
+  }
+  upcoming.forEach(function(n){ dot(n,"next"); });
+  active.forEach(function(n){ dot(n,"now"); });
+}
+
+/* ============ Playback loop ============ */
+var playBtn=document.getElementById("playBtn"),
+    nowNote=document.getElementById("nowNote"),
+    nextLine=document.getElementById("nextLine"),
+    seek=document.getElementById("seek"),
+    progTime=document.getElementById("progTime"),
+    tabStrip=document.getElementById("tabStrip"),
+    statusLine=document.getElementById("statusLine");
+
+function secPerBeat(){ return 60/state.bpm; }
+function totalSec(){ return song.totalBeats*secPerBeat(); }
+function fmt(sec){ sec=Math.max(0,Math.floor(sec)); return Math.floor(sec/60)+":"+("0"+(sec%60)).slice(-2); }
+
+function currentNotes(){
+  var act=[], up=[], notes=followNotes();
+  notes.forEach(function(n){
+    if(Math.abs(n.b-state.beat)<0.26) act.push(n);
+  });
+  if(state.upcoming){
+    var ahead=[];
+    notes.forEach(function(n){ if(n.b>state.beat+0.26 && n.b<=state.beat+2.01) ahead.push(n); });
+    ahead.sort(function(a,b){return a.b-b.b;});
+    up=ahead.slice(0,3);
+  }
+  return {act:act, up:up};
+}
+function nextNotesText(){
+  var list=[];
+  followNotes().forEach(function(n){ if(n.b>state.beat+0.26) list.push(n); });
+  list.sort(function(a,b){return a.b-b.b;});
+  return list.slice(0,4);
+}
+function render(){
+  var c=currentNotes();
+  drawNeck(c.act, c.up);
+  if(c.act.length){
+    var n=c.act[0], midi=n.m;
+    nowNote.textContent = "▶ "+(STR_NAME[n.s]||("String "+n.s))+" string · fret "+n.f+"  ("+NOTE_NAMES[midi%12]+(Math.floor(midi/12)-1)+")";
+  } else {
+    nowNote.textContent = state.playing? "♪ …" : "Press Play ▶";
+  }
+  var nx=nextNotesText();
+  nextLine.textContent = nx.length? ("Next: "+nx.map(function(n){return STR_NAME[n.s]+" · fret "+n.f;}).join("   →   ")) : "End of the loop — it starts again.";
+  var cur=state.beat*secPerBeat(), tot=totalSec();
+  progTime.textContent=fmt(cur)+" / "+fmt(tot);
+  if(document.activeElement!==seek) seek.value=Math.round(state.beat/song.totalBeats*1000);
+  /* tab strip */
+  var idx=Math.floor(state.beat*2);
+  var cells=[], fnotes=followNotes();
+  for(var i=Math.max(0,idx-4); i<Math.min(fnotes.length, idx+9); i++){
+    var n=fnotes[i];
+    var label=({6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"})[n.s]+"|"+n.f;
+    cells.push(i===idx? "<b>["+label+"]</b>" : label);
+  }
+  tabStrip.innerHTML = "TAB&nbsp; "+cells.join(" — ");
+}
+function tick(ts){
+  if(!state.playing) return;
+  if(state.lastTs==null) state.lastTs=ts;
+  var dt=(ts-state.lastTs)/1000; state.lastTs=ts;
+  var from=state.beat;
+  state.beat += dt/secPerBeat();
+  if(state.beat>=song.totalBeats){
+    fireDue(from, song.totalBeats);
+    state.beat -= song.totalBeats; loopPass++; fired={};
+    fireDue(0, state.beat);
+  } else {
+    fireDue(from, state.beat);
+  }
+  render();
+  requestAnimationFrame(tick);
+}
+function setPlaying(on){
+  state.playing=on;
+  playBtn.textContent = on? "⏸ Pause" : "▶ Play";
+  if(on){ audio(); state.lastTs=null; requestAnimationFrame(tick); }
+  else { state.lastTs=null; render(); }
+}
+playBtn.addEventListener("click", function(){ setPlaying(!state.playing); });
+document.getElementById("restartBtn").addEventListener("click", function(){
+  state.beat=0; loopPass++; fired={}; render();
+});
+document.getElementById("back10").addEventListener("click", function(){
+  var backBeats = 10/secPerBeat();
+  state.beat = Math.max(0, state.beat-backBeats);
+  fired={}; render();
+  statusLine.textContent="Back 10 seconds";
+  setTimeout(function(){statusLine.textContent="";},1600);
+});
+seek.addEventListener("input", function(){
+  state.beat = seek.value/1000*song.totalBeats; fired={}; render();
+});
+
+/* Tempo */
+var tempoSlider=document.getElementById("tempoSlider"), tempoVal=document.getElementById("tempoVal");
+tempoSlider.addEventListener("input", function(){
+  state.bpm=+tempoSlider.value; tempoVal.textContent=state.bpm+" BPM"; render();
+});
+
+/* Handedness */
+var handR=document.getElementById("handR"), handL=document.getElementById("handL");
+function setHand(lefty){
+  state.lefty=lefty;
+  handR.classList.toggle("on",!lefty); handL.classList.toggle("on",lefty);
+  render();
+}
+handR.addEventListener("click", function(){ setHand(false); });
+handL.addEventListener("click", function(){ setHand(true); });
+
+/* Upcoming toggle */
+var upToggle=document.getElementById("upToggle"), upLab=document.getElementById("upLab");
+upToggle.addEventListener("click", function(){
+  state.upcoming=!state.upcoming;
+  upToggle.setAttribute("aria-checked", state.upcoming? "true":"false");
+  upLab.textContent = state.upcoming? "ON":"OFF";
+  render();
+});
+
+/* Mixer — one button per instrument in the song; tap to shut one off
+   and hear the rest, tap again to bring it back. */
+function buildMixer(){
+  var mix=document.querySelector(".mix");
+  if(!mix) return;
+  mix.innerHTML='<span class="mlab">Band:</span>';
+  song.tracks.forEach(function(tr){
+    if(state.trackOn[tr.key]===undefined) state.trackOn[tr.key]=true;
+    var b=document.createElement("button");
+    b.type="button";
+    b.className=state.trackOn[tr.key]? "on":"";
+    b.setAttribute("aria-pressed", state.trackOn[tr.key]? "true":"false");
+    b.textContent=(tr.kind==="drums"? "🥁 " : tr.kind==="bass"? "🎵 " : "🎸 ")+tr.name;
+    b.addEventListener("click", function(){
+      state.trackOn[tr.key]=!state.trackOn[tr.key];
+      b.classList.toggle("on", state.trackOn[tr.key]);
+      b.setAttribute("aria-pressed", state.trackOn[tr.key]? "true":"false");
+      if(trackGains[tr.key]) trackGains[tr.key].gain.value = state.trackOn[tr.key]? 0.9:0;
+    });
+    mix.appendChild(b);
+  });
+}
+
+/* ============ Guitar Pro 3/4/5 reader (verified against PyGuitarPro) ============ */
+/* Guitar Pro 3/4/5 (.gp3/.gp4/.gp5) reader — faithful JS port of the
+   PyGuitarPro reader logic (read paths only). Ticks: 960 per quarter note,
+   same as PyGuitarPro's Duration.quarterTime.
+   Output: { title, artist, tempo, tempoChanges:[{tick,tempo}],
+             headers: [{num, den, start, length}],
+             tracks: [{ name, strings:[midi,...], isPercussion, instrument,
+                        measures: [{ voices: [ [beat,...], [beat,...] ] }] }] }
+   beat: { start, durTicks, dur, dotted, tuplet:[enters,times],
+           status:'normal'|'rest'|'empty', chord:(name|null),
+           notes:[{string, fret, type:'normal'|'tie'|'dead', vel}] }
+*/
+const QUARTER = 960;
+
+class Reader {
+  constructor(buf) {
+    this.b = new Uint8Array(buf);
+    this.dv = new DataView(this.b.buffer, this.b.byteOffset, this.b.byteLength);
+    this.p = 0;
+    this.dec = new TextDecoder('windows-1252');
+  }
+  u8() { return this.b[this.p++]; }
+  i8() { const v = this.dv.getInt8(this.p); this.p += 1; return v; }
+  bool() { return this.u8() !== 0; }
+  i16() { const v = this.dv.getInt16(this.p, true); this.p += 2; return v; }
+  i32() { const v = this.dv.getInt32(this.p, true); this.p += 4; return v; }
+  f64() { const v = this.dv.getFloat64(this.p, true); this.p += 8; return v; }
+  skip(n) { this.p += n; }
+  byteSizeString(count) {
+    const size = this.u8();
+    const bytes = this.b.subarray(this.p, this.p + count);
+    this.p += count;
+    return this.dec.decode(bytes.subarray(0, size));
+  }
+  intSizeString() {
+    const count = this.i32();
+    const bytes = this.b.subarray(this.p, this.p + count);
+    this.p += count;
+    return this.dec.decode(bytes);
+  }
+  intByteSizeString() {
+    const count = this.i32();
+    return this.byteSizeString(count - 1);
+  }
+  version() { return this.byteSizeString(30); }
+}
+
+const VERSIONS = {
+  'FICHIER GUITAR PRO v3.00': [3, 0, 0],
+  'FICHIER GUITAR PRO v4.00': [4, 0, 0],
+  'FICHIER GUITAR PRO v4.06': [4, 0, 6],
+  'FICHIER GUITAR PRO L4.06': [4, 0, 6],
+  'CLIPBOARD GUITAR PRO 4.0 [c6]': [4, 0, 6],
+  'FICHIER GUITAR PRO v5.00': [5, 0, 0],
+  'FICHIER GUITAR PRO v5.10': [5, 1, 0],
+  'CLIPBOARD GP 5.0': [5, 0, 0],
+  'CLIPBOARD GP 5.1': [5, 1, 0],
+  'CLIPBOARD GP 5.2': [5, 2, 0],
+};
+
+function durTime(value, dotted, tuplet) {
+  let t = (QUARTER * 4) / value;
+  if (dotted) t += t / 2;
+  return (t * tuplet[1]) / tuplet[0];
+}
+
+class GPFile {
+  constructor(buf) {
+    this.r = new Reader(buf);
+    this.versionTuple = null;
+    this.tripletFeel = 0;
+    this.tempoChanges = [];
+  }
+  // ---------- shared low-level readers ----------
+  readInfo(song, withMusic) {
+    const r = this.r;
+    song.title = r.intByteSizeString();
+    song.subtitle = r.intByteSizeString();
+    song.artist = r.intByteSizeString();
+    song.album = r.intByteSizeString();
+    song.words = r.intByteSizeString();
+    song.music = withMusic ? r.intByteSizeString() : song.words;
+    song.copyright = r.intByteSizeString();
+    song.tab = r.intByteSizeString();
+    song.instructions = r.intByteSizeString();
+    const n = r.i32();
+    for (let i = 0; i < n; i++) r.intByteSizeString();
+  }
+  readMidiChannels() {
+    const r = this.r, channels = [];
+    for (let i = 0; i < 64; i++) {
+      const ch = { channel: i, instrument: r.i32() };
+      if (i % 16 === 9 && ch.instrument === -1) ch.instrument = 0;
+      r.i8(); r.i8(); r.i8(); r.i8(); r.i8(); r.i8(); // vol bal chorus reverb phaser tremolo
+      channels.push(ch);
+      r.skip(2);
+    }
+    return channels;
+  }
+  readChannel(channels) {
+    const r = this.r;
+    const index = r.i32() - 1;
+    const effect = r.i32() - 1;
+    if (index >= 0 && index < channels.length) {
+      const ch = channels[index];
+      if (ch.instrument < 0) ch.instrument = 0;
+      return { channel: ch.channel, instrument: ch.instrument, effectChannel: effect };
+    }
+    return { channel: 0, instrument: 0, effectChannel: effect };
+  }
+  readColor() { this.r.skip(4); }
+  readMarker() {
+    const name = this.r.intByteSizeString();
+    this.readColor();
+    return name;
+  }
+  readRepeatAlternativeGP3(headers) {
+    const value = this.r.u8();
+    let existing = 0;
+    for (let i = headers.length - 1; i >= 0; i--) {
+      if (headers[i].isRepeatOpen) break;
+      existing |= headers[i].repeatAlternative || 0;
+    }
+    return ((1 << value) - 1) ^ existing;
+  }
+  readMeasureHeaderGP3(number, headers) {
+    const r = this.r;
+    const flags = r.u8();
+    const prev = headers.length ? headers[headers.length - 1] : null;
+    const h = {
+      number, num: prev ? prev.num : 4, den: prev ? prev.den : 4,
+      isRepeatOpen: !!(flags & 0x04), repeatClose: -1, repeatAlternative: 0,
+      marker: null, hasDoubleBar: !!(flags & 0x80), start: 0, length: 0,
+    };
+    if (flags & 0x01) h.num = r.i8();
+    if (flags & 0x02) h.den = r.i8();
+    if (flags & 0x08) h.repeatClose = r.i8();
+    if (flags & 0x10) h.repeatAlternative = this.readRepeatAlternativeGP3(headers);
+    if (flags & 0x20) h.marker = this.readMarker();
+    if (flags & 0x40) { r.i8(); r.i8(); }
+    h.length = h.num * durTime(h.den, false, [1, 1]);
+    return h;
+  }
+  readLyrics() {
+    const r = this.r;
+    r.i32(); // track choice
+    for (let i = 0; i < 5; i++) { r.i32(); r.intSizeString(); }
+  }
+  readClipboard() {
+    if (!this.versionStr.startsWith('CLIPBOARD')) return;
+    const r = this.r;
+    r.i32(); r.i32(); r.i32(); r.i32();
+    if (this.versionTuple[0] === 5) { r.i32(); r.i32(); r.i32(); }
+  }
+  // ---------- chords ----------
+  readChord(stringCount) {
+    const newFormat = this.r.bool();
+    if (!newFormat) return this.readOldChord();
+    // GP5 inherits GP4's new-chord reader; only GP3 uses the int-based one.
+    return this.versionTuple[0] >= 4 ? this.readNewChordGP4() : this.readNewChordGP3();
+  }
+  readOldChord() {
+    const r = this.r;
+    const name = r.intByteSizeString();
+    const firstFret = r.i32();
+    if (firstFret) for (let i = 0; i < 6; i++) r.i32();
+    return name;
+  }
+  readNewChordGP3() {
+    const r = this.r;
+    r.bool(); r.skip(3);
+    r.i32(); r.i32(); r.i32(); r.i32(); r.i32(); r.bool(); // root type ext bass tonality add
+    const name = r.byteSizeString(22);
+    r.i32(); r.i32(); r.i32(); // fifth ninth eleventh
+    r.i32(); // firstFret
+    for (let i = 0; i < 6; i++) r.i32();
+    const barres = r.i32();
+    for (let i = 0; i < 6; i++) r.i32(); // barre frets/starts/ends (2 each)
+    for (let i = 0; i < 7; i++) r.bool();
+    r.skip(1);
+    return name;
+  }
+  readNewChordGP4() {
+    const r = this.r;
+    r.bool(); r.skip(3);
+    r.u8(); r.u8(); r.u8(); // root type extension (bytes in GP4)
+    r.i32(); r.i32(); // bass tonality
+    r.bool();
+    const name = r.byteSizeString(22);
+    r.u8(); r.u8(); r.u8(); // fifth ninth eleventh (bytes in GP4)
+    r.i32(); // firstFret
+    for (let i = 0; i < 7; i++) r.i32(); // frets: 7 ints in GP4
+    const barres = r.u8();
+    for (let i = 0; i < 15; i++) r.u8(); // 5 frets + 5 starts + 5 ends
+    for (let i = 0; i < 7; i++) r.bool();
+    r.skip(1);
+    for (let i = 0; i < 7; i++) r.i8(); // fingerings
+    r.bool(); // show
+    return name;
+  }
+
+  // ---------- effects (skip-oriented, byte-exact) ----------
+  readBend() {
+    const r = this.r;
+    r.i8(); r.i32();
+    const count = r.i32();
+    for (let i = 0; i < count; i++) { r.i32(); r.i32(); r.bool(); }
+  }
+  readGraceGP3() { const r = this.r; r.i8(); r.u8(); r.u8(); r.i8(); }
+  readGraceGP5() { const r = this.r; r.u8(); r.u8(); r.u8(); r.u8(); r.u8(); }
+  readBeatStroke() { this.r.i8(); this.r.i8(); }
+  readBeatEffects(version, noteFx) {
+    const r = this.r;
+    if (version === 3) {
+      const f1 = r.u8();
+      if (f1 & 0x20) {
+        const f2 = r.u8();
+        if (f2 === 0) { r.i32(); } // tremolo bar dip value
+        else { r.i32(); }
+      }
+      if (f1 & 0x40) this.readBeatStroke();
+      return;
+    }
+    // GP4 / GP5: two flag bytes
+    const f1 = r.i8(), f2 = r.i8();
+    if (f1 & 0x20) r.i8(); // slap effect
+    if (f2 & 0x04) this.readBend(); // tremolo bar = bend format
+    if (f1 & 0x40) this.readBeatStroke();
+    if (f2 & 0x02) r.i8(); // pick stroke
+  }
+  readNoteEffects(version, note) {
+    const r = this.r;
+    if (version === 3) {
+      const f = r.u8();
+      if (f & 0x01) this.readBend();
+      if (f & 0x10) this.readGraceGP3();
+      // slides: GP3 reads no bytes
+      return;
+    }
+    const f1 = r.i8(), f2 = r.i8();
+    if (f1 & 0x01) this.readBend();
+    if (f1 & 0x10) { version >= 5 ? this.readGraceGP5() : this.readGraceGP3(); }
+    if (f2 & 0x04) r.i8(); // tremolo picking
+    if (f2 & 0x08) { version >= 5 ? r.u8() : r.i8(); } // slides
+    if (f2 & 0x10) this.readHarmonic(version);
+    if (f2 & 0x20) { r.i8(); r.i8(); } // trill
+  }
+  readHarmonic(version) {
+    const r = this.r;
+    const t = r.i8();
+    if (version >= 5) {
+      if (t === 2) { r.u8(); r.i8(); r.u8(); }
+      else if (t === 3) { r.u8(); }
+    }
+    // GP4: single byte only
+  }
+  // ---------- mix table change (tempo capture) ----------
+  readMixTableChange(version, tick) {
+    const r = this.r;
+    let tempo = -1;
+    if (version >= 5) {
+      r.i8(); // instrument
+      this.readRSEInstrument(); // RSE instrument block
+      if (this.versionTuple[1] === 0 && this.versionTuple[0] === 5) r.skip(1);
+      const items = [];
+      for (let i = 0; i < 6; i++) items.push(r.i8()); // vol bal chorus reverb phaser tremolo
+      r.intByteSizeString(); // tempo name
+      tempo = r.i32();
+      // durations for non-null items in order
+      const order = [null, items[0], items[1], items[2], items[3], items[4], items[5], tempo];
+      // instrument has no duration; volume..tremolo then tempo
+      for (let i = 1; i < order.length; i++) if (order[i] >= 0) r.i8();
+      if (tempo >= 0 && (this.versionTuple[0] > 5 || this.versionTuple[1] > 0)) r.bool();
+      const flags = r.i8(); // mix table flags (GP4)
+      r.i8(); // wah value (GP5)
+      if (this.versionTuple[1] > 0 || this.versionTuple[0] > 5) { r.intByteSizeString(); r.intByteSizeString(); }
+    } else {
+      const vals = [];
+      for (let i = 0; i < 7; i++) vals.push(r.i8()); // instrument vol bal chorus reverb phaser tremolo
+      tempo = r.i32();
+      const items = [vals[1], vals[2], vals[3], vals[4], vals[5], vals[6], tempo];
+      for (let i = 0; i < items.length; i++) if (items[i] >= 0) r.i8();
+      if (version === 4) r.i8(); // flags
+    }
+    if (tempo >= 0) this.tempoChanges.push({ tick, tempo });
+  }
+  readRSEInstrument() {
+    const r = this.r;
+    r.i32(); r.i32(); r.i32();
+    if (this.versionTuple[0] === 5 && this.versionTuple[1] === 0 && this.versionTuple[2] === 0) { r.i16(); r.skip(1); }
+    else r.i32();
+  }
+  // ---------- beats & notes ----------
+  readDuration(flags) {
+    const code = this.r.i8();
+    const value = 1 << (code + 2);
+    const dotted = !!(flags & 0x01);
+    let tuplet = [1, 1];
+    if (flags & 0x20) {
+      const t = this.r.i32();
+      const map = { 3: [3, 2], 5: [5, 4], 6: [6, 4], 7: [7, 4], 9: [9, 8], 10: [10, 8], 11: [11, 8], 12: [12, 8], 13: [13, 8] };
+      if (map[t]) tuplet = map[t];
+    }
+    return { value, dotted, tuplet, time: durTime(value, dotted, tuplet) };
+  }
+  unpackVelocity(dyn) { return 15 + 16 * dyn - 16; } // minVelocity 15? adjusted below if needed
+  readBeat(start, track, voiceBeats, version, voiceIdx) {
+    const r = this.r;
+    const flags = r.u8();
+    let beat = voiceBeats.find(b => b.start === start);
+    if (!beat) {
+      beat = { start, dur: 4, dotted: false, tuplet: [1, 1], durTicks: QUARTER, status: 'normal', chord: null, notes: [], _voice: voiceIdx || 0 };
+      voiceBeats.push(beat);
+    }
+    if (flags & 0x40) {
+      const s = r.u8();
+      beat.status = s === 0 ? 'empty' : s === 2 ? 'rest' : 'normal';
+    }
+    const duration = this.readDuration(flags);
+    beat.dur = duration.value; beat.dotted = duration.dotted; beat.tuplet = duration.tuplet; beat.durTicks = duration.time;
+    if (flags & 0x02) beat.chord = this.readChord(track.strings.length);
+    if (flags & 0x04) r.intByteSizeString(); // text
+    if (flags & 0x08) this.readBeatEffects(version, null);
+    if (flags & 0x10) this.readMixTableChange(version, start);
+    this.readNotes(track, beat, version);
+    if (version >= 5) {
+      const f2 = r.i16();
+      if (f2 & 0x0800) r.u8(); // break secondary
+    }
+    return beat.status === 'empty' ? 0 : duration.time;
+  }
+  readNotes(track, beat, version) {
+    const r = this.r;
+    const stringFlags = r.u8();
+    for (const gs of track._gpStrings) {
+      if (stringFlags & (1 << (7 - gs.number))) {
+        const note = this.readNote(track, beat, gs, version);
+        beat.notes.push(note);
+      }
+    }
+  }
+  tiedValue(track, voiceIdx, stringNum) {
+    // search backwards through already-parsed beats of this track/voice
+    for (let mi = track.measures.length - 1; mi >= 0; mi--) {
+      const voices = track.measures[mi].voices;
+      const beats = voices[Math.min(voiceIdx, voices.length - 1)] || [];
+      for (let bi = beats.length - 1; bi >= 0; bi--) {
+        const b = beats[bi];
+        if (b.status === 'empty') continue;
+        for (const n of b.notes) if (n.string === stringNum) return n.fret;
+      }
+    }
+    return -1;
+  }
+  readNote(track, beat, gs, version) {
+    const r = this.r;
+    const flags = r.u8();
+    const note = { string: gs.number, fret: 0, type: 'normal', vel: 95 };
+    if (version >= 5) {
+      if (flags & 0x20) note.type = ['rest', 'normal', 'tie', 'dead'][r.u8()] || 'normal';
+      if (flags & 0x10) note.vel = this.unpackVelocity(r.i8());
+      if (flags & 0x20) {
+        const fret = r.i8();
+        let v = note.type === 'tie' ? this.tiedValue(track, beat._voice || 0, gs.number) : fret;
+        note.fret = (v >= 0 && v < 100) ? v : 0;
+        if (note.type === 'tie') note.type = 'tie';
+      }
+      if (flags & 0x80) { r.i8(); r.i8(); }
+      if (flags & 0x01) r.f64();
+      r.u8(); // flags2
+      if (flags & 0x08) this.readNoteEffects(version, note);
+    } else {
+      if (flags & 0x20) note.type = ['rest', 'normal', 'tie', 'dead'][r.u8()] || 'normal';
+      if (flags & 0x01) { r.i8(); r.i8(); } // time-independent duration
+      if (flags & 0x10) note.vel = this.unpackVelocity(r.i8());
+      if (flags & 0x20) {
+        const fret = r.i8();
+        let v = note.type === 'tie' ? this.tiedValue(track, beat._voice || 0, gs.number) : fret;
+        note.fret = Math.min(Math.max(v, 0), 99);
+      }
+      if (flags & 0x80) { r.i8(); r.i8(); }
+      if (flags & 0x08) this.readNoteEffects(version, note);
+    }
+    return note;
+  }
+  readVoice(start, track, voiceBeats, version, voiceIdx) {
+    const r = this.r;
+    const count = r.i32();
+    let cur = start;
+    for (let i = 0; i < count; i++) {
+      cur += this.readBeat(cur, track, voiceBeats, version, voiceIdx);
+    }
+  }
+  // ---------- tracks ----------
+  readTrackHeader(channels, version, number) {
+    const r = this.r;
+    const track = { name: '', strings: [], isPercussion: false, instrument: 0, measures: [], _gpStrings: [] };
+    if (version >= 5) {
+      if (number === 1 || (this.versionTuple[0] === 5 && this.versionTuple[1] === 0 && this.versionTuple[2] === 0)) r.skip(1);
+      const f1 = r.u8();
+      track.isPercussion = !!(f1 & 0x01);
+      track.name = r.byteSizeString(40);
+      const stringCount = r.i32();
+      for (let i = 0; i < 7; i++) {
+        const t = r.i32();
+        if (stringCount > i) { track._gpStrings.push({ number: i + 1, value: t }); track.strings.push(t); }
+      }
+      r.i32(); // port
+      const ch = this.readChannel(channels);
+      track.instrument = ch.instrument;
+      if (ch.channel % 16 === 9) track.isPercussion = true;
+      track._channel = ch.channel;
+      r.i32(); r.i32(); // frets, capo
+      this.readColor();
+      r.i16(); // settings flags
+      r.u8(); r.u8(); // auto accentuation, bank
+      r.u8(); // humanize
+      r.i32(); r.i32(); r.i32(); // clef transpose x2, unknown
+      r.skip(12);
+      this.readRSEInstrument();
+      if (this.versionTuple[1] > 0 || this.versionTuple[0] > 5) {
+        for (let i = 0; i < 4; i++) r.i8(); // equalizer(4)
+        r.intByteSizeString(); r.intByteSizeString(); // RSE effect name/category
+      }
+    } else {
+      const flags = r.u8();
+      track.isPercussion = !!(flags & 0x01);
+      track.name = r.byteSizeString(40);
+      const stringCount = r.i32();
+      for (let i = 0; i < 7; i++) {
+        const t = r.i32();
+        if (stringCount > i) { track._gpStrings.push({ number: i + 1, value: t }); track.strings.push(t); }
+      }
+      r.i32(); // port
+      const ch = this.readChannel(channels);
+      track.instrument = ch.instrument;
+      if (ch.channel % 16 === 9) track.isPercussion = true;
+      track._channel = ch.channel;
+      r.i32(); r.i32(); // frets, capo
+      this.readColor();
+    }
+    return track;
+  }
+  // ---------- songs ----------
+  parse() {
+    const r = this.r;
+    this.versionStr = r.version();
+    const vt = VERSIONS[this.versionStr];
+    if (!vt) throw new Error('Unsupported Guitar Pro version: ' + this.versionStr);
+    this.versionTuple = vt;
+    const major = vt[0];
+    const song = { title: '', artist: '', tempo: 120, tempoChanges: [], headers: [], tracks: [] };
+    const out = major === 5 ? this.parseGP5(song) : major === 4 ? this.parseGP4(song) : this.parseGP3(song);
+    out.tempoChanges = this.tempoChanges;
+    return out;
+  }
+  parseGP3(song) {
+    const r = this.r;
+    this.readInfo(song, false);
+    this.tripletFeel = r.bool() ? 1 : 0;
+    song.tempo = r.i32();
+    r.i32(); // key
+    const channels = this.readMidiChannels();
+    const measureCount = r.i32();
+    const trackCount = r.i32();
+    for (let i = 0; i < measureCount; i++) song.headers.push(this.readMeasureHeaderGP3(i + 1, song.headers));
+    for (let i = 0; i < trackCount; i++) song.tracks.push(this.readTrackHeader(channels, 3, i + 1));
+    this.readAllMeasures(song, 3);
+    return song;
+  }
+  parseGP4(song) {
+    const r = this.r;
+    this.readClipboard();
+    this.readInfo(song, false);
+    this.tripletFeel = r.bool() ? 1 : 0;
+    this.readLyrics();
+    song.tempo = r.i32();
+    r.i32(); // key
+    r.i8(); // octave
+    const channels = this.readMidiChannels();
+    const measureCount = r.i32();
+    const trackCount = r.i32();
+    for (let i = 0; i < measureCount; i++) song.headers.push(this.readMeasureHeaderGP3(i + 1, song.headers));
+    for (let i = 0; i < trackCount; i++) song.tracks.push(this.readTrackHeader(channels, 4, i + 1));
+    this.readAllMeasures(song, 4);
+    return song;
+  }
+  parseGP5(song) {
+    const r = this.r;
+    const vt = this.versionTuple;
+    if (this.versionStr.startsWith('CLIPBOARD')) this.readClipboard();
+    this.readInfo(song, true);
+    this.readLyrics();
+    if (vt[1] > 0 || vt[0] > 5) { // RSE master effect (5.1+)
+      r.i32(); r.i32();
+      for (let i = 0; i < 11; i++) r.i8();
+    }
+    // page setup
+    r.i32(); r.i32(); r.i32(); r.i32(); r.i32(); r.i32(); r.i32(); r.i16();
+    for (let i = 0; i < 10; i++) r.intByteSizeString();
+    r.intByteSizeString(); // tempo name
+    song.tempo = r.i32();
+    if (vt[1] > 0 || vt[0] > 5) r.bool(); // hide tempo
+    r.i8(); // key
+    r.i32(); // octave
+    const channels = this.readMidiChannels();
+    for (let i = 0; i < 19; i++) r.i16(); // directions
+    r.i32(); // master reverb
+    const measureCount = r.i32();
+    const trackCount = r.i32();
+    for (let i = 0; i < measureCount; i++) song.headers.push(this.readMeasureHeaderGP5(i + 1, song.headers));
+    for (let i = 0; i < trackCount; i++) song.tracks.push(this.readTrackHeader(channels, 5, i + 1));
+    r.skip(vt[1] === 0 && vt[0] === 5 ? 2 : 1);
+    this.readAllMeasures(song, 5);
+    return song;
+  }
+  readMeasureHeaderGP5(number, headers) {
+    const r = this.r;
+    const prev = headers.length ? headers[headers.length - 1] : null;
+    if (prev) r.skip(1);
+    const flags = r.u8();
+    const h = {
+      number, num: prev ? prev.num : 4, den: prev ? prev.den : 4,
+      isRepeatOpen: !!(flags & 0x04), repeatClose: -1, repeatAlternative: 0,
+      marker: null, hasDoubleBar: !!(flags & 0x80), start: 0, length: 0,
+    };
+    if (flags & 0x01) h.num = r.i8();
+    if (flags & 0x02) h.den = r.i8();
+    if (flags & 0x08) h.repeatClose = r.i8();
+    if (flags & 0x20) h.marker = this.readMarker();
+    if (flags & 0x40) { r.i8(); r.i8(); }
+    if (flags & 0x10) h.repeatAlternative = r.u8();
+    if (h.repeatClose > -1) h.repeatClose -= 1;
+    if (flags & 0x03) { r.u8(); r.u8(); r.u8(); r.u8(); } // beams
+    if (!(flags & 0x10)) r.skip(1);
+    r.u8(); // triplet feel
+    h.length = h.num * durTime(h.den, false, [1, 1]);
+    return h;
+  }
+  readAllMeasures(song, version) {
+    let start = QUARTER;
+    for (const header of song.headers) {
+      header.start = start;
+      for (const track of song.tracks) {
+        const measure = { voices: [[], []] };
+        track.measures.push(measure);
+        if (version >= 5) {
+          this.readVoice(start, track, measure.voices[0], version, 0);
+          this.readVoice(start, track, measure.voices[1], version, 1);
+          this.r.u8(); // line break (may be absent at EOF — tolerate)
+        } else {
+          this.readVoice(start, track, measure.voices[0], version, 0);
+        }
+      }
+      start += header.length;
+    }
+    song.totalTicks = start - QUARTER;
+  }
+}
+
+function parseGP(buf) {
+  return new GPFile(buf).parse();
+}
+
+
+
+/* ============ File loading ============
+   Text tabs (.txt): lines like  e|---2---4-| are read string by string;
+   fret numbers are taken in order and laid out as 8th notes.
+   Guitar Pro files: recognised by header, loaded by name (see Help). */
+function parseTextTab(text){
+  var lines=text.split(/\r?\n/), rows={};
+  var order=[1,2,3,4,5,6], labels={e:1,B:2,G:3,D:4,A:5,E:6};
+  lines.forEach(function(line){
+    var m=line.match(/^\s*([eEBGDA])\s*\|(.*)$/);
+    if(!m) return;
+    var s=labels[m[1]]; if(!s) return;
+    var body=m[2], nums=[], re=/\d+/g, mm;
+    while((mm=re.exec(body))!==null){ nums.push({pos:mm.index, f:parseInt(mm[0],10)}); }
+    if(!rows[s]) rows[s]=[];
+    nums.forEach(function(n){ rows[s].push(n); });
+  });
+  var events=[];
+  order.forEach(function(s){
+    (rows[s]||[]).forEach(function(n){ events.push({col:n.pos, s:s, f:n.f}); });
+  });
+  events.sort(function(a,b){ return a.col-b.col; });
+  if(events.length<3) return null;
+  var notes=[], step=0;
+  var lastCol=null;
+  events.forEach(function(ev){
+    if(lastCol!==null && ev.col!==lastCol) step++;
+    lastCol=ev.col;
+    notes.push({b:step*0.5, s:ev.s, f:Math.min(ev.f,24)});
+  });
+  return {notes:notes, beats:(step+1)*0.5+2};
+}
+var fileInput=document.getElementById("fileInput");
+fileInput.addEventListener("change", function(){
+  var file=fileInput.files && fileInput.files[0];
+  if(!file) return;
+  var name=file.name;
+  var isText=/\.(txt|tab)$/i.test(name);
+  var isJson=/\.json$/i.test(name);
+  var reader=new FileReader();
+  reader.onload=function(){
+    try{
+      if(isJson){
+        var data=JSON.parse(reader.result);
+        var arr=data.notes||data.guitar;
+        if(!arr||!arr.length) throw new Error("no notes");
+        var jtracks=[{key:"g", name:"Guitar", kind:"lead", notes:withMidi(arr)}];
+        if(data.rhythm&&data.rhythm.length) jtracks.push({key:"r", name:"Rhythm", kind:"pluck", notes:withMidi(data.rhythm)});
+        if(data.bass&&data.bass.length) jtracks.push({key:"b", name:"Bass", kind:"bass", notes:withMidi(data.bass)});
+        song={title:name.replace(/\.json$/i,""), sub:"Loaded from file · one song at a time", bpm:data.bpm||110,
+          totalBeats:data.totalBeats|| (Math.max.apply(null,arr.map(function(n){return n.b;}))+2),
+          follow:0, tracks:jtracks};
+        state.bpm=song.bpm; tempoSlider.value=state.bpm; tempoVal.textContent=state.bpm+" BPM";
+        finishLoad(name,true);
+      } else if(isText){
+        var parsed=parseTextTab(String(reader.result));
+        if(!parsed) { statusLine.textContent="That text file has no tab lines (like e|---2---|) in it."; return; }
+        song={title:name.replace(/\.(txt|tab)$/i,""), sub:"Loaded from your tab file · plays note-for-note", bpm:110,
+          totalBeats:parsed.beats, follow:0,
+          tracks:[{key:"g", name:"Guitar", kind:"lead", notes:withMidi(parsed.notes)}]};
+        state.bpm=110; tempoSlider.value=110; tempoVal.textContent="110 BPM";
+        finishLoad(name,true);
+      } else {
+        /* Guitar Pro binary (.gp3/.gp4/.gp5): read every instrument in the file */
+        var gparsed=null;
+        try { gparsed=parseGP(reader.result); } catch(e) { gparsed=null; }
+        if(gparsed){
+          song=gpToSong(gparsed, name.replace(/\.(gp3|gp4|gp5)$/i,""));
+          state.bpm=Math.max(40, Math.min(200, song.bpm));
+          tempoSlider.value=state.bpm; tempoVal.textContent=state.bpm+" BPM";
+          finishLoad(name,true);
+        } else if(/\.(gp|gpx|gp7)$/i.test(name)){
+          statusLine.textContent="That's a newer Guitar Pro file (.gp/.gpx) — this player reads .gp3, .gp4 and .gp5. On Ultimate Guitar, grab the .gp5 download of the song if one's offered.";
+        } else {
+          statusLine.textContent="Couldn't read that Guitar Pro file — it may be damaged. Try downloading it again.";
+        }
+      }
+    }catch(e){
+      statusLine.textContent="Couldn't read that file — try a plain .txt tab.";
+    }
+  };
+  reader.onerror=function(){ statusLine.textContent="Couldn't read that file."; };
+  if(isText||isJson) reader.readAsText(file); else reader.readAsArrayBuffer(file);
+  fileInput.value="";
+});
+/* Turn a parsed Guitar Pro song into this player's song shape.
+   Ticks are 960 per beat and the first bar starts at tick 960. */
+function isBassTrack(t){
+  if(/bass/i.test(t.name||"")) return true;
+  if(!t.strings.length) return false;
+  var mn=Math.min.apply(null, t.strings);
+  return mn<=33 && t.strings.length<=5;
+}
+function gpToSong(parsed, fallbackTitle){
+  var tracks=[];
+  parsed.tracks.forEach(function(t, i){
+    var isDrums=!!t.isPercussion, notes=[];
+    t.measures.forEach(function(meas){
+      meas.voices.forEach(function(beats){
+        beats.forEach(function(b){
+          if(b.status!=="normal") return;
+          var beat=(b.start-960)/960;
+          b.notes.forEach(function(n){
+            if(n.type==="tie") return;
+            if(isDrums) notes.push({b:beat, d:(t.strings[n.string-1]||0)+n.fret});
+            else notes.push({b:beat, s:n.string, f:n.fret, m:(t.strings[n.string-1]||0)+n.fret, dead:n.type==="dead"});
+          });
+        });
+      });
+    });
+    notes.sort(function(a,b2){ return a.b-b2.b; });
+    if(!notes.length && !isDrums) return;
+    tracks.push({
+      key:"t"+i, name:t.name||("Track "+(i+1)),
+      kind: isDrums? "drums" : isBassTrack(t)? "bass" : "pluck",
+      notes:notes
+    });
+  });
+  var follow=0, best=-1;
+  tracks.forEach(function(t,i){ if(t.kind!=="drums" && t.notes.length>best){ best=t.notes.length; follow=i; } });
+  if(tracks.length && tracks[follow].kind==="pluck") tracks[follow].kind="lead";
+  var title=(parsed.title||fallbackTitle||"Loaded song");
+  if(parsed.artist) title+=" — "+parsed.artist;
+  return {
+    title:title,
+    sub:"Guitar Pro file · "+tracks.length+" instrument"+(tracks.length===1?"":"s")+" · tap a Band button to hear one part on its own",
+    bpm:parsed.tempo||120,
+    totalBeats:Math.max(4, Math.round((parsed.totalTicks||3840)/960)+1),
+    follow:follow, tracks:tracks
+  };
+}
+function finishLoad(name, ok){
+  document.querySelector("header .song").firstChild.textContent="🎸 "+song.title+" ";
+  document.getElementById("songSub").textContent=song.sub;
+  document.querySelector("header .pill").textContent="Your song — loaded from file";
+  state.trackOn={}; buildMixer(); ensureGains();
+  state.beat=0; loopPass++; fired={}; setPlaying(false); render();
+  statusLine.textContent="Loaded "+name+" — press Play ▶";
+}
+
+/* Help */
+var helpSheet=document.getElementById("helpSheet");
+document.getElementById("helpBtn").addEventListener("click", function(){ helpSheet.classList.add("open"); });
+document.getElementById("helpClose").addEventListener("click", function(){ helpSheet.classList.remove("open"); });
+helpSheet.addEventListener("click", function(e){ if(e.target===helpSheet) helpSheet.classList.remove("open"); });
+
+/* ============ Tuner (phone microphone, standard tuning) ============ */
+var STR_FREQ = {6:82.41, 5:110.00, 4:146.83, 3:196.00, 2:246.94, 1:329.63};
+var STR_LABEL = {6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"};
+var tuner = { on:false, str:null, stream:null, ctx:null, analyser:null, raf:null, buf:null };
+var tunerSheet=document.getElementById("tunerSheet"),
+    micBtn=document.getElementById("micBtn"),
+    tuneNote=document.getElementById("tuneNote"),
+    tuneHz=document.getElementById("tuneHz"),
+    tuneVerdict=document.getElementById("tuneVerdict"),
+    tuneMsg=document.getElementById("tuneMsg"),
+    needle=document.getElementById("needle");
+
+document.querySelectorAll(".strBtn").forEach(function(b){
+  b.addEventListener("click", function(){
+    tuner.str=+b.getAttribute("data-str");
+    document.querySelectorAll(".strBtn").forEach(function(x){ x.classList.toggle("on", x===b); });
+    tuneVerdict.className=""; tuneVerdict.textContent="Now play the "+STR_LABEL[tuner.str]+" string on its own";
+    if(!tuner.on) tuneMsg.textContent="Tap Start listening, then play the string.";
+    /* Manual mode, like Fender Tune: tapping a string also sounds the
+       note that string should make, so you can tune by ear to it. */
+    try {
+      audio();
+      var midi={6:40,5:45,4:50,3:55,2:59,1:64}[tuner.str];
+      pluck(midi, master, 0.55, false);
+    } catch(e){}
+  });
+});
+document.getElementById("tunerBtn").addEventListener("click", function(){ tunerSheet.classList.add("open"); });
+document.getElementById("tunerClose").addEventListener("click", closeTuner);
+tunerSheet.addEventListener("click", function(e){ if(e.target===tunerSheet) closeTuner(); });
+function closeTuner(){ stopTuner(); tunerSheet.classList.remove("open"); }
+
+micBtn.addEventListener("click", function(){ tuner.on? stopTuner() : startTuner(); });
+
+function startTuner(){
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+    tuneMsg.textContent="This browser can't use the microphone here. Open Guitar Buddy in Chrome or Safari on the phone and try again.";
+    return;
+  }
+  navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false, noiseSuppression:false, autoGainControl:false}})
+  .then(function(stream){
+    tuner.stream=stream;
+    tuner.ctx = AC || new (window.AudioContext||window.webkitAudioContext)();
+    if(tuner.ctx.state==="suspended") tuner.ctx.resume();
+    var src=tuner.ctx.createMediaStreamSource(stream);
+    tuner.analyser=tuner.ctx.createAnalyser();
+    tuner.analyser.fftSize=4096;
+    tuner.buf=new Float32Array(tuner.analyser.fftSize);
+    src.connect(tuner.analyser);
+    tuner.on=true;
+    micBtn.textContent="⏹ Stop listening"; micBtn.classList.add("listening");
+    tuneMsg.textContent="Listening… play one string at a time, close to the phone.";
+    tuneLoop();
+  })
+  .catch(function(){
+    tuneMsg.textContent="The microphone was blocked. Allow microphone access for this page (the lock/site icon in the browser), then tap Start listening again. Nothing is recorded — the sound never leaves the phone.";
+  });
+}
+function stopTuner(){
+  tuner.on=false;
+  if(tuner.raf) cancelAnimationFrame(tuner.raf);
+  if(tuner.stream){ tuner.stream.getTracks().forEach(function(t){ t.stop(); }); tuner.stream=null; }
+  micBtn.textContent="🎤 Start listening"; micBtn.classList.remove("listening");
+}
+/* Autocorrelation pitch detection */
+function detectPitch(buf, sampleRate){
+  var SIZE=buf.length, rms=0, i;
+  for(i=0;i<SIZE;i++) rms+=buf[i]*buf[i];
+  rms=Math.sqrt(rms/SIZE);
+  if(rms<0.012) return -1; /* too quiet */
+  var r1=0, r2=SIZE-1, th=0.2;
+  for(i=0;i<SIZE/2;i++){ if(Math.abs(buf[i])<th){ r1=i; break; } }
+  for(i=1;i<SIZE/2;i++){ if(Math.abs(buf[SIZE-i])<th){ r2=SIZE-i; break; } }
+  var b=buf.slice(r1,r2), N=b.length;
+  if(N<64) return -1;
+  var corr=new Float32Array(N), bestOff=-1, bestCorr=0, lastCorr=1;
+  for(var lag=0; lag<N; lag++){
+    var c=0;
+    for(i=0;i<N-lag;i++) c+=b[i]*b[i+lag];
+    corr[lag]=c;
+    if(lag>8 && c>bestCorr){ bestCorr=c; bestOff=lag; }
+  }
+  if(bestOff<=0) return -1;
+  /* parabolic interpolation around the peak */
+  var x1=corr[bestOff-1]||0, x2=corr[bestOff], x3=corr[bestOff+1]||0;
+  var shift=(x1-x3)/(2*(x1-2*x2+x3));
+  if(!isFinite(shift)) shift=0;
+  var freq=sampleRate/(bestOff+shift);
+  return (freq>55 && freq<450)? freq : -1;
+}
+function tuneLoop(){
+  if(!tuner.on) return;
+  tuner.analyser.getFloatTimeDomainData(tuner.buf);
+  var f=detectPitch(tuner.buf, tuner.ctx.sampleRate);
+  if(f>0){
+    var midiFloat=69+12*Math.log2(f/440);
+    var midi=Math.round(midiFloat);
+    var heard=NOTE_NAMES[((midi%12)+12)%12]+(Math.floor(midi/12)-1);
+    tuneNote.textContent=heard;
+    tuneHz.textContent=f.toFixed(1)+" Hz";
+    /* judge against the picked string; if none picked, judge against the nearest string */
+    var targetStr=tuner.str, best=1e9;
+    if(!targetStr){
+      for(var s=1;s<=6;s++){ var d=Math.abs(1200*Math.log2(f/STR_FREQ[s])); if(d<best){ best=d; targetStr=s; } }
+    }
+    var cents=1200*Math.log2(f/STR_FREQ[targetStr]);
+    var clamped=Math.max(-50, Math.min(50, cents));
+    needle.style.left="calc("+(50+clamped)+"% - 4px)";
+    if(Math.abs(cents)<=6){
+      tuneVerdict.className="good";
+      tuneVerdict.textContent="✓ In tune — "+STR_LABEL[targetStr]+" string sounds right";
+    } else if(cents<0){
+      tuneVerdict.className="low";
+      tuneVerdict.textContent="▼ Too low — tighten the "+STR_LABEL[targetStr]+" string a little";
+    } else {
+      tuneVerdict.className="high";
+      tuneVerdict.textContent="▲ Too high — loosen the "+STR_LABEL[targetStr]+" string a little";
+    }
+  }
+  tuner.raf=requestAnimationFrame(tuneLoop);
+}
+
+/* Keyboard: space = play/pause */
+document.addEventListener("keydown", function(e){
+  if(e.code==="Space" && !/INPUT|BUTTON/.test(document.activeElement.tagName)){ e.preventDefault(); setPlaying(!state.playing); }
+});
+
+buildMixer();
+render();
+if("serviceWorker" in navigator && /^https?:$/.test(location.protocol)){
+  navigator.serviceWorker.register("gb-sw.js").catch(function(){});
+}
+</script>
+</body>
+</html>
