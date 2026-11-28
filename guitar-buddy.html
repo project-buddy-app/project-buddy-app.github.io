@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Guitar Buddy v3 — 2026-11-28: full-neck landscape strip (Dave's reference layout), human playing feel, Clean/Distorted tone -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -129,25 +130,51 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
   #nowNote{font-size:15px}
   #nextLine{display:none}
 }
+/* Landscape, Dave's reference layout: slim top bar, the neck strip on top
+   taking the room, controls as slim rows along the bottom. */
+@media (orientation:landscape){
+  header{padding:4px 12px}
+  header .sub{display:none}
+  #songSub{display:none}
+  .song{font-size:15px}
+  header .pill{font-size:11px;padding:3px 9px}
+  #nowNote{font-size:16px}
+  #nextLine{font-size:12px}
+  #transport{padding:5px 10px calc(5px + env(safe-area-inset-bottom))}
+  #progRow{margin-bottom:4px}
+  #progTime{min-width:78px;font-size:12px}
+  .ctrlRow{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:2px}
+  .ctrlRow>*{flex:0 0 auto}
+  #lowerRow{margin-top:4px}
+}
 @media (max-height:480px) and (orientation:landscape){
   header{padding:3px 10px}
   #boardWrap{padding:4px 8px 2px}
   #nowNote{font-size:15px}
   #tabStrip{display:none}
   #transport{padding:5px 8px}
-  .btn{padding:5px 10px;height:40px}
-  #playBtn{padding:5px 18px;font-size:16px;min-width:108px;height:40px}
-  .seg,.seg button,.switchRow{height:40px}
-  .mix button{height:40px}
-  #ugLink{height:40px}
-  .ctrlRow{gap:6px}
+  .btn{padding:4px 8px;height:38px;font-size:13px}
+  #playBtn{padding:4px 12px;font-size:15px;min-width:100px;height:38px}
+  .seg,.seg button,.switchRow{height:38px}
+  .mix button{height:38px}
+  #ugLink{height:38px;font-size:13px;padding:4px 10px}
+  .ctrlRow{gap:5px}
   .grp>span{display:none}
-  .seg button{padding:6px 8px}
-  #tempoSlider{width:78px}
-  .switchRow{padding:2px 8px}
+  .grp{gap:2px}
+  .seg button{padding:4px 7px;font-size:12px}
+  #tempoSlider{width:60px}
+  #tempoVal{min-width:46px;font-size:11px}
+  .switchRow{padding:2px 7px}
   #progRow{margin-bottom:4px}
+  #progTime{min-width:64px;font-size:11px}
   #lowerRow{margin-top:5px}
-  .mix button{padding:4px 8px}
+  .mix button{padding:4px 7px;font-size:12px}
+  .mix .mlab{display:none}
+  /* Dave asked for smaller buttons in landscape — the global 44px
+     touch-target floor gives way here, deliberately */
+  #transport .btn, #transport .seg button, #transport .mix button, #playBtn{min-height:38px}
+  #transport .tgl{min-height:26px}
+  header .btn{height:32px;min-height:32px;padding:2px 10px}
 }
 @media (prefers-reduced-motion:reduce){ #needle{transition:none} .tgl::after{transition:none} }
 </style>
@@ -196,6 +223,12 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
       </div>
     </div>
 
+    <div class="grp"><span>Guitar tone</span>
+      <div class="seg" id="toneSeg">
+        <button type="button" data-tone="clean" class="on">Clean</button>
+        <button type="button" data-tone="dist">Distorted</button>
+      </div>
+    </div>
     <div class="grp"><span>Neck</span>
       <div class="seg" role="group" aria-label="Left or right handed neck">
         <button type="button" id="handR" class="on">Right hand</button>
@@ -270,6 +303,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
       <li><b>Speed</b> — slide it down to slow the song down while you learn it. The pitch stays the same.</li>
       <li><b>Band buttons</b> — tap Bass, Drums or another part off to hear just your guitar part on its own. Tap again to bring them back.</li>
       <li><b>Right hand / Left hand</b> — flips the whole neck over, so a left-handed guitar sits the way you hold it.</li>
+      <li><b>Guitar tone</b> — Clean is the plain guitar sound. Distorted runs the guitar tracks through a distortion stage, for rock songs. The bass and drums stay clean either way.</li>
       <li><b>Notes coming up</b> — ON shows the next notes early as dim dots, so your fingers can get there in time. OFF shows only the note playing right now.</li>
       <li><b>🎤 Tuner</b> — tunes your real guitar through the phone's microphone. Standard tuning (E A D G B e): pick a string, play it on its own, and it tells you plainly — too low, too high, or in tune.</li>
     </ul>
@@ -347,7 +381,7 @@ function followNotes(){ return song.tracks[song.follow].notes; }
 /* ============ State ============ */
 var state = {
   playing:false, beat:0,
-  speed:100, lefty:false, upcoming:true,
+  speed:100, lefty:false, upcoming:true, tone:"clean",
   trackOn:{}
 };
 
@@ -928,6 +962,13 @@ var SAMPLES={g:{40:"//uQZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWGluZwAAAA8A
    feedback loop that smooths it a little every pass — the same physics
    as a string losing energy to the air. Rendered once per note, cached. */
 var AC=null, master=null, playBus=null, trackGains={};
+var toneBus=null, toneShaper=null, tonePost=null;
+function makeToneCurve(t){
+  if(t!=="dist"){ var id=new Float32Array(2); id[0]=-1; id[1]=1; return id; }
+  var n=512, c=new Float32Array(n), k=55;
+  for(var i=0;i<n;i++){ var x=i/(n-1)*2-1; c[i]=(1+k)*x/(1+k*Math.abs(x)); }
+  return c;
+}
 function audio(){
   if(AC) { if(AC.state==="suspended") AC.resume(); return AC; }
   AC = new (window.AudioContext||window.webkitAudioContext)();
@@ -936,9 +977,23 @@ function audio(){
   comp.connect(AC.destination);
   master = AC.createGain(); master.gain.value=0.9; master.connect(comp);
   playBus = AC.createGain(); playBus.gain.value=1; playBus.connect(master);
+  /* guitar tone: clean samples, with an optional distortion stage the
+     guitar tracks (and only the guitar tracks) run through */
+  toneBus = AC.createGain();
+  toneShaper = AC.createWaveShaper(); toneShaper.curve=makeToneCurve(state.tone);
+  tonePost = AC.createGain(); tonePost.gain.value = state.tone==="dist"? 0.55 : 0.9;
+  toneBus.connect(toneShaper); toneShaper.connect(tonePost); tonePost.connect(playBus);
   ensureGains();
   preloadSamples();
   return AC;
+}
+function setTone(t){
+  state.tone=t;
+  document.querySelectorAll("#toneSeg button").forEach(function(b){
+    b.classList.toggle("on", b.getAttribute("data-tone")===t);
+  });
+  if(toneShaper){ toneShaper.curve=makeToneCurve(t); tonePost.gain.value = t==="dist"? 0.55 : 0.9; }
+  savePrefs();
 }
 function ensureGains(){
   if(!AC || !playBus) return;
@@ -946,7 +1001,8 @@ function ensureGains(){
     if(!trackGains[tr.key]){
       var g=AC.createGain();
       g.gain.value = state.trackOn[tr.key]===false ? 0 : 0.9;
-      g.connect(playBus); trackGains[tr.key]=g;
+      var dest = (tr.kind==="lead" || tr.kind==="pluck") && toneBus ? toneBus : playBus;
+      g.connect(dest); trackGains[tr.key]=g;
     }
   });
 }
@@ -1089,6 +1145,7 @@ function secToBeat(sec){
 function totalSec(){ return beatToSec(song.totalBeats); }
 
 var sched={ timer:null, anchorTime:0, anchorBeat:0, idx:{}, drumNext:0 };
+function feelSeed(x){ var s=Math.sin(x)*43758.5453; return s-Math.floor(s); }
 function posBeat(){
   if(!state.playing) return state.beat;
   return sched.anchorBeat + secToBeat(AC.currentTime - sched.anchorTime);
@@ -1110,16 +1167,42 @@ function schedule(){
     }
     var i=sched.idx[tr.key]||0;
     while(i<tr.notes.length && tr.notes[i].b<horizonBeat){
-      var n=tr.notes[i];
-      if(state.trackOn[tr.key] && n.b>=sched.anchorBeat-0.001){
-        var when=sched.anchorTime + beatToSecFrom(n.b);
-        if(when>=AC.currentTime-0.05){
-          if(tr.kind==="drums") drumHitAt(n.d, dest, when);
-          else if(tr.kind==="bass") bassAt(n.m, dest, 0.62, when);
-          else pluckAt(n.m, dest, tr.kind==="lead"? 0.55 : 0.26, when, !!n.dead);
+      var n0=tr.notes[i];
+      var j=i+1;
+      while(j<tr.notes.length && Math.abs(tr.notes[j].b-n0.b)<0.001) j++;
+      if(state.trackOn[tr.key] && n0.b>=sched.anchorBeat-0.001){
+        var when0=sched.anchorTime + beatToSecFrom(n0.b);
+        if(when0>=AC.currentTime-0.05){
+          /* The beat (drums, tempo) stays exact — the GUITAR breathes
+             around it like a real player: a hair early or late, every
+             hit a slightly different strength, downbeats leaned on,
+             and chords rolled across the strings instead of slammed. */
+          var isDrums=tr.kind==="drums";
+          var micro=0, velMul=1;
+          if(!isDrums){
+            var fr=feelSeed(n0.b*127.1 + song.tracks.indexOf(tr)*311.7);
+            micro=(fr-0.35)*0.008;
+            velMul=0.88 + fr*0.2;
+            if(Math.abs(n0.b%4)<0.01) velMul*=1.07;
+            if(tr.kind==="bass") micro*=0.5;
+          }
+          var group=tr.notes.slice(i,j);
+          if(group.length>1 && (tr.kind==="lead" || tr.kind==="pluck")){
+            group.sort(function(a,b){ return a.m-b.m; });
+            group.forEach(function(n,ix){
+              pluckAt(n.m, dest, (tr.kind==="lead"? 0.55 : 0.26)*velMul, when0+micro+ix*0.007, !!n.dead);
+            });
+          } else {
+            group.forEach(function(n){
+              var when=when0+micro;
+              if(tr.kind==="drums") drumHitAt(n.d, dest, when);
+              else if(tr.kind==="bass") bassAt(n.m, dest, 0.62*velMul, when);
+              else pluckAt(n.m, dest, (tr.kind==="lead"? 0.55 : 0.26)*velMul, when, !!n.dead);
+            });
+          }
         }
       }
-      i++;
+      i=j;
     }
     sched.idx[tr.key]=i;
   });
@@ -1214,9 +1297,72 @@ function nextNotesText(){
   list.sort(function(a,b){ return a.b-b.b; });
   return list.slice(0,4);
 }
+/* Full-neck strip (wide screens / landscape): the whole 24-fret neck at
+   true spacing, the shape Dave picked from his reference app. */
+function drawNeckFull(active, upcoming, W, H){
+  svg.setAttribute("viewBox","0 0 "+W+" "+H);
+  while(svg.firstChild) svg.removeChild(svg.firstChild);
+  var padL=state.lefty? 14:44, padR=state.lefty? 44:14;
+  var top=14, bot=18, boardW=W-padL-padR;
+  var norm=1-Math.pow(2,-24/12);
+  function FX(f){ var t=(1-Math.pow(2,-f/12))/norm; return state.lefty ? (W-padR - t*boardW) : (padL + t*boardW); }
+  function CX(f){ return (FX(f-1)+FX(f))/2; }
+  function FW(f){ return Math.abs(FX(f)-FX(f-1)); }
+  var rowH=(H-top-bot)/5;
+  function SY(s){ return top + (6-s)*rowH; }
+  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"#33200f"}));
+  svg.appendChild(el("rect",{x:0,y:top-8,width:W,height:H-top-bot+16,fill:"#402a12"}));
+  [3,5,7,9,15,17,19,21].forEach(function(f){
+    svg.appendChild(el("circle",{cx:CX(f),cy:(top+H-bot)/2,r:4,fill:"#d8cdb2",opacity:.5}));
+  });
+  [12,24].forEach(function(f){
+    svg.appendChild(el("circle",{cx:CX(f),cy:(top+H-bot)/2-rowH,r:4,fill:"#d8cdb2",opacity:.5}));
+    svg.appendChild(el("circle",{cx:CX(f),cy:(top+H-bot)/2+rowH,r:4,fill:"#d8cdb2",opacity:.5}));
+  });
+  for(var f=1; f<=24; f++){
+    var x=FX(f);
+    svg.appendChild(el("line",{x1:x,y1:top-6,x2:x,y2:H-bot+6,stroke:"#c8c2b4","stroke-width": f===24? 3:1.6}));
+  }
+  [1,3,5,7,9,12,15,17,19,21,24].forEach(function(f){
+    var t=el("text",{x:CX(f),y:H-4,"text-anchor":"middle","font-size":10,fill:"#8fb8dd"});
+    t.textContent=f; svg.appendChild(t);
+  });
+  var nx=FX(0);
+  svg.appendChild(el("rect",{x:state.lefty? nx-2 : nx-4,y:top-8,width:6,height:H-top-bot+16,fill:"#e8e0cc",rx:2}));
+  var names={6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"};
+  for(var s=1;s<=6;s++){
+    var y=SY(s);
+    svg.appendChild(el("line",{x1:4,y1:y,x2:W-4,y2:y,stroke: s>=5? "#c9973f":"#ddd6c4","stroke-width":(7-s)*0.7+0.8,opacity:.95}));
+    var lab=el("text",{x:state.lefty? W-16:16,y:y+4,"text-anchor":"middle","font-size":12,"font-weight":"bold",fill:"#eaf3ff"});
+    lab.textContent=names[s]; svg.appendChild(lab);
+  }
+  function dot(n, kind){
+    var y=SY(n.s), x, r;
+    if(n.f===0){ x = state.lefty? FX(0)+14 : FX(0)-14; r=Math.min(rowH*0.4, 13); }
+    else {
+      if(n.f>24) return;
+      x=CX(n.f); r=Math.max(4.5, Math.min(FW(n.f)*0.36, rowH*0.42, 15));
+    }
+    if(n.dead){
+      var tx=el("text",{x:x,y:y+r*0.5,"text-anchor":"middle","font-size":r*1.5,"font-weight":"bold",fill:"#e4572e"});
+      tx.textContent="✕"; svg.appendChild(tx); return;
+    }
+    if(kind==="next"){
+      svg.appendChild(el("circle",{cx:x,cy:y,r:r*0.85,fill:"#ffd23f",opacity:.30,stroke:"#ffd23f","stroke-width":1.5}));
+      if(r>=6.5){ var tt=el("text",{x:x,y:y+r*0.36,"text-anchor":"middle","font-size":r*0.95,"font-weight":"bold",fill:"#eaf3ff",opacity:.85}); tt.textContent=n.f; svg.appendChild(tt); }
+    } else {
+      svg.appendChild(el("circle",{cx:x,cy:y,r:r+3,fill:"none",stroke:"#ffffff","stroke-width":2,opacity:.85}));
+      svg.appendChild(el("circle",{cx:x,cy:y,r:r,fill:"#ffd23f",stroke:"#8a5c00","stroke-width":1.5}));
+      if(r>=6.5){ var tn=el("text",{x:x,y:y+r*0.38,"text-anchor":"middle","font-size":r*1.0,"font-weight":"bold",fill:"#1c1200"}); tn.textContent=n.f; svg.appendChild(tn); }
+    }
+  }
+  upcoming.forEach(function(n){ dot(n,"next"); });
+  active.forEach(function(n){ dot(n,"now"); });
+}
 function drawNeck(active, upcoming){
   var W=boardBox.clientWidth, H=boardBox.clientHeight;
   if(W<50||H<50) return;
+  if(W>=560){ drawNeckFull(active, upcoming, W, H); return; }
   svg.setAttribute("viewBox","0 0 "+W+" "+H);
   while(svg.firstChild) svg.removeChild(svg.firstChild);
   /* window: follow the frets in play */
@@ -1361,17 +1507,36 @@ var handR=document.getElementById("handR"), handL=document.getElementById("handL
 function setHand(lefty){
   state.lefty=lefty;
   handR.classList.toggle("on",!lefty); handL.classList.toggle("on",lefty);
+  savePrefs();
   render();
 }
 handR.addEventListener("click", function(){ setHand(false); });
 handL.addEventListener("click", function(){ setHand(true); });
+/* remember the player's own setup (hand, tone, upcoming-notes) between visits */
+function savePrefs(){ try{ localStorage.setItem("gb.prefs", JSON.stringify({lefty:state.lefty, tone:state.tone, upcoming:state.upcoming})); }catch(e){} }
+document.querySelectorAll("#toneSeg button").forEach(function(b){
+  b.addEventListener("click", function(){ setTone(b.getAttribute("data-tone")); });
+});
+window.addEventListener("resize", function(){ if(!state.playing) render(); });
+window.addEventListener("orientationchange", function(){ setTimeout(function(){ if(!state.playing) render(); }, 250); });
 var upToggle=document.getElementById("upToggle"), upLab=document.getElementById("upLab");
 upToggle.addEventListener("click", function(){
   state.upcoming=!state.upcoming;
   upToggle.setAttribute("aria-checked", state.upcoming? "true":"false");
   upLab.textContent = state.upcoming? "ON":"OFF";
+  savePrefs();
   render();
 });
+(function(){
+  try{
+    var p=JSON.parse(localStorage.getItem("gb.prefs")||"null");
+    if(p){
+      if(p.lefty) setHand(true);
+      if(p.tone) setTone(p.tone);
+      if(p.upcoming===false){ state.upcoming=false; upToggle.setAttribute("aria-checked","false"); upLab.textContent="OFF"; }
+    }
+  }catch(e){}
+})();
 
 /* Mixer — one button per instrument in the song */
 function buildMixer(){
