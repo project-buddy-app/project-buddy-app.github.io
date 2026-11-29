@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Guitar Buddy v3 — 2026-11-28: full-neck landscape strip (Dave's reference layout), human playing feel, Clean/Distorted tone, on-phone song library -->
+<!-- Guitar Buddy v4 — 2026-11-28: full-neck landscape strip (Dave's reference layout), human playing feel, Clean/Distorted tone, on-phone song library -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -46,15 +46,15 @@ svg#neck{width:100%;height:100%;display:block;pointer-events:none}
 #transport{flex:0 0 auto;position:relative;background:var(--panel);border-top:2px solid var(--line);padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
 #progRow{display:flex;align-items:center;gap:10px;margin-bottom:6px}
 #progTime{font-size:12px;color:var(--muted);min-width:86px;text-align:center;font-variant-numeric:tabular-nums}
-input[type=range]{flex:1;accent-color:var(--amber);height:34px}
+input[type=range]{flex:1;accent-color:var(--blue);height:34px}
 .ctrlRow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;justify-content:center}
 .btn{background:var(--panel2);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px;font-weight:bold;height:46px;display:inline-flex;align-items:center;justify-content:center}
 .btn:active{transform:scale(.97)}
-#playBtn{background:var(--amber);border-color:#8a5c00;color:#1c1200;font-size:17px;border-radius:10px;min-width:118px;height:46px}
+#playBtn{background:var(--blue);border-color:#1f4e79;color:#0d1826;font-size:17px;border-radius:10px;min-width:118px;height:46px}
 .btn.small{font-size:12px;padding:6px 10px;height:38px}
 .seg{display:flex;border:2px solid var(--line);border-radius:10px;overflow:hidden;height:46px}
 .seg button{background:var(--panel2);color:var(--muted);border:0;padding:6px 12px;font-size:13px;font-weight:bold;height:46px}
-.seg button.on{background:var(--amber);color:#1c1200}
+.seg button.on{background:var(--blue);color:#0d1826}
 .grp{display:flex;flex-direction:column;gap:2px;align-items:center}
 .grp>span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
 .switchRow{display:flex;align-items:center;gap:8px;background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:4px 10px;height:46px}
@@ -62,8 +62,9 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
 .tgl{width:56px;height:32px;border-radius:999px;background:#27405e;border:2px solid var(--line);position:relative;padding:0;min-width:56px;min-height:32px}
 .tgl::after{content:"";position:absolute;top:2px;left:3px;width:24px;height:24px;border-radius:50%;background:#c9d8ea;transition:left .15s,background .15s}
 .tgl[aria-checked="true"]{background:#7a5200}
-.tgl[aria-checked="true"]::after{left:25px;background:var(--amber2)}
+.tgl[aria-checked="true"]::after{left:25px;background:var(--blue)}
 #tempoVal{font-size:13px;color:var(--amber2);font-weight:bold;min-width:86px;text-align:center}
+#followSel{background:var(--panel2);color:var(--ink);border:2px solid var(--line);border-radius:10px;height:46px;font-weight:bold;font-size:13px;padding:0 8px;max-width:170px}
 #tempoSlider{width:110px;flex:0 0 auto}
 
 #lowerRow{display:flex;gap:8px;flex-wrap:nowrap;margin-top:6px;justify-content:flex-start;align-items:stretch;overflow-x:auto;padding-bottom:2px}
@@ -71,7 +72,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
 .mix{display:flex;gap:6px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:4px 8px;flex-wrap:nowrap}
 .mix .mlab{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-right:2px}
 .mix button{border:2px solid var(--line);background:var(--panel);color:var(--muted);border-radius:8px;font-size:13px;font-weight:bold;padding:6px 10px;height:46px;white-space:nowrap;display:inline-flex;align-items:center}
-.mix button.on{color:#14100c;background:var(--amber);border-color:#8a5c00}
+.mix button.on{color:#0d1826;background:var(--blue);border-color:#1f4e79}
 #ugLink{background:#e4572e;color:#fff;text-decoration:none;border-radius:10px;padding:6px 12px;font-weight:bold;font-size:14px;border:2px solid #8f3013;height:46px}
 #loadBtn{background:var(--ink);color:#14100c;border-color:#8a7a5c}
 
@@ -83,7 +84,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
 .strRow{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
 .strBtn{background:var(--panel2);color:var(--muted);border:2px solid var(--line);border-radius:10px;font-size:16px;font-weight:bold;padding:8px 13px;min-width:52px}
 .strBtn small{display:block;font-size:10px;font-weight:normal}
-.strBtn.on{background:var(--amber);color:#1c1200;border-color:#8a5c00}
+.strBtn.on{background:var(--blue);color:#0d1826;border-color:#1f4e79}
 #tuneNote{font-size:56px;font-weight:bold;line-height:1;color:var(--ink);min-height:60px}
 #tuneHz{font-size:13px;color:var(--muted);min-height:18px}
 #tuneVerdict{font-size:21px;font-weight:bold;min-height:28px;margin:6px 0 10px}
@@ -93,7 +94,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
 #gauge .mid{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--ink)}
 #needle{position:absolute;top:2px;bottom:2px;width:8px;border-radius:4px;background:var(--amber2);left:calc(50% - 4px);transition:left .08s linear}
 .gLabels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:0 10px 12px}
-#micBtn{background:var(--amber);border:2px solid #8a5c00;color:#1c1200;border-radius:12px;font-size:17px;font-weight:bold;padding:10px 24px}
+#micBtn{background:var(--blue);border:2px solid #1f4e79;color:#0d1826;border-radius:12px;font-size:17px;font-weight:bold;padding:10px 24px}
 #micBtn.listening{background:var(--red);border-color:#7c2410;color:#fff}
 #tuneMsg{font-size:13px;color:var(--amber2);min-height:18px;margin-top:8px;line-height:1.45}
 
@@ -118,11 +119,11 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
 
 #rotateHint{display:none}
 @media (orientation:portrait) and (max-width:600px){
-  #rotateHint{display:block;flex:0 0 auto;background:#7a5200;color:#ffe9b0;font-size:12px;text-align:center;padding:4px 8px}
+  #rotateHint{display:block;flex:0 0 auto;background:#7a5200;color:#ffe9b0;font-size:12px;text-align:center;padding:2px 8px}
   header .pill{display:none}
   header{padding:4px 10px}
-  #transport{padding:5px 8px calc(5px + env(safe-area-inset-bottom))}
-  #progRow{margin-bottom:3px}
+  #transport{padding:3px 8px calc(3px + env(safe-area-inset-bottom))}
+  #progRow{margin-bottom:1px}
   #progTime{min-width:74px}
   .btn{padding:6px 10px;font-size:13px;height:42px}
   #playBtn{padding:6px 16px;font-size:16px;min-width:106px;height:42px}
@@ -134,7 +135,8 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
   #tempoSlider{width:66px}
   #tempoVal{min-width:64px;font-size:12px}
   .switchRow{padding:2px 7px}
-  .ctrlRow{gap:6px}
+  .ctrlRow{gap:4px}
+  #followSel{height:42px;max-width:132px;font-size:12px}
   #lowerRow{margin-top:4px}
   #nowNote{font-size:15px}
   #nextLine{display:none}
@@ -182,6 +184,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
   /* Dave asked for smaller buttons in landscape — the global 44px
      touch-target floor gives way here, deliberately */
   #transport .btn, #transport .seg button, #transport .mix button, #playBtn{min-height:38px}
+  #followSel{height:38px}
   #transport .tgl{min-height:26px}
   header .btn{height:32px;min-height:32px;padding:2px 10px}
 }
@@ -238,7 +241,10 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
         <button type="button" data-tone="dist">Distorted</button>
       </div>
     </div>
-    <div class="grp"><span>Neck</span>
+    <div class="grp"><span>Neck shows</span>
+      <select id="followSel" aria-label="Choose which instrument the neck follows"></select>
+    </div>
+    <div class="grp"><span>Hand</span>
       <div class="seg" role="group" aria-label="Left or right handed neck">
         <button type="button" id="handR" class="on">Right hand</button>
         <button type="button" id="handL">Left hand</button>
@@ -322,6 +328,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
       <li><b>⏪ −10s</b> — jumps back 10 seconds, any time, so you can redo the bit that just went by.</li>
       <li><b>Speed</b> — slide it down to slow the song down while you learn it. The pitch stays the same.</li>
       <li><b>Band buttons</b> — tap Bass, Drums or another part off to hear just your guitar part on its own. Tap again to bring them back.</li>
+      <li><b>Neck shows</b> — pick which instrument the fretboard follows. Lead guitar and rhythm guitar play different patterns — switch between them and watch the neck change. Works for the bass part too.</li>
       <li><b>Right hand / Left hand</b> — flips the whole neck over, so a left-handed guitar sits the way you hold it.</li>
       <li><b>Guitar tone</b> — Clean is the plain guitar sound. Distorted runs the guitar tracks through a distortion stage, for rock songs. The bass and drums stay clean either way.</li>
       <li><b>Notes coming up</b> — ON shows the next notes early as dim dots, so your fingers can get there in time. OFF shows only the note playing right now.</li>
@@ -329,7 +336,7 @@ input[type=range]{flex:1;accent-color:var(--amber);height:34px}
     </ul>
     <h3>Built by a Tradesman, for Tradesmen.</h3>
     <p>$25 one-time. No Ads. No Bloatware. No Subscriptions. During Installation, please be patient — Android Play Protect scans the app during Installation. The scan is there to protect you and your device. It's your reassurance that our products are clean and safe. Only Permission required is Location, to assist the built-in browser function that you have full control of.</p>
-    <p style="text-align:center;margin-top:16px"><button class="btn" id="helpClose" type="button" style="background:var(--amber);color:#1c1200;border-color:#8a5c00">Got it — back to playing</button></p>
+    <p style="text-align:center;margin-top:16px"><button class="btn" id="helpClose" type="button" style="background:var(--blue);color:#0d1826;border-color:#1f4e79">Got it — back to playing</button></p>
   </div>
 </div>
 
@@ -1217,7 +1224,7 @@ function schedule(){
               var when=when0+micro;
               if(tr.kind==="drums") drumHitAt(n.d, dest, when);
               else if(tr.kind==="bass") bassAt(n.m, dest, 0.62*velMul, when);
-              else pluckAt(n.m, dest, (tr.kind==="lead"? 0.55 : 0.26)*velMul, when, !!n.dead);
+              else pluckAt(n.m, dest, (tr.kind==="lead"? 0.55 : tr.kind==="keys"? 0.3 : 0.26)*velMul, when, !!n.dead);
             });
           }
         }
@@ -1330,8 +1337,8 @@ function drawNeckFull(active, upcoming, W, H){
   function FW(f){ return Math.abs(FX(f)-FX(f-1)); }
   var rowH=(H-top-bot)/5;
   function SY(s){ return top + (6-s)*rowH; }
-  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"#33200f"}));
-  svg.appendChild(el("rect",{x:0,y:top-8,width:W,height:H-top-bot+16,fill:"#402a12"}));
+  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"#170c04"}));
+  svg.appendChild(el("rect",{x:0,y:top-8,width:W,height:H-top-bot+16,fill:"#1f1206"}));
   [3,5,7,9,15,17,19,21].forEach(function(f){
     svg.appendChild(el("circle",{cx:CX(f),cy:(top+H-bot)/2,r:4,fill:"#d8cdb2",opacity:.5}));
   });
@@ -1341,7 +1348,7 @@ function drawNeckFull(active, upcoming, W, H){
   });
   for(var f=1; f<=24; f++){
     var x=FX(f);
-    svg.appendChild(el("line",{x1:x,y1:top-6,x2:x,y2:H-bot+6,stroke:"#c8c2b4","stroke-width": f===24? 3:1.6}));
+    svg.appendChild(el("line",{x1:x,y1:top-6,x2:x,y2:H-bot+6,stroke:"#dfe6ee","stroke-width": f===24? 3.2:2.2}));
   }
   [1,3,5,7,9,12,15,17,19,21,24].forEach(function(f){
     var t=el("text",{x:CX(f),y:H-4,"text-anchor":"middle","font-size":10,fill:"#8fb8dd"});
@@ -1352,7 +1359,7 @@ function drawNeckFull(active, upcoming, W, H){
   var names={6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"};
   for(var s=1;s<=6;s++){
     var y=SY(s);
-    svg.appendChild(el("line",{x1:4,y1:y,x2:W-4,y2:y,stroke: s>=5? "#c9973f":"#ddd6c4","stroke-width":(7-s)*0.7+0.8,opacity:.95}));
+    svg.appendChild(el("line",{x1:4,y1:y,x2:W-4,y2:y,stroke:"#eef2f6","stroke-width":1.2,opacity:.95}));
     var lab=el("text",{x:state.lefty? W-16:16,y:y+4,"text-anchor":"middle","font-size":12,"font-weight":"bold",fill:"#eaf3ff"});
     lab.textContent=names[s]; svg.appendChild(lab);
   }
@@ -1407,8 +1414,8 @@ function drawNeck(active, upcoming){
   var rowH=(H-top-bot)/5;
   function SY(s){ return top + (6-s)*rowH; }
   /* board */
-  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"#33200f"}));
-  svg.appendChild(el("rect",{x:0,y:top-10,width:W,height:H-top-bot+20,fill:"#402a12"}));
+  svg.appendChild(el("rect",{x:0,y:0,width:W,height:H,fill:"#170c04"}));
+  svg.appendChild(el("rect",{x:0,y:top-10,width:W,height:H-top-bot+20,fill:"#1f1206"}));
   /* inlays */
   [3,5,7,9,15,17,19,21].forEach(function(f){
     if(f>winStart && f<=winStart+WIN)
@@ -1421,7 +1428,7 @@ function drawNeck(active, upcoming){
   /* fret wires + numbers */
   for(var f=winStart+1; f<=winStart+WIN; f++){
     var x=X(fretPos(f));
-    svg.appendChild(el("line",{x1:x,y1:top-8,x2:x,y2:H-bot+8,stroke:"#c8c2b4","stroke-width":2}));
+    svg.appendChild(el("line",{x1:x,y1:top-8,x2:x,y2:H-bot+8,stroke:"#dfe6ee","stroke-width":2.4}));
     var t=el("text",{x:fretCX(f),y:H-6,"text-anchor":"middle","font-size":11,fill:"#8fb8dd"});
     t.textContent=f; svg.appendChild(t);
   }
@@ -1434,7 +1441,7 @@ function drawNeck(active, upcoming){
   var names={6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"};
   for(var s=1;s<=6;s++){
     var y=SY(s);
-    svg.appendChild(el("line",{x1:4,y1:y,x2:W-4,y2:y,stroke: s>=5? "#c9973f":"#ddd6c4","stroke-width":(7-s)*0.8+0.9,opacity:.95}));
+    svg.appendChild(el("line",{x1:4,y1:y,x2:W-4,y2:y,stroke:"#eef2f6","stroke-width":1.2,opacity:.95}));
     var lab=el("text",{x:state.lefty? W-16:16,y:y+4,"text-anchor":"middle","font-size":12,"font-weight":"bold",fill:"#eaf3ff"});
     if(winStart===0 || true) lab.textContent=names[s];
     svg.appendChild(lab);
@@ -1869,6 +1876,20 @@ function isBassTrack(t){
   var mn=Math.min.apply(null, t.strings);
   return mn<=33 && t.strings.length<=5;
 }
+/* What kind of instrument is this track? Only real guitars (lead/pluck)
+   ever go through the distortion — piano, keys, strings and the like stay
+   clean, and only a guitar can be promoted to "lead". */
+function trackKind(t, isDrums){
+  if(isDrums) return "drums";
+  if(isBassTrack(t)) return "bass";
+  var ins=(typeof t.instrument==="number")? t.instrument : null;
+  if(ins!==null && ins>=32 && ins<=39) return "bass";
+  var name=(t.name||"").toLowerCase();
+  if(/piano|keyboard|keys|organ|synth|string|violin|viola|cello|flute|oboe|clarinet|brass|trumpet|trombone|sax|choir|vocal|voice|harp|pad/.test(name)) return "keys";
+  if(/guitar|gtr|lead|rhythm|rythm|dist|overdriv|clean|muted|acoustic|electric|banjo|ukulele/.test(name)) return "pluck";
+  if(ins!==null && ins!==0 && !(ins>=24 && ins<=31)) return "keys";
+  return "pluck";
+}
 /* Turn a parsed Guitar Pro song (GP3/4/5 or GP6-8, same shape) into this
    player's song. Ticks are 960 per beat; the first bar starts at tick 960. */
 function gpToSong(parsed, fallbackTitle){
@@ -1892,13 +1913,16 @@ function gpToSong(parsed, fallbackTitle){
     if(!notes.length && !isDrums) return;
     tracks.push({
       key:"t"+i, name:t.name||("Track "+(i+1)),
-      kind: isDrums? "drums" : isBassTrack(t)? "bass" : "pluck",
+      kind: trackKind(t, isDrums),
       notes:notes
     });
   });
-  var follow=0, best=-1;
-  tracks.forEach(function(t,i){ if(t.kind!=="drums" && t.notes.length>best){ best=t.notes.length; follow=i; } });
-  if(tracks.length && tracks[follow].kind==="pluck") tracks[follow].kind="lead";
+  var follow=-1, best=-1;
+  tracks.forEach(function(t,i){ if(t.kind==="pluck" && /lead|solo|melody/i.test(t.name||"")) follow=i; });
+  if(follow<0) tracks.forEach(function(t,i){ if(t.kind==="pluck" && t.notes.length>best){ best=t.notes.length; follow=i; } });
+  if(follow>=0) tracks[follow].kind="lead";
+  if(follow<0){ best=-1; tracks.forEach(function(t,i){ if(t.kind!=="drums" && t.notes.length>best){ best=t.notes.length; follow=i; } }); }
+  if(follow<0) follow=0;
   var title=(parsed.title||fallbackTitle||"Loaded song");
   if(parsed.artist) title+=" — "+parsed.artist;
   return {
@@ -1918,7 +1942,7 @@ function finishLoad(name){
   /* a loaded song always starts at ITS OWN tempo from the file —
      the speed slider is only a practice offset on top of it */
   state.speed=100; tempoSlider.value=100; tempoVal.textContent="100% speed";
-  buildMixer(); ensureGains();
+  buildMixer(); ensureGains(); populateFollow();
   if(state.playing){ setPlaying(false); }
   render();
   statusLine.textContent="Loaded "+name+" — press Play ▶";
@@ -2203,7 +2227,25 @@ document.addEventListener("keydown", function(e){
 });
 window.addEventListener("resize", function(){ render(); });
 
-buildMixer();
+/* Which instrument does the neck follow? Lead guitar, rhythm guitar,
+   bass — each one has its own pattern on the fretboard. */
+var followSel=document.getElementById("followSel");
+function populateFollow(){
+  followSel.innerHTML="";
+  song.tracks.forEach(function(tr,i){
+    if(tr.kind==="drums") return;
+    var o=document.createElement("option");
+    o.value=i; o.textContent=tr.name;
+    followSel.appendChild(o);
+  });
+  followSel.value=song.follow;
+}
+followSel.addEventListener("change", function(){
+  song.follow=Number(followSel.value);
+  render();
+});
+
+buildMixer(); populateFollow();
 render();
 if("serviceWorker" in navigator && /^https?:$/.test(location.protocol)){
   navigator.serviceWorker.register("gb-sw.js").catch(function(){});
