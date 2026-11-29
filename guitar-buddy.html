@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Guitar Buddy v4 — 2026-11-28: full-neck landscape strip (Dave's reference layout), human playing feel, Clean/Distorted tone, on-phone song library -->
+<!-- Guitar Buddy v5 — 2026-11-28: full-neck landscape strip (Dave's reference layout), human playing feel, Clean/Distorted tone, on-phone song library -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -195,12 +195,12 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
 <div id="app">
 
 <header>
-  <div class="song">🎸 Crazy Train — Ozzy Osbourne
-    <small id="songSub">Main riff · teaching version · standard tuning E A D G B e</small>
+  <div class="song">🎸 Guitar Buddy
+    <small id="songSub">No song loaded — tap 📂 Load file to pick one</small>
   </div>
   <div class="spacer"></div>
   <span id="statusLine" role="status"></span>
-  <span class="pill">Example song loaded</span>
+  <span class="pill">No song loaded</span>
   <button class="btn small" id="helpBtn" type="button">? Help</button>
 </header>
 
@@ -267,7 +267,7 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
     <label class="btn" id="loadBtn" for="fileInput" role="button" tabindex="0">📂 Load file</label>
     <input type="file" id="fileInput" accept=".txt,.tab,.json,.gp,.gp3,.gp4,.gp5,.gpx" hidden>
     <button class="btn" id="libBtn" type="button">📚 Library</button>
-    <a id="ugLink" href="https://www.ultimate-guitar.com/" target="_blank" rel="noopener">Find songs — Ultimate Guitar ↗</a>
+    <a id="ugLink" href="https://gtptabs.com/" target="_blank" rel="noopener">Find songs — GtpTabs ↗</a>
   </div>
 </div>
 
@@ -299,7 +299,7 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
 <div id="libSheet" role="dialog" aria-modal="true" aria-labelledby="libTitle">
   <div id="libCard">
     <h2 id="libTitle">📚 Your song library</h2>
-    <p class="libHint">Songs you open are saved here, on this phone. To add one: tap <b>Find songs — Ultimate Guitar</b>, download the song's Guitar Pro file, then open it once with <b>📂 Load file</b> — it files itself here, and from then on it's one tap.</p>
+    <p class="libHint">Songs you open are saved here, on this phone. To add one: tap <b>Find songs — GtpTabs</b>, download the song's Guitar Pro file, then open it once with <b>📂 Load file</b> — it files itself here, and from then on it's one tap.</p>
     <div id="libList"></div>
     <p style="margin:12px 0 0"><button class="btn" id="libClose" type="button">Close</button></p>
   </div>
@@ -316,8 +316,8 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
     <p>Watch the neck. When a big gold dot lights up on a string, play that string at that fret — the number in the dot is the fret. The sound you hear is the note you're playing.</p>
     <h3>Getting a new song (one at a time)</h3>
     <ol>
-      <li>Tap <b>Find songs — Ultimate Guitar</b>. It opens the biggest tab library there is.</li>
-      <li>Search the song you want and open its tab. Guitar Pro tabs download as a file — on the song page use the <span class="kbd">Download Guitar Pro Tab</span> button. Plain text tabs: copy the tab text and save it as a <span class="kbd">.txt</span> file.</li>
+      <li>Tap <b>Find songs — GtpTabs</b>. It's a free library of Guitar Pro files — no account needed.</li>
+      <li>Search the song you want, open its page, and tap <span class="kbd">Download file</span>. The song lands in your phone's Downloads as a real Guitar Pro file (<span class="kbd">.gp5</span>, <span class="kbd">.gpx</span> and the like).</li>
       <li>Come back here and tap <b>📂 Load file</b>, pick that one file, and press Play. One song at a time — nothing big gets downloaded.</li>
       <li>The song files itself into your <b>📚 Library</b> automatically. Next time, just tap <b>📚 Library</b> and pick it — no downloading again. The library lives on this phone, inside the app.</li>
     </ol>
@@ -349,61 +349,12 @@ var OPEN = {6:40,5:45,4:50,3:55,2:59,1:64};
 var NOTE_NAMES = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
 var STR_NAME = {6:"Low E",5:"A",4:"D",3:"G",2:"B",1:"High e"};
 
-function riff(){
-  var pass1 = [
-    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
-    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[6,5],[6,4],
-    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
-    [6,2],[5,4],[4,4],[5,4],[4,7],[4,6],[4,5],[4,4]
-  ];
-  var pass2 = [
-    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
-    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[6,5],[6,4],
-    [6,2],[5,4],[4,4],[5,4],[4,5],[5,4],[4,4],[5,4],
-    [6,2],[5,4],[4,4],[5,4],[6,0],[6,2],[6,4],[6,5]
-  ];
-  var pat=pass1.concat(pass2), out=[];
-  for(var i=0;i<pat.length;i++) out.push({b:i*0.5, s:pat[i][0], f:pat[i][1]});
-  return out;
-}
-function bassLine(){
-  var roots=[{b:0,s:6,f:2},{b:4,s:6,f:2},{b:8,s:5,f:0},{b:12,s:6,f:0},
-             {b:16,s:6,f:2},{b:20,s:6,f:2},{b:24,s:5,f:0},{b:28,s:6,f:0}];
-  var out=[];
-  roots.forEach(function(r){ for(var i=0;i<4;i++) out.push({b:r.b+i, s:r.s, f:r.f}); });
-  return out;
-}
-function rhythmLine(){
-  var chords=[{b:0,f:2},{b:4,f:2},{b:8,f:0},{b:12,f:0},
-              {b:16,f:2},{b:20,f:2},{b:24,f:0},{b:28,f:0}];
-  var out=[];
-  chords.forEach(function(c){
-    for(var i=0;i<4;i++){
-      var b=c.b+i;
-      if(c.f===2){ out.push({b:b,s:6,f:2}); out.push({b:b,s:5,f:4}); out.push({b:b,s:4,f:4}); }
-      else { out.push({b:b,s:5,f:0}); out.push({b:b,s:4,f:2}); out.push({b:b,s:3,f:2}); }
-    }
-  });
-  return out;
-}
-function withMidi(notes){
-  return notes.map(function(n){ return {b:n.b, s:n.s, f:n.f, m:OPEN[n.s]+n.f}; });
-}
-function builtinSong(){
-  return {
-    title:"Crazy Train — Ozzy Osbourne",
-    sub:"Main riff · teaching version · standard tuning E A D G B e",
-    bpm:138, tempoChanges:[], totalBeats:32, follow:0,
-    tracks:[
-      {key:"g", name:"Guitar", kind:"lead", notes:withMidi(riff())},
-      {key:"r", name:"Rhythm", kind:"pluck", notes:withMidi(rhythmLine())},
-      {key:"b", name:"Bass", kind:"bass", notes:withMidi(bassLine())},
-      {key:"d", name:"Drums", kind:"drums", pattern:true, notes:[]}
-    ]
-  };
-}
-var song = builtinSong();
-function followNotes(){ return song.tracks[song.follow].notes; }
+/* No built-in song (Dave, 2026-11-28): the app opens EMPTY. The first
+   screen is Load file / Library — a song only ever comes from a real
+   Guitar Pro file the player chose. */
+var song = { title:"No song loaded", sub:"Tap \uD83D\uDCC2 Load file \u2014 or open your \uD83D\uDCDA Library \u2014 to pick a song",
+  bpm:120, tempoChanges:[], totalBeats:0, follow:0, tracks:[] };
+function followNotes(){ var t=song.tracks[song.follow]; return t? t.notes : []; }
 
 /* ============ State ============ */
 var state = {
@@ -1263,6 +1214,10 @@ function stopScheduled(){
   liveSrc=[];
 }
 function setPlaying(on){
+  if(on && !song.tracks.length){
+    statusLine.textContent="Load a song first — tap 📂 Load file or 📚 Library";
+    return;
+  }
   state.playing=on;
   playBtn.textContent = on? "⏸ Pause" : "▶ Play";
   if(on){
@@ -1489,10 +1444,10 @@ function render(){
     var n=c.act[0];
     nowNote.textContent = "▶ "+(STR_NAME[n.s]||("String "+n.s))+" string · fret "+n.f+"  ("+NOTE_NAMES[n.m%12]+(Math.floor(n.m/12)-1)+")";
   } else {
-    nowNote.textContent = state.playing? "♪ …" : "Press Play ▶";
+    nowNote.textContent = !song.tracks.length? "Load a song to begin 🎸" : state.playing? "♪ …" : "Press Play ▶";
   }
   var nx=nextNotesText();
-  nextLine.textContent = nx.length? ("Next: "+nx.map(function(n){ return (STR_NAME[n.s]||("String "+n.s))+" · fret "+n.f; }).join("   →   ")) : "End — it loops back to the start.";
+  nextLine.textContent = !song.tracks.length? "" : nx.length? ("Next: "+nx.map(function(n){ return (STR_NAME[n.s]||("String "+n.s))+" · fret "+n.f; }).join("   →   ")) : "End — it loops back to the start.";
   var cur=beatToSec(state.beat), tot=totalSec();
   progTime.textContent=fmt(cur)+" / "+fmt(tot);
   if(document.activeElement!==seek) seek.value= song.totalBeats? Math.round(state.beat/song.totalBeats*1000):0;
@@ -1504,7 +1459,7 @@ function render(){
     var label=({6:"E",5:"A",4:"D",3:"G",2:"B",1:"e"})[nn.s]+"|"+nn.f;
     cells.push(Math.abs(nn.b-state.beat)<0.26? "<b>["+label+"]</b>" : label);
   }
-  tabStrip.innerHTML = "TAB&nbsp; "+cells.join(" — ");
+  tabStrip.innerHTML = song.tracks.length? ("TAB&nbsp; "+cells.join(" — ")) : "TAB&nbsp; — load a song and its tab shows here";
 }
 playBtn.addEventListener("click", function(){ setPlaying(!state.playing); });
 document.getElementById("restartBtn").addEventListener("click", function(){
@@ -1570,6 +1525,7 @@ function buildMixer(){
   var mix=document.querySelector(".mix");
   if(!mix) return;
   mix.innerHTML='<span class="mlab">Band:</span>';
+  mix.style.display = song.tracks.length? "" : "none";
   song.tracks.forEach(function(tr){
     if(state.trackOn[tr.key]===undefined) state.trackOn[tr.key]=true;
     var b=document.createElement("button");
@@ -2239,6 +2195,7 @@ function populateFollow(){
     followSel.appendChild(o);
   });
   followSel.value=song.follow;
+  followSel.disabled = !followSel.options.length;
 }
 followSel.addEventListener("change", function(){
   song.follow=Number(followSel.value);
