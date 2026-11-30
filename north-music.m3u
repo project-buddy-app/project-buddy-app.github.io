@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="CA3900002PM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3900002PM_20260915T034536SQUARE.png" group-title="Music",CJ ENM K-POP
-https://jmp2.uk/stvp-CA3900002PM
 #EXTINF:-1 tvg-id="5f779951372da90007fd45e8" tvg-logo="https://images.pluto.tv/channels/5f779951372da90007fd45e8/colorLogoPNG.png" group-title="Music",Classica
 https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
 #EXTINF:-1 tvg-id="5f68f53eb1e5800007390bf8" tvg-logo="https://images.pluto.tv/channels/5f68f53eb1e5800007390bf8/colorLogoPNG.png" group-title="Music",CMT Equal Play
@@ -19,60 +17,8 @@ https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
 https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
 #EXTINF:-1 tvg-id="6541010f770cf1000866be98" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" group-title="Music",MTV Spankin’ New
 https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
-#EXTINF:-1 tvg-id="CA1800004L7" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1800004L7_20251013T235957SQUARE.png" group-title="Music",NEW KPOP
-https://jmp2.uk/stvp-CA1800004L7
 #EXTINF:-1 tvg-id="64240d3d466225000827412b" tvg-logo="https://images.pluto.tv/channels/64240d3d466225000827412b/colorLogoPNG.png" group-title="Music",Qello Concerts
 https://jmp2.uk/plu-64240d3d466225000827412b.m3u8
-#EXTINF:-1 tvg-id="CA400004SM" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA400004SM_20260421T140746SQUARE.png" group-title="Music",Qello Concerts by Stingray
-https://jmp2.uk/stvp-CA400004SM
-#EXTINF:-1 tvg-id="CA1000003PR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1000003PR_20260929T044611SQUARE.png" group-title="Music",SMTOWN
-https://jmp2.uk/stvp-CA1000003PR
-#EXTINF:-1 tvg-id="CABD1200036YT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200036YT_20260421T141036SQUARE.png" group-title="Music",Stingray Classic Rock
-https://jmp2.uk/stvp-CABD1200036YT
-#EXTINF:-1 tvg-id="CA400005W4" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA400005W4_20260421T140750SQUARE.png" group-title="Music",Stingray Classica
-https://jmp2.uk/stvp-CA400005W4
-#EXTINF:-1 tvg-id="CA47000031R" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA47000031R_20260421T140828SQUARE.png" group-title="Music",Stingray Country Greats
-https://jmp2.uk/stvp-CA47000031R
-#EXTINF:-1 tvg-id="CA400002ZK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA400002ZK_20260421T140738SQUARE.png" group-title="Music",Stingray DJAZZ
-https://jmp2.uk/stvp-CA400002ZK
-#EXTINF:-1 tvg-id="CABD1200030YP" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200030YP_20260421T141022SQUARE.png" group-title="Music",Stingray Easy Listening
-https://jmp2.uk/stvp-CABD1200030YP
-#EXTINF:-1 tvg-id="CA4700001Z6" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4700001Z6_20260421T140821SQUARE.png" group-title="Music",Stingray Euro Hits
-https://jmp2.uk/stvp-CA4700001Z6
-#EXTINF:-1 tvg-id="CABD1200028QO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200028QO_20260421T141015SQUARE.png" group-title="Music",Stingray Flashback '70s
-https://jmp2.uk/stvp-CABD1200028QO
-#EXTINF:-1 tvg-id="CA29000183M" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000183M_20260421T140704SQUARE.png" group-title="Music",Stingray Franco Country
-https://jmp2.uk/stvp-CA29000183M
-#EXTINF:-1 tvg-id="CA290001647" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA290001647_20260421T140701SQUARE.png" group-title="Music",Stingray Franco Pop
-https://jmp2.uk/stvp-CA290001647
-#EXTINF:-1 tvg-id="CA29000139Y" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000139Y_20260421T140658SQUARE.png" group-title="Music",Stingray Franco Retro
-https://jmp2.uk/stvp-CA29000139Y
-#EXTINF:-1 tvg-id="CABD1200037BS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200037BS_20261102T091258SQUARE.png" group-title="Music",Stingray Greatest Holiday Hits
-https://jmp2.uk/stvp-CABD1200037BS
-#EXTINF:-1 tvg-id="CABD1200029U0" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200029U0_20260421T141018SQUARE.png" group-title="Music",Stingray Hip Hop
-https://jmp2.uk/stvp-CABD1200029U0
-#EXTINF:-1 tvg-id="CABD1200025IX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200025IX_20251230T035728SQUARE.png" group-title="Music",Stingray Hot Country
-https://jmp2.uk/stvp-CABD1200025IX
-#EXTINF:-1 tvg-id="CA47000052C" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA47000052C_20260303T094810SQUARE.png" group-title="Music",Stingray Jukebox Oldies
-https://jmp2.uk/stvp-CA47000052C
-#EXTINF:-1 tvg-id="CA2900015NH" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900015NH_20260303T094828SQUARE.png" group-title="Music",Stingray le Palmares
-https://jmp2.uk/stvp-CA2900015NH
-#EXTINF:-1 tvg-id="CA2900017MW" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900017MW_20250630T232945SQUARE.png" group-title="Music",Stingray Nostalgie
-https://jmp2.uk/stvp-CA2900017MW
-#EXTINF:-1 tvg-id="CABD1200033B1" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200033B1_20260421T141026SQUARE.png" group-title="Music",Stingray Nothin' But 90s
-https://jmp2.uk/stvp-CABD1200033B1
-#EXTINF:-1 tvg-id="CABD1200026VA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200026VA_20260421T141008SQUARE.png" group-title="Music",Stingray Remember The '80s
-https://jmp2.uk/stvp-CABD1200026VA
-#EXTINF:-1 tvg-id="CABD1200031NL" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200031NL_20260303T094818SQUARE.png" group-title="Music",Stingray Smooth Jazz
-https://jmp2.uk/stvp-CABD1200031NL
-#EXTINF:-1 tvg-id="CA4700006LN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4700006LN_20260303T094821SQUARE.png" group-title="Music",Stingray Soft Hits
-https://jmp2.uk/stvp-CA4700006LN
-#EXTINF:-1 tvg-id="CA29000146S" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000146S_20260303T094825SQUARE.png" group-title="Music",Stingray Souvenirs
-https://jmp2.uk/stvp-CA29000146S
-#EXTINF:-1 tvg-id="CABD1200034DU" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200034DU_20260421T141029SQUARE.png" group-title="Music",Stingray Today's K-Pop
-https://jmp2.uk/stvp-CABD1200034DU
-#EXTINF:-1 tvg-id="CABD1200027JL" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200027JL_20260421T141012SQUARE.png" group-title="Music",Stingray Today's Latin Pop
-https://jmp2.uk/stvp-CABD1200027JL
 #EXTINF:-1 tvg-id="69445a9a78c0c45b6c9aa8b9" tvg-logo="https://images.pluto.tv/channels/69445a9a78c0c45b6c9aa8b9/colorLogoPNG_1771261855448.png" group-title="Music",TikTok Radio
 https://jmp2.uk/plu-69445a9a78c0c45b6c9aa8b9.m3u8
 #EXTINF:-1 tvg-id="5f32f26bcd8aea00071240e5" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/colorLogoPNG.png" group-title="Music",Vevo '70s
@@ -81,49 +27,17 @@ https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8
 https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8
 #EXTINF:-1 tvg-id="5fd7bb1f86d94a000796e2c2" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png" group-title="Music",Vevo '90s
 https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
-#EXTINF:-1 tvg-id="USBD120002431" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD120002431_20260303T094211SQUARE.png" group-title="Music",Vevo 2010s
-https://jmp2.uk/stvp-USBD120002431
 #EXTINF:-1 tvg-id="5fd7bca3e0a4ee0007a38e8c" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png" group-title="Music",Vevo 2K
 https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
-#EXTINF:-1 tvg-id="CABC52000165E" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC52000165E_20261109T015900SQUARE.png" group-title="Music",Vevo Country
-https://jmp2.uk/stvp-CABC52000165E
-#EXTINF:-1 tvg-id="US400006630" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400006630_20260117T020414SQUARE.png" group-title="Music",Vevo Country Rewind
-https://jmp2.uk/stvp-US400006630
-#EXTINF:-1 tvg-id="USBC3600002EK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600002EK_20260303T094219SQUARE.png" group-title="Music",Vevo Hip-Hop
-https://jmp2.uk/stvp-USBC3600002EK
 #EXTINF:-1 tvg-id="6334a3ffdc283500076acf92" tvg-logo="https://images.pluto.tv/channels/6334a3ffdc283500076acf92/colorLogoPNG_1762031770975.png" group-title="Music",Vevo Holiday
 https://jmp2.uk/plu-6334a3ffdc283500076acf92.m3u8
-#EXTINF:-1 tvg-id="CABC52000180Z" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC52000180Z_20260303T094849SQUARE.png" group-title="Music",Vevo Pop
-https://jmp2.uk/stvp-CABC52000180Z
 #EXTINF:-1 tvg-id="5da0d83f66c9700009b96d0e" tvg-logo="https://images.pluto.tv/channels/5da0d83f66c9700009b96d0e/colorLogoPNG.png" group-title="Music",Vevo R&B
 https://jmp2.uk/plu-5da0d83f66c9700009b96d0e.m3u8
 #EXTINF:-1 tvg-id="61d4b38226b8a50007fe03a6" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG_1748797615724.png" group-title="Music",Vevo Rock
 https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
 #EXTINF:-1 tvg-id="61d4c2817a823d00070ba53e" tvg-logo="https://images.pluto.tv/channels/61d4c2817a823d00070ba53e/colorLogoPNG.png" group-title="Music",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
-#EXTINF:-1 tvg-id="CABB2600017ZU" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2600017ZU_20260512T070144SQUARE.png" group-title="Music",XITE 80s Flashback
-https://jmp2.uk/stvp-CABB2600017ZU
-#EXTINF:-1 tvg-id="CABB2600018T4" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2600018T4_20260512T070154SQUARE.png" group-title="Music",XITE 90s Throwback
-https://jmp2.uk/stvp-CABB2600018T4
-#EXTINF:-1 tvg-id="CABD17000043J" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD17000043J_20261020T093625SQUARE.png" group-title="Music",XITE Celebrates
-https://jmp2.uk/stvp-CABD17000043J
-#EXTINF:-1 tvg-id="CA460001636" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA460001636_20260421T141250SQUARE.png" group-title="Music",XITE Christian Hits
-https://jmp2.uk/stvp-CA460001636
-#EXTINF:-1 tvg-id="CABD1200023UJ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200023UJ_20260421T141135SQUARE.png" group-title="Music",XITE Classic Country
-https://jmp2.uk/stvp-CABD1200023UJ
-#EXTINF:-1 tvg-id="CABD120001993" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD120001993_20260421T141129SQUARE.png" group-title="Music",XITE Country Today
-https://jmp2.uk/stvp-CABD120001993
 #EXTINF:-1 tvg-id="623b93628e6ded0007337d4d" tvg-logo="https://images.pluto.tv/channels/623b93628e6ded0007337d4d/colorLogoPNG.png" group-title="Music",XITE Gospel
 https://jmp2.uk/plu-623b93628e6ded0007337d4d.m3u8
-#EXTINF:-1 tvg-id="CABD1200038NZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200038NZ_20260915T034646SQUARE.png" group-title="Music",XITE Hits
-https://jmp2.uk/stvp-CABD1200038NZ
-#EXTINF:-1 tvg-id="CABB2600004RZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2600004RZ_20260421T140500SQUARE.png" group-title="Music",XITE Just Chill
-https://jmp2.uk/stvp-CABB2600004RZ
-#EXTINF:-1 tvg-id="CABD1200021MS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200021MS_20260421T140958SQUARE.png" group-title="Music",XITE R&B Classic Jams
-https://jmp2.uk/stvp-CABD1200021MS
-#EXTINF:-1 tvg-id="CA4600018HP" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4600018HP_20260421T141132SQUARE.png" group-title="Music",XITE Reggae Vibes
-https://jmp2.uk/stvp-CA4600018HP
-#EXTINF:-1 tvg-id="CABB26000054K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB26000054K_20260421T140207SQUARE.png" group-title="Music",XITE Rock x Metal
-https://jmp2.uk/stvp-CABB26000054K
 #EXTINF:-1 tvg-id="654102ed770cf1000866c307" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" group-title="Music",Yo! MTV
 https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8

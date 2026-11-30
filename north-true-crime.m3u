@@ -3,34 +3,22 @@
 https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1 tvg-id="a46e0aed15be88afdbc560324da36d60" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a46e0aed15be88afdbc560324da36d60/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790376444903_HUD_FourFangs260x147.png" group-title="True Crime",4Fangs
 https://jmp2.uk/rok-a46e0aed15be88afdbc560324da36d60.m3u8
-#EXTINF:-1 tvg-id="USBD42000073E" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD42000073E_20250520T211334SQUARE.png" group-title="True Crime",60 Days In by A&E
-https://jmp2.uk/stvp-USBD42000073E
 #EXTINF:-1 tvg-id="6000a5a9e767980007b497ca" tvg-logo="https://images.pluto.tv/channels/6000a5a9e767980007b497ca/colorLogoPNG_1767745470551.png" group-title="True Crime",A&E Crime 360
 https://jmp2.uk/plu-6000a5a9e767980007b497ca.m3u8
 #EXTINF:-1 tvg-id="6aab1ec6f2eaa8924745678e" tvg-logo="https://images.pluto.tv/channels/6aab1ec6f2eaa8924745678e/colorLogoPNG_1790808102594.png" group-title="True Crime",A&E Live PD: Greatest Shifts
 https://jmp2.uk/plu-6aab1ec6f2eaa8924745678e.m3u8
-#EXTINF:-1 tvg-id="US4800001W5" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4800001W5_20260421T133700SQUARE.png" group-title="True Crime",ABC 20/20
-https://jmp2.uk/stvp-US4800001W5
-#EXTINF:-1 tvg-id="US35000201T" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US35000201T_20260609T035122SQUARE.png" group-title="True Crime",Acorn TV Mysteries
-https://jmp2.uk/stvp-US35000201T
 #EXTINF:-1 tvg-id="65492fc7056b9700088560b5" tvg-logo="https://images.pluto.tv/channels/65492fc7056b9700088560b5/colorLogoPNG_1763432008789.png" group-title="True Crime",American Crimes
 https://jmp2.uk/plu-65492fc7056b9700088560b5.m3u8
 #EXTINF:-1 tvg-id="62fb9c4539183b00076a3875" tvg-logo="https://images.pluto.tv/channels/62fb9c4539183b00076a3875/colorLogoPNG.png" group-title="True Crime",Busted at the Border
 https://jmp2.uk/plu-62fb9c4539183b00076a3875.m3u8
-#EXTINF:-1 tvg-id="CA2600003M4" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2600003M4_20251110T235230SQUARE.png" group-title="True Crime",BuzzFeed Unsolved
-https://jmp2.uk/stvp-CA2600003M4
 #EXTINF:-1 tvg-id="61325c4f982acd000723287e" tvg-logo="https://images.pluto.tv/channels/61325c4f982acd000723287e/colorLogoPNG.png" group-title="True Crime",Classic TV Crime Drama
 https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
-#EXTINF:-1 tvg-id="USBC390002256" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC390002256_20260929T044317SQUARE.png" group-title="True Crime",Cold Case Files
-https://jmp2.uk/stvp-USBC390002256
 #EXTINF:-1 tvg-id="5c37d6712de254456f7ec340" tvg-logo="https://images.pluto.tv/channels/5c37d6712de254456f7ec340/colorLogoPNG_1767744689997.png" group-title="True Crime",Cold Case Files by A&E
 https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8
 #EXTINF:-1 tvg-id="6aa2c3d1cb18e0ed0255f8d0" tvg-logo="https://images.pluto.tv/channels/6aa2c3d1cb18e0ed0255f8d0/colorLogoPNG_1790717127559.png" group-title="True Crime",COPS
 https://jmp2.uk/plu-6aa2c3d1cb18e0ed0255f8d0.m3u8
 #EXTINF:-1 tvg-id="6601948129adfd0008a1c0ba" tvg-logo="https://images.pluto.tv/channels/6601948129adfd0008a1c0ba/colorLogoPNG.png" group-title="True Crime",Crime & Justice
 https://jmp2.uk/plu-6601948129adfd0008a1c0ba.m3u8
-#EXTINF:-1 tvg-id="USAK3508703A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508703A_20261009T160516SQUARE.png" group-title="True Crime",Crime 24/7
-https://jmp2.uk/stvp-USAK3508703A
 #EXTINF:-1 tvg-id="6ad9015156079f3c4aa1df01" tvg-logo="https://images.pluto.tv/channels/6ad9015156079f3c4aa1df01/colorLogoPNG_1793039754317.png" group-title="True Crime",Crime 360
 https://jmp2.uk/plu-6ad9015156079f3c4aa1df01.m3u8
 #EXTINF:-1 tvg-id="400000095" tvg-logo="https://canvas-lb.tubitv.com/opts/BdCf_2WU9Nzvbw==/12e83781-4ab1-491a-826e-8b968c78ec32/CHgQeDoFMS4xLjlAAQ==" group-title="True Crime",Crime Cults Killers
@@ -39,22 +27,14 @@ https://live-manifest.production-public.tubi.io/live/95965f3d-67fb-47de-90ae-cb8
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6615360a8423b8d7e61a099c/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
 #EXTINF:-1 tvg-id="6ad79f775db95e3dac2ae44c" tvg-logo="https://images.pluto.tv/channels/6ad79f775db95e3dac2ae44c/colorLogoPNG_1793381685424.png" group-title="True Crime",Crime Scenes
 https://jmp2.uk/plu-6ad79f775db95e3dac2ae44c.m3u8
-#EXTINF:-1 tvg-id="USBB52000236D" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB52000236D_20260811T043527SQUARE.png" group-title="True Crime",Crime ThrillHer
-https://jmp2.uk/stvp-USBB52000236D
 #EXTINF:-1 tvg-id="6703a96763292d000836b4fa" tvg-logo="https://images.pluto.tv/channels/6703a96763292d000836b4fa/colorLogoPNG.png" group-title="True Crime",Crime Up Close
 https://jmp2.uk/plu-6703a96763292d000836b4fa.m3u8
-#EXTINF:-1 tvg-id="USBB36000040M" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB36000040M_20261001T230639SQUARE.png" group-title="True Crime",Crime Zone
-https://jmp2.uk/stvp-USBB36000040M
-#EXTINF:-1 tvg-id="USBB5200022PY" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200022PY_20250805T005746SQUARE.png" group-title="True Crime",Crimes Cults Killers
-https://jmp2.uk/stvp-USBB5200022PY
 #EXTINF:-1 tvg-id="c7fa77b283b35873aa6f08cf73d75b5f" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c7fa77b283b35873aa6f08cf73d75b5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158130627_RokuChannel_FilmRiseCrimenesVerdaderos_HUD_Logo_260x147.png" group-title="True Crime",Crímenes Verdaderos
 https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68826b5fb6b2b3f8bed60009" tvg-logo="https://provider-static.plex.tv/epg/cms/production/87f120b8-71d8-46d4-8ccf-092e71eb3ed3/CTVCrime_Logo_Plex_ForDarkBackgrounds_1500x1000_-_Felicia_Vosburg.png" group-title="True Crime",CTV Crime
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68826b5fb6b2b3f8bed60009/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
 #EXTINF:-1 tvg-id="637413d8531e0c0007442d6d" tvg-logo="https://images.pluto.tv/channels/637413d8531e0c0007442d6d/colorLogoPNG.png" group-title="True Crime",Dateline 24/7
 https://jmp2.uk/plu-637413d8531e0c0007442d6d.m3u8
-#EXTINF:-1 tvg-id="CABB2600009WE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2600009WE_20260421T140509SQUARE.png" group-title="True Crime",Dr. G: Medical Examiner
-https://jmp2.uk/stvp-CABB2600009WE
 #EXTINF:-1 tvg-id="62bdaa32a1b2fd00076693e8" tvg-logo="https://images.pluto.tv/channels/62bdaa32a1b2fd00076693e8/colorLogoPNG.png" group-title="True Crime",FBI Files
 https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
 #EXTINF:-1 tvg-id="add7a09bd437e6598057a7c7fc55a81d" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/add7a09bd437e6598057a7c7fc55a81d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746567479217_The_First_48_by_AE_HUD_Center_Align_Light_Gray_260x147.png" group-title="True Crime",First 48
@@ -63,22 +43,12 @@ https://jmp2.uk/rok-add7a09bd437e6598057a7c7fc55a81d.m3u8
 https://jmp2.uk/plu-62e92392a3e6270007f562e8.m3u8
 #EXTINF:-1 tvg-id="6ad7a23d0f04c58afc0110ad" tvg-logo="https://images.pluto.tv/channels/6ad7a23d0f04c58afc0110ad/colorLogoPNG_1793382563465.png" group-title="True Crime",I (Almost) Got Away With It
 https://jmp2.uk/plu-6ad7a23d0f04c58afc0110ad.m3u8
-#EXTINF:-1 tvg-id="USBD1700008H9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1700008H9_20250805T005807SQUARE.png" group-title="True Crime",I Survived…
-https://jmp2.uk/stvp-USBD1700008H9
-#EXTINF:-1 tvg-id="USBC24000223S" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC24000223S_20261023T182409SQUARE.png" group-title="True Crime",ION Mystery
-https://jmp2.uk/stvp-USBC24000223S
 #EXTINF:-1 tvg-id="66a105f4a79dea0008aa5e0f" tvg-logo="https://images.pluto.tv/channels/66a105f4a79dea0008aa5e0f/colorLogoPNG.png" group-title="True Crime",JAG
 https://jmp2.uk/plu-66a105f4a79dea0008aa5e0f.m3u8
-#EXTINF:-1 tvg-id="US2001109K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2001109K_20260421T133742SQUARE.png" group-title="True Crime",Killer Mysteries
-https://jmp2.uk/stvp-US2001109K
-#EXTINF:-1 tvg-id="CAAJ3400002DI" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400002DI_20260818T061523SQUARE.png" group-title="True Crime",Law & Crime
-https://jmp2.uk/stvp-CAAJ3400002DI
 #EXTINF:-1 tvg-id="6887a4e01067b66fa16966ec" tvg-logo="https://images.pluto.tv/channels/6887a4e01067b66fa16966ec/colorLogoPNG_1757525803914.png" group-title="True Crime",Live PD Presents
 https://jmp2.uk/plu-6887a4e01067b66fa16966ec.m3u8
 #EXTINF:-1 tvg-id="68bb164fb3900870ec368759" tvg-logo="https://images.pluto.tv/channels/68bb164fb3900870ec368759/colorLogoPNG_1785342013286.png" group-title="True Crime",Living With Evil
 https://jmp2.uk/plu-68bb164fb3900870ec368759.m3u8
-#EXTINF:-1 tvg-id="US4100035CD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100035CD_20260421T133643SQUARE.png" group-title="True Crime",Locked Up Abroad
-https://jmp2.uk/stvp-US4100035CD
 #EXTINF:-1 tvg-id="62e92447ea1e2a000735ed33" tvg-logo="https://images.pluto.tv/channels/62e92447ea1e2a000735ed33/colorLogoPNG.png" group-title="True Crime",Midsomer Murders
 https://jmp2.uk/plu-62e92447ea1e2a000735ed33.m3u8
 #EXTINF:-1 tvg-id="6532e6a9bdf3cf000887ab29" tvg-logo="https://images.pluto.tv/channels/6532e6a9bdf3cf000887ab29/colorLogoPNG.png" group-title="True Crime",More True Crime
@@ -93,8 +63,6 @@ https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8
 https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8
 #EXTINF:-1 tvg-id="654930a8346f420008d3b0b8" tvg-logo="https://images.pluto.tv/channels/654930a8346f420008d3b0b8/colorLogoPNG.png" group-title="True Crime",Oxygen True Crime Archives
 https://jmp2.uk/plu-654930a8346f420008d3b0b8.m3u8
-#EXTINF:-1 tvg-id="US1900005VB" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900005VB_20260707T035819SQUARE.png" group-title="True Crime",Oxygen True Crimes Archive
-https://jmp2.uk/stvp-US1900005VB
 #EXTINF:-1 tvg-id="696e61287d2afdec4ff2cb75" tvg-logo="https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png" group-title="True Crime",Pluto TV Classic TV Crime Drama
 https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
 #EXTINF:-1 tvg-id="693adae77f21340ef9746f56" tvg-logo="https://images.pluto.tv/channels/693adae77f21340ef9746f56/colorLogoPNG_1767879898099.png" group-title="True Crime",Pluto TV FBI
@@ -111,33 +79,19 @@ https://jmp2.uk/plu-6aa1c48cf5f14c2045c43776.m3u8
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-636d9d2d4ea1109a7d205a70/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68893b831b1a8359c63cf6ee" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bf91965d-eded-47f6-8594-0a9d02e6cffc/RealCrimeUncovered_Logo_White_Denise_O_KeeffeWHITE.png" group-title="True Crime",Real Crime Uncovered
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68893b831b1a8359c63cf6ee/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
-#EXTINF:-1 tvg-id="USBB3200001MG" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200001MG_20240520T221329SQUARE.png" group-title="True Crime",REELZ Famous & Infamous
-https://jmp2.uk/stvp-USBB3200001MG
 #EXTINF:-1 tvg-id="c39d021ed8c95682a82ce6077ac0ab47" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c39d021ed8c95682a82ce6077ac0ab47/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1748485001772_Sangre_Fria_HUD_260x147.png" group-title="True Crime",Runtime Sangre Fría
 https://jmp2.uk/rok-c39d021ed8c95682a82ce6077ac0ab47.m3u8
 #EXTINF:-1 tvg-id="6ac5067030fb504db0658842" tvg-logo="https://images.pluto.tv/channels/6ac5067030fb504db0658842/colorLogoPNG_1793642003281.png" group-title="True Crime",See It Now Studios True Crime
 https://jmp2.uk/plu-6ac5067030fb504db0658842.m3u8
-#EXTINF:-1 tvg-id="CA26000068X" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA26000068X_20261120T224059SQUARE.png" group-title="True Crime",Silent Witness & New Tricks
-https://jmp2.uk/stvp-CA26000068X
 #EXTINF:-1 tvg-id="6887aaade3703b7d42b64be8" tvg-logo="https://images.pluto.tv/channels/6887aaade3703b7d42b64be8/colorLogoPNG_1754999153420.png" group-title="True Crime",The First 48 by A&E
 https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
 #EXTINF:-1 tvg-id="62bdabbc5611f2000761ca30" tvg-logo="https://images.pluto.tv/channels/62bdabbc5611f2000761ca30/colorLogoPNG.png" group-title="True Crime",The New Detectives
 https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8
 #EXTINF:-1 tvg-id="6ae9d288aae217e85689f5e1" tvg-logo="https://images.pluto.tv/channels/6ae9d288aae217e85689f5e1/colorLogoPNG_1793728985512.png" group-title="True Crime",Third Watch
 https://jmp2.uk/plu-6ae9d288aae217e85689f5e1.m3u8
-#EXTINF:-1 tvg-id="US4100030YU" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100030YU_20260421T133636SQUARE.png" group-title="True Crime",To Catch a Smuggler
-https://jmp2.uk/stvp-US4100030YU
-#EXTINF:-1 tvg-id="US37000036P" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000036P_20250401T004913SQUARE.png" group-title="True Crime",TruBlu
-https://jmp2.uk/stvp-US37000036P
 #EXTINF:-1 tvg-id="69dd5d9dceddf13a1a7e39c2" tvg-logo="https://images.pluto.tv/channels/69dd5d9dceddf13a1a7e39c2/colorLogoPNG_1778606419889.png" group-title="True Crime",True Crime Now
 https://jmp2.uk/plu-69dd5d9dceddf13a1a7e39c2.m3u8
-#EXTINF:-1 tvg-id="US46000120T" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US46000120T_20260811T043638SQUARE.png" group-title="True Crime",TV One Crime & Justice
-https://jmp2.uk/stvp-US46000120T
 #EXTINF:-1 tvg-id="6549341853fc9700083901ac" tvg-logo="https://images.pluto.tv/channels/6549341853fc9700083901ac/colorLogoPNG.png" group-title="True Crime",Universal Crime
 https://jmp2.uk/plu-6549341853fc9700083901ac.m3u8
 #EXTINF:-1 tvg-id="62e924f2be69bc0007b7d53d" tvg-logo="https://images.pluto.tv/channels/62e924f2be69bc0007b7d53d/colorLogoPNG.png" group-title="True Crime",Unsolved Mysteries
 https://jmp2.uk/plu-62e924f2be69bc0007b7d53d.m3u8
-#EXTINF:-1 tvg-id="US700010XK" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700010XK_20250915T233927SQUARE.png" group-title="True Crime",Witness to Justice
-https://jmp2.uk/stvp-US700010XK
-#EXTINF:-1 tvg-id="USBC1000002NP" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000002NP_20260421T133710SQUARE.png" group-title="True Crime",World’s Most Evil Killers
-https://jmp2.uk/stvp-USBC1000002NP
