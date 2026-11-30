@@ -29,8 +29,6 @@ https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8
 https://jmp2.uk/plu-6aa2c3d1cb18e0ed0255f8d0.m3u8
 #EXTINF:-1 tvg-id="6601948129adfd0008a1c0ba" tvg-logo="https://images.pluto.tv/channels/6601948129adfd0008a1c0ba/colorLogoPNG.png" group-title="True Crime",Crime & Justice
 https://jmp2.uk/plu-6601948129adfd0008a1c0ba.m3u8
-#EXTINF:-1 tvg-id="CrimePlusInvestigation.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" group-title="True Crime",Crime + Investigation (720p)
-http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
 #EXTINF:-1 tvg-id="USAK3508703A" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508703A_20261009T160516SQUARE.png" group-title="True Crime",Crime 24/7
 https://jmp2.uk/stvp-USAK3508703A
 #EXTINF:-1 tvg-id="6ad9015156079f3c4aa1df01" tvg-logo="https://images.pluto.tv/channels/6ad9015156079f3c4aa1df01/colorLogoPNG_1793039754317.png" group-title="True Crime",Crime 360
@@ -47,12 +45,8 @@ https://jmp2.uk/stvp-USBB52000236D
 https://jmp2.uk/plu-6703a96763292d000836b4fa.m3u8
 #EXTINF:-1 tvg-id="USBB36000040M" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB36000040M_20261001T230639SQUARE.png" group-title="True Crime",Crime Zone
 https://jmp2.uk/stvp-USBB36000040M
-#EXTINF:-1 tvg-id="CrimenesImperfectos.us" tvg-logo="https://i.imgur.com/kzUrWR5.png" group-title="True Crime",Crimenes Imperfectos
-https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
 #EXTINF:-1 tvg-id="USBB5200022PY" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200022PY_20250805T005746SQUARE.png" group-title="True Crime",Crimes Cults Killers
 https://jmp2.uk/stvp-USBB5200022PY
-#EXTINF:-1 tvg-id="us-aenetworks_kriminal_1" tvg-logo="http://img.platform.wurl.dev/channel/1055/lg/22f210/LG-400x225_v1.png" group-title="True Crime",Crimes Cults Killers  by A&E
-https://aenetworks.global.transmit.live/hls/68b779592bcf083f5d656235/v1/aenetworks_kriminal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="c7fa77b283b35873aa6f08cf73d75b5f" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c7fa77b283b35873aa6f08cf73d75b5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158130627_RokuChannel_FilmRiseCrimenesVerdaderos_HUD_Logo_260x147.png" group-title="True Crime",Crímenes Verdaderos
 https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68826b5fb6b2b3f8bed60009" tvg-logo="https://provider-static.plex.tv/epg/cms/production/87f120b8-71d8-46d4-8ccf-092e71eb3ed3/CTVCrime_Logo_Plex_ForDarkBackgrounds_1500x1000_-_Felicia_Vosburg.png" group-title="True Crime",CTV Crime
@@ -133,14 +127,8 @@ https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8
 https://jmp2.uk/plu-6ae9d288aae217e85689f5e1.m3u8
 #EXTINF:-1 tvg-id="US4100030YU" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100030YU_20260421T133636SQUARE.png" group-title="True Crime",To Catch a Smuggler
 https://jmp2.uk/stvp-US4100030YU
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-666e236ace73ed6023b55a17" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1861c959-0e05-4dd7-83c2-91966163cc95/TODO_CRIMEN_white__1_.png" group-title="True Crime",Todo Crimen
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-666e236ace73ed6023b55a17/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
-#EXTINF:-1 tvg-id="TotalCrime.ca" tvg-logo="https://images.pluto.tv/channels/62e93b8eb8e02600071f8b1d/colorLogoPNG_1731000193486.png" group-title="True Crime",Total Crime (1080p)
-https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8
 #EXTINF:-1 tvg-id="US37000036P" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000036P_20250401T004913SQUARE.png" group-title="True Crime",TruBlu
 https://jmp2.uk/stvp-US37000036P
-#EXTINF:-1 tvg-id="TrueCrimeNetwork.us" tvg-logo="https://www.truecrimenetworktv.com/sites/all/themes/jntheme/images/tcnetwork-logo-main.png" group-title="True Crime",True Crime Network (1080p) [Geo-blocked]
-https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="69dd5d9dceddf13a1a7e39c2" tvg-logo="https://images.pluto.tv/channels/69dd5d9dceddf13a1a7e39c2/colorLogoPNG_1778606419889.png" group-title="True Crime",True Crime Now
 https://jmp2.uk/plu-69dd5d9dceddf13a1a7e39c2.m3u8
 #EXTINF:-1 tvg-id="US46000120T" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US46000120T_20260811T043638SQUARE.png" group-title="True Crime",TV One Crime & Justice

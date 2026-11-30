@@ -3,10 +3,6 @@
 https://jmp2.uk/stvp-US1900023QQ
 #EXTINF:-1 tvg-id="6aab1ea02cfd341eb5036c5a" tvg-logo="https://images.pluto.tv/channels/6aab1ea02cfd341eb5036c5a/colorLogoPNG_1791210755629.png" group-title="Reality",A&E’s Alaska State Troopers
 https://jmp2.uk/plu-6aab1ea02cfd341eb5036c5a.m3u8
-#EXTINF:-1 tvg-id="AbsoluteRealitybyWETV.us" tvg-logo="https://i.imgur.com/Gtwk8ic.png" group-title="Reality",Absolute Reality by WE TV (1080p)
-https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AllRealitybyWEtv.us" tvg-logo="https://i.imgur.com/HZTz5HJ.png" group-title="Reality",All Reality by WE tv (1080p)
-https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="6a205abba7b5a6c560b8ac25" tvg-logo="https://images.pluto.tv/channels/6a205abba7b5a6c560b8ac25/colorLogoPNG_1780507192460.png" group-title="Reality",All Reality We TV
 https://jmp2.uk/plu-6a205abba7b5a6c560b8ac25.m3u8
 #EXTINF:-1 tvg-id="USBD1200005XR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200005XR_20251125T030838SQUARE.png" group-title="Reality",All Weddings We TV
@@ -29,8 +25,6 @@ https://jmp2.uk/plu-6540fe4bbdf3cf0008aa2cdd.m3u8
 https://jmp2.uk/plu-654932fa4d6d8f00084c4723.m3u8
 #EXTINF:-1 tvg-id="655f2ee6c0fc88000877d26c" tvg-logo="https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png" group-title="Reality",Bar Rescue
 https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8
-#EXTINF:-1 tvg-id="FREQ1209-US" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/qc20m2aervvm1l8pzs9p82s6k/w1920_h1080/qc20m2aervvm1l8pzs9p82s6k.jpg" group-title="Reality",BBC Adventure
-https://linear-1209.frequency.stream/dist/lg-us/1209/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="6661f11a41af6400080e90d8" tvg-logo="https://images.pluto.tv/channels/6661f11a41af6400080e90d8/colorLogoPNG.png" group-title="Reality",Big Brother
 https://jmp2.uk/plu-6661f11a41af6400080e90d8.m3u8
 #EXTINF:-1 tvg-id="5d51e2bceca5b4b2c0e06c50" tvg-logo="https://images.pluto.tv/channels/5d51e2bceca5b4b2c0e06c50/colorLogoPNG_1731835399139.png" group-title="Reality",Black Ink Crew
@@ -41,8 +35,6 @@ https://jmp2.uk/plu-66166989635c7500084105a2.m3u8
 https://jmp2.uk/plu-6549310a53fc97000838fcc9.m3u8
 #EXTINF:-1 tvg-id="USBD17000040J" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000040J_20250520T211342SQUARE.png" group-title="Reality",Bring It!
 https://jmp2.uk/stvp-USBD17000040J
-#EXTINF:-1 tvg-id="bringingupbates_amg00497c47_us" tvg-logo="https://d31l2nn7dlh4li.cloudfront.net/amg00497/resized_images/resized_cc9e7997d5a4ca46058e20275777cf363b94bbe56ede24e13bc0b9a1e23af31f_bringingupbates401en1920x1080stilljpg_400_225.png" group-title="Reality",Bringing Up Bates
-https://amg00497-amg00497c47-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00497-amg00497c47-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="65244c403fd33c0008ffff31" tvg-logo="https://images.pluto.tv/channels/65244c403fd33c0008ffff31/colorLogoPNG.png" group-title="Reality",Car Chase
 https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 #EXTINF:-1 tvg-id="64f8a2a23a0d700008a6ed7b" tvg-logo="https://images.pluto.tv/channels/64f8a2a23a0d700008a6ed7b/colorLogoPNG.png" group-title="Reality",Catfish
@@ -85,8 +77,6 @@ https://jmp2.uk/stvp-CA18000010N
 https://jmp2.uk/stvp-USBD2700014QW
 #EXTINF:-1 tvg-id="62ea45010d0611000839868c" tvg-logo="https://images.pluto.tv/channels/62ea45010d0611000839868c/colorLogoPNG.png" group-title="Reality",Gordon Ramsay's Hell's Kitchen
 https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8
-#EXTINF:-1 tvg-id="FREQ1675-US" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/7479642508813311349/solid/rectangle/w1920_h1080/ielcce8xmfgk1t68031uy6akg.jpg" group-title="Reality",Great British Baking Channel
-https://linear-1675.frequency.stream/dist/lg-us/1675/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="691b012d1148fa1cd8a75d5c" tvg-logo="https://images.pluto.tv/channels/691b012d1148fa1cd8a75d5c/colorLogoPNG_1776452409517.png" group-title="Reality",Hardcore Pawn
 https://jmp2.uk/plu-691b012d1148fa1cd8a75d5c.m3u8
 #EXTINF:-1 tvg-id="CABB2600006SV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2600006SV_20261120T223958SQUARE.png" group-title="Reality",Hell's Kitchen
