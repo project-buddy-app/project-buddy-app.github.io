@@ -1,4 +1,30 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63504925a97bd70eaef54f01" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d1076185-58d6-411b-ba73-1126837074dd/Plex_cornhole__1500x1000_white_-_Brendan_Canning_white_rdx.png" group-title="Sports",ACL Cornhole TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63504925a97bd70eaef54f01/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68caada21fabab6eb2e99331" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f6d14e42-d9be-4f81-893f-cb676d32c473/BassmasterChannel_DarkBackground_-_Will_Flowers.png" group-title="Sports",Bassmaster
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68caada21fabab6eb2e99331/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6970fdabbde579fb71262401" tvg-logo="https://provider-static.plex.tv/epg/cms/production/573ed04e-775e-41c9-a367-81b9597eff00/Channel_Logo_Color_Evann_D___AdamoRDX_WHT_LETTERS.png" group-title="Sports",Bowling TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6970fdabbde579fb71262401/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b3f56031-6337-4d19-a487-9edefea3ce28/CHANNEL_LOGO_3X2.png" group-title="Sports",FUEL TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e91b406b-11dc-43b4-96eb-a775852a8b98/Gone_Fishing_whiteRDX.png" group-title="Sports",Gone Fishing
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="400000008" tvg-logo="https://canvas-lb.tubitv.com/opts/8h7HYVpDz2amhw==/085bca04-c806-4a7f-bb0c-d38fe352f3e3/CHgQeDoFMS4xLjlAAQ==" group-title="Sports",NHL
+https://live-manifest.production-public.tubi.io/live/2cfb4368-6c7e-4075-bc1f-69f7141a8012/playlist.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60afc726623f2f002c5bb49f" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e081c886-d798-4438-855b-2f1fb10c50ee/poker-night-tv.png" group-title="Sports",Poker Night TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60afc726623f2f002c5bb49f/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png" group-title="Sports",PursuitUP
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9" tvg-logo="https://provider-static.plex.tv/epg/cms/production/58d6bf78-1acf-4d3e-8e82-fdf0f7b5137a/Plex_Logo_Light_1500x1000_-_Jillian_Schwartz.png" group-title="Sports",Racing America
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eaf0f82d-10b5-4ad5-b673-caeca5180eab/SV_4C_LOGO_LIGHT_1500x1000.png" group-title="Sports",SPEEDVISION
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f6b8e7900b0950040d0f2b2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c40e4f88-6f5c-4f2a-8d54-e6812e25771c/wpt_logo.png" group-title="Sports",The World Poker Tour
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f6b8e7900b0950040d0f2b2/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68b9f334fc12601028c5651e" tvg-logo="https://provider-static.plex.tv/epg/cms/production/55d069fe-0219-447a-a712-e3ecaed26241/_Plex__WBT_Logo_Dark_Mode.png" group-title="Sports",World Billiards TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f334fc12601028c5651e/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png" group-title="Sports",World Surf League 24/7
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
 #EXTINF:-1 tvg-id="USBD25000161U" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000161U_20250304T041450SQUARE.png" group-title="Sports",ACC Digital Network
 https://jmp2.uk/stvp-USBD25000161U
 #EXTINF:-1 tvg-id="66fd394e9269330008413302" tvg-logo="https://images.pluto.tv/channels/66fd394e9269330008413302/colorLogoPNG_1748591008644.png" group-title="Sports",AWSN
