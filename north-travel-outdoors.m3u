@@ -1,9 +1,23 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6aaa2279083227098739435f" tvg-logo="https://provider-static.plex.tv/epg/cms/production/89e028d4-8ec3-4060-973e-e575ecada2c6/NOMAD_Logo_AllWhiteRDX.png" group-title="Travel & Outdoors",Nomad Travel
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6aaa2279083227098739435f/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
-#EXTINF:-1 tvg-id="5c393cad2de254456f7ef8c2" tvg-logo="https://images.pluto.tv/channels/5c393cad2de254456f7ef8c2/colorLogoPNG.png" group-title="Travel & Outdoors",Spike Outdoors
+#EXTINF:-1 tvg-id="DestinationAmerica.us" tvg-chno="1049" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Destination_America_logo.svg/960px-Destination_America_logo.svg.png" group-title="Travel & Outdoors",Destination America (720p)
+http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+#EXTINF:-1 tvg-id="99991338" tvg-chno="1050" tvg-logo="https://image.xumo.com/v1/channels/channel/99991338/168x168.png?type=color_onBlack" group-title="Travel & Outdoors",JTV Jewelry Love
+https://jewelrytv-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-chno="1051" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Travel & Outdoors",Love Nature (1080p)
+https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6aaa2279083227098739435f" tvg-chno="1052" tvg-logo="https://provider-static.plex.tv/epg/cms/production/89e028d4-8ec3-4060-973e-e575ecada2c6/NOMAD_Logo_AllWhiteRDX.png" group-title="Travel & Outdoors",Nomad Travel
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6aaa2279083227098739435f/?X-Plex-Token=oNfhmjDFSgofBSMRMATk
+#EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-chno="1053" tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="Travel & Outdoors",Outdoor Channel (1080p)
+https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="99991370" tvg-chno="1054" tvg-logo="https://image.xumo.com/v1/channels/channel/99991370/168x168.png?type=color_onBlack" group-title="Travel & Outdoors",ShopLC
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(XUMOSCTE35)/master.m3u8
+#EXTINF:-1 tvg-id="5c393cad2de254456f7ef8c2" tvg-chno="1055" tvg-logo="https://images.pluto.tv/channels/5c393cad2de254456f7ef8c2/colorLogoPNG.png" group-title="Travel & Outdoors",Spike Outdoors
 https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
-#EXTINF:-1 tvg-id="400000068" tvg-logo="https://canvas-lb.tubitv.com/opts/dnrWe24DU2G4iw==/d2ad86e1-c1b3-4758-abec-a75aabd439d0/CHgQeDoFMS4xLjlAAQ==" group-title="Travel & Outdoors",Travel + Adventure
+#EXTINF:-1 tvg-id="400000068" tvg-chno="1056" tvg-logo="https://canvas-lb.tubitv.com/opts/dnrWe24DU2G4iw==/d2ad86e1-c1b3-4758-abec-a75aabd439d0/CHgQeDoFMS4xLjlAAQ==" group-title="Travel & Outdoors",Travel + Adventure
 https://live-manifest.production-public.tubi.io/live/399519f7-b848-4c8e-aaac-884546a1d916/playlist.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64e437ba7ef2bf9f66b42615" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3834bc-2b60-4394-b403-57b82868af86/travel_escapes_WHITE_Bryan_Mcdaid.png" group-title="Travel & Outdoors",Travel Escapes
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64e437ba7ef2bf9f66b42615/?X-Plex-Token=GxMqRvP7JFFgRB9ybyJW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64e437ba7ef2bf9f66b42615" tvg-chno="1057" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3834bc-2b60-4394-b403-57b82868af86/travel_escapes_WHITE_Bryan_Mcdaid.png" group-title="Travel & Outdoors",Travel Escapes
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64e437ba7ef2bf9f66b42615/?X-Plex-Token=oNfhmjDFSgofBSMRMATk
+#EXTINF:-1 tvg-id="CA470001245" tvg-chno="1058" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA470001245_20261125T214819SQUARE.png" group-title="Travel & Outdoors",Xtreme Outdoor
+https://jmp2.uk/stvp-CA470001245
+#EXTINF:-1 tvg-id="99991111" tvg-chno="1059" tvg-logo="https://image.xumo.com/v1/channels/channel/99991111/168x168.png?type=color_onBlack" group-title="Travel & Outdoors",Xumo Free Travel & Lifestyle TV
+https://live-content.xumo.com/1103/content/XM04BDVV02SBWB/28086561/master.m3u8
