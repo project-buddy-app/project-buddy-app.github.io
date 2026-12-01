@@ -1,31 +1,31 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="USBD70000412" tvg-chno="639" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000412_20250520T211332SQUARE.png" group-title="Lifestyle & Home",4UV
+#EXTINF:-1 tvg-id="USBD70000412" tvg-chno="600" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000412_20250520T211332SQUARE.png" group-title="Lifestyle & Home",4UV
 https://jmp2.uk/stvp-USBD70000412
-#EXTINF:-1 tvg-id="99951482" tvg-chno="640" tvg-logo="https://image.xumo.com/v1/channels/channel/99951482/168x168.png?type=color_onBlack" group-title="Lifestyle & Home",@Home DIY
+#EXTINF:-1 tvg-id="99951482" tvg-chno="601" tvg-logo="https://image.xumo.com/v1/channels/channel/99951482/168x168.png?type=color_onBlack" group-title="Lifestyle & Home",@Home DIY
 https://live-content.xumo.com/4373/content/XM0KT40ESUPVH1/28526259/master.m3u8
-#EXTINF:-1 tvg-id="USBC10000129R" tvg-chno="641" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC10000129R_20260407T042305SQUARE.png" group-title="Lifestyle & Home",Complex TV
+#EXTINF:-1 tvg-id="USBC10000129R" tvg-chno="602" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC10000129R_20260407T042305SQUARE.png" group-title="Lifestyle & Home",Complex TV
 https://jmp2.uk/stvp-USBC10000129R
-#EXTINF:-1 tvg-id="CABC5200008Q6" tvg-chno="642" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200008Q6_20261120T224036SQUARE.png" group-title="Lifestyle & Home",Divorce Court
+#EXTINF:-1 tvg-id="CABC5200008Q6" tvg-chno="603" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC5200008Q6_20261120T224036SQUARE.png" group-title="Lifestyle & Home",Divorce Court
 https://jmp2.uk/stvp-CABC5200008Q6
-#EXTINF:-1 tvg-id="USBA300032J7" tvg-chno="643" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300032J7_20240520T214534SQUARE.png" group-title="Lifestyle & Home",FOX SOUL
+#EXTINF:-1 tvg-id="USBA300032J7" tvg-chno="604" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300032J7_20240520T214534SQUARE.png" group-title="Lifestyle & Home",FOX SOUL
 https://jmp2.uk/stvp-USBA300032J7
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63d6f9b67c3070b6e06e0aad" tvg-chno="644" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eb442bf5-7b1e-4451-8846-f37363c2fa77/garden_green_wht.png" group-title="Lifestyle & Home",Garden with Monty Don
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63d6f9b67c3070b6e06e0aad" tvg-chno="605" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eb442bf5-7b1e-4451-8846-f37363c2fa77/garden_green_wht.png" group-title="Lifestyle & Home",Garden with Monty Don
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63d6f9b67c3070b6e06e0aad/?X-Plex-Token=oNfhmjDFSgofBSMRMATk
-#EXTINF:-1 tvg-id="HGTV.us" tvg-chno="645" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Lifestyle & Home",HGTV (United States) (720p)
+#EXTINF:-1 tvg-id="HGTV.us" tvg-chno="606" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Lifestyle & Home",HGTV (United States) (720p)
 http://tvsen7.aynascope.net/hgtv/index.m3u8
-#EXTINF:-1 tvg-id="OWN.us" tvg-chno="646" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/OWN_2011_logo.svg/960px-OWN_2011_logo.svg.png" group-title="Lifestyle & Home",OWN (720p)
+#EXTINF:-1 tvg-id="OWN.us" tvg-chno="607" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/OWN_2011_logo.svg/960px-OWN_2011_logo.svg.png" group-title="Lifestyle & Home",OWN (720p)
 http://23.237.104.106:8080/USA_OWN/index.m3u8
-#EXTINF:-1 tvg-id="US130000639" tvg-chno="647" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US130000639_20251118T030559SQUARE.png" group-title="Lifestyle & Home",PBS Genealogy
+#EXTINF:-1 tvg-id="US130000639" tvg-chno="608" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US130000639_20251118T030559SQUARE.png" group-title="Lifestyle & Home",PBS Genealogy
 https://jmp2.uk/stvp-US130000639
-#EXTINF:-1 tvg-id="99951221" tvg-chno="648" tvg-logo="https://image.xumo.com/v1/channels/channel/99951221/168x168.png?type=color_onBlack" group-title="Lifestyle & Home",Property & Reno
+#EXTINF:-1 tvg-id="99951221" tvg-chno="609" tvg-logo="https://image.xumo.com/v1/channels/channel/99951221/168x168.png?type=color_onBlack" group-title="Lifestyle & Home",Property & Reno
 https://dbrb49pjoymg4.cloudfront.net/10001/99951221/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951221&ads.xumo_streamId=99951221&ads.channelId=99951221&ads.channelName=CineflixPropertyReno&ads.caid=CineflixPropertyReno&ads.csid=xumo_web_CineflixPropertyReno_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3887&ads.xumo_contentName=CineflixPropertyReno&ads.xumo_providerId=3887&ads.xumo_providerName=CineflixPropertyReno&ads.asnw=&ads.xumo_channelName=CineflixPropertyReno&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=2edf5e9d-b5f3-488e-ba87-9bf1514022e9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
-#EXTINF:-1 tvg-id="USBD70000213" tvg-chno="649" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000213_20251125T030856SQUARE.png" group-title="Lifestyle & Home",TMZ
+#EXTINF:-1 tvg-id="USBD70000213" tvg-chno="610" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000213_20251125T030856SQUARE.png" group-title="Lifestyle & Home",TMZ
 https://jmp2.uk/stvp-USBD70000213
-#EXTINF:-1 tvg-id="99991759" tvg-chno="650" tvg-logo="https://image.xumo.com/v1/channels/channel/99991759/168x168.png?type=color_onBlack" group-title="Lifestyle & Home",Today's Homeowner
+#EXTINF:-1 tvg-id="99991759" tvg-chno="611" tvg-logo="https://image.xumo.com/v1/channels/channel/99991759/168x168.png?type=color_onBlack" group-title="Lifestyle & Home",Today's Homeowner
 https://live-content.xumo.com/2559/content/XM0ST9H9I771CS/22619271/master.m3u8
-#EXTINF:-1 tvg-id="USBB1500001GD" tvg-chno="651" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1500001GD_20250325T020255SQUARE.png" group-title="Lifestyle & Home",USA Today
+#EXTINF:-1 tvg-id="USBB1500001GD" tvg-chno="612" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1500001GD_20250325T020255SQUARE.png" group-title="Lifestyle & Home",USA Today
 https://jmp2.uk/stvp-USBB1500001GD
-#EXTINF:-1 tvg-id="USBB1900006NY" tvg-chno="652" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900006NY_20240520T214721SQUARE.png" group-title="Lifestyle & Home",VICE
+#EXTINF:-1 tvg-id="USBB1900006NY" tvg-chno="613" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900006NY_20240520T214721SQUARE.png" group-title="Lifestyle & Home",VICE
 https://jmp2.uk/stvp-USBB1900006NY
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a1abb19101f360242499aa" tvg-chno="653" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7347db2d-3d52-4cd5-96cc-3a6f1ca2dd61/WelcomeHome_Logo_Dark_1500x1000.png" group-title="Lifestyle & Home",Welcome Home
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a1abb19101f360242499aa" tvg-chno="614" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7347db2d-3d52-4cd5-96cc-3a6f1ca2dd61/WelcomeHome_Logo_Dark_1500x1000.png" group-title="Lifestyle & Home",Welcome Home
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a1abb19101f360242499aa/?X-Plex-Token=Y48dEsANQ67syzJqQ3z_
