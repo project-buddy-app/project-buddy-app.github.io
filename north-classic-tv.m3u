@@ -1,17 +1,19 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
+#EXTINF:-1 tvg-id="60f85644a9493e0007a1f035" tvg-chno="3" tvg-logo="https://images.pluto.tv/channels/60f85644a9493e0007a1f035/colorLogoPNG_1759339662769.png" group-title="Classic TV",BET Classics
+https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61aaa0cc784a2161d3caf7ff" tvg-chno="6" tvg-logo="https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png" group-title="Classic TV",Classic Rock
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-61aaa0cc784a2161d3caf7ff/?X-Plex-Token=oNfhmjDFSgofBSMRMATk
 #EXTINF:-1 tvg-id="61325d18f5166c00081b84e0" tvg-chno="8" tvg-logo="https://images.pluto.tv/channels/61325d18f5166c00081b84e0/colorLogoPNG.png" group-title="Classic TV",Classic TV: Families
 https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
-#EXTINF:-1 tvg-id="USBD1200002PM" tvg-chno="11" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200002PM_20260421T134200SQUARE.png" group-title="Classic TV",get TV
+#EXTINF:-1 tvg-id="USBD1200002PM" tvg-chno="12" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200002PM_20260421T134200SQUARE.png" group-title="Classic TV",get TV
 https://jmp2.uk/stvp-USBD1200002PM
-#EXTINF:-1 tvg-id="USBC24000213P" tvg-chno="12" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC24000213P_20260421T133713SQUARE.png" group-title="Classic TV",Grit Xtra
+#EXTINF:-1 tvg-id="USBC24000213P" tvg-chno="13" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC24000213P_20260421T133713SQUARE.png" group-title="Classic TV",Grit Xtra
 https://jmp2.uk/stvp-USBC24000213P
-#EXTINF:-1 tvg-id="99951257" tvg-chno="14" tvg-logo="https://image.xumo.com/v1/channels/channel/99951257/168x168.png?type=color_onBlack" group-title="Classic TV",Leave It to Beaver
-https://d4whmvwm0rdvi.cloudfront.net/10007/99951257/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951257&ads.xumo_streamId=99951257&ads.channelId=99951257&ads.asnw=169843&ads.afid=380749485&ads.sfid=19301294&ads.csid=xumo_web_NBCUMadeinChelsea_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3943&ads.xumo_contentName=NBCUMadeinChelsea&ads.xumo_providerId=3943&ads.xumo_providerName=NBCUMadeinChelsea&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9171d47f-6c0f-43f3-b47d-3bbaedf352d1&ads._fw_vcid2=512116:9171d47f-6c0f-43f3-b47d-3bbaedf352d1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
-#EXTINF:-1 tvg-id="USBD1200021JM" tvg-chno="19" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200021JM_20250401T004834SQUARE.png" group-title="Classic TV",Shout! TV
+#EXTINF:-1 tvg-id="68d25c623175a2780d051d3a" tvg-chno="19" tvg-logo="https://images.pluto.tv/channels/68d25c623175a2780d051d3a/colorLogoPNG_1758809678864.png" group-title="Classic TV",Pluto TV Classic TV Variety
+https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8
+#EXTINF:-1 tvg-id="USBD1200021JM" tvg-chno="20" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200021JM_20250401T004834SQUARE.png" group-title="Classic TV",Shout! TV
 https://jmp2.uk/stvp-USBD1200021JM
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-62d7f68fb19cbf65dc7bef7d" tvg-chno="20" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/48c0b1e3e9ef43979ca3e055e2ed3409.png" group-title="Classic TV",Stingray Classica Stream
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-62d7f68fb19cbf65dc7bef7d" tvg-chno="21" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/48c0b1e3e9ef43979ca3e055e2ed3409.png" group-title="Classic TV",Stingray Classica Stream
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62d7f68fb19cbf65dc7bef7d/?X-Plex-Token=oNfhmjDFSgofBSMRMATk
-#EXTINF:-1 tvg-id="c7825e03df4a5bf4bdc87d65b7e3cdbb" tvg-chno="24" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c7825e03df4a5bf4bdc87d65b7e3cdbb/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1652917233272_TOHC_HudChannelID_rev.png" group-title="Classic TV",This Old House Classic
+#EXTINF:-1 tvg-id="c7825e03df4a5bf4bdc87d65b7e3cdbb" tvg-chno="25" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c7825e03df4a5bf4bdc87d65b7e3cdbb/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1652917233272_TOHC_HudChannelID_rev.png" group-title="Classic TV",This Old House Classic
 https://jmp2.uk/rok-c7825e03df4a5bf4bdc87d65b7e3cdbb.m3u8
