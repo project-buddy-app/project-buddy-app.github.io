@@ -196,20 +196,20 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
 
 <header>
   <div class="song">🎸 Guitar Buddy
-    <small id="songSub">No song loaded — tap 📂 Load file to pick one</small>
+    <small id="songSub">No Song Loaded — Tap 📂 Load File To Pick One</small>
   </div>
   <div class="spacer"></div>
   <span id="statusLine" role="status"></span>
-  <span class="pill">No song loaded</span>
+  <span class="pill">No Song Loaded</span>
   <button class="btn small" id="helpBtn" type="button">? Help</button>
 </header>
 
-<div id="rotateHint">📱 Tip: turn your phone sideways — the neck gets wide and easy to follow.</div>
+<div id="rotateHint">📱 Tip: Turn Your Phone Sideways — The Neck Gets Wide And Easy To Follow.</div>
 
 <div id="boardWrap">
   <div id="nowLine">
     <span id="nowNote">Press Play ▶</span>
-    <span id="nextLine">The big gold dot on the neck is the note to play.</span>
+    <span id="nextLine">The Big Gold Dot On The Neck Is The Note To Play.</span>
   </div>
   <div id="boardBox">
     <svg id="neck" aria-label="Guitar neck display"></svg>
@@ -224,7 +224,7 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
   </div>
 
   <div class="ctrlRow">
-    <button class="btn" id="back10" type="button" title="Jump back 10 seconds">⏪ −10s</button>
+    <button class="btn" id="back10" type="button" title="Jump back 10 seconds">⏪ −10S</button>
     <button id="playBtn" type="button">▶ Play</button>
     <button class="btn" id="restartBtn" type="button" title="Back to the start">⏮ Start</button>
 
@@ -235,23 +235,23 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
       </div>
     </div>
 
-    <div class="grp"><span>Guitar tone</span>
+    <div class="grp"><span>Guitar Tone</span>
       <div class="seg" id="toneSeg">
         <button type="button" data-tone="clean" class="on">Clean</button>
         <button type="button" data-tone="dist">Distorted</button>
       </div>
     </div>
-    <div class="grp"><span>Neck shows</span>
+    <div class="grp"><span>Neck Shows</span>
       <select id="followSel" aria-label="Choose which instrument the neck follows"></select>
     </div>
     <div class="grp"><span>Hand</span>
       <div class="seg" role="group" aria-label="Left or right handed neck">
-        <button type="button" id="handR" class="on">Right hand</button>
-        <button type="button" id="handL">Left hand</button>
+        <button type="button" id="handR" class="on">Right Hand</button>
+        <button type="button" id="handL">Left Hand</button>
       </div>
     </div>
 
-    <div class="grp"><span>Notes coming up</span>
+    <div class="grp"><span>Notes Coming Up</span>
       <div class="switchRow">
         <span class="lab" id="upLab">ON</span>
         <button class="tgl" id="upToggle" type="button" role="switch" aria-checked="true" aria-label="Show notes coming up"></button>
@@ -264,10 +264,10 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
       <span class="mlab">Band:</span>
     </div>
     <button class="btn" id="tunerBtn" type="button" style="background:var(--blue);border-color:#2c5f8a;color:#0d1c29">🎤 Tuner</button>
-    <label class="btn" id="loadBtn" for="fileInput" role="button" tabindex="0">📂 Load file</label>
+    <label class="btn" id="loadBtn" for="fileInput" role="button" tabindex="0">📂 Load File</label>
     <input type="file" id="fileInput" accept=".txt,.tab,.json,.gp,.gp3,.gp4,.gp5,.gpx" hidden>
     <button class="btn" id="libBtn" type="button">📚 Library</button>
-    <a id="ugLink" href="https://gtptabs.com/" target="_blank" rel="noopener">Find songs — GtpTabs ↗</a>
+    <a id="ugLink" href="https://gtptabs.com/" target="_blank" rel="noopener">Find Songs — GtpTabs ↗</a>
   </div>
 </div>
 
@@ -276,30 +276,30 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
 <div id="tunerSheet" role="dialog" aria-modal="true" aria-labelledby="tunerTitle">
   <div id="tunerCard">
     <h2 id="tunerTitle">🎤 Guitar Tuner</h2>
-    <p class="sub">Standard tuning — E A D G B e. Pick a string, tap Start listening, and play just that one string, nice and clear. Tapping a string also plays the note it should make, so you can tune by ear.</p>
+    <p class="sub">Standard Tuning — E A D G B E. Pick A String, Tap Start Listening, And Play Just That One String, Nice And Clear. Tapping A String Also Plays The Note It Should Make, So You Can Tune By Ear.</p>
     <div class="strRow" role="group" aria-label="Pick the string you are tuning">
-      <button type="button" class="strBtn" data-str="6">E<small>low · 82 Hz</small></button>
+      <button type="button" class="strBtn" data-str="6">E<small>Low · 82 Hz</small></button>
       <button type="button" class="strBtn" data-str="5">A<small>110 Hz</small></button>
       <button type="button" class="strBtn" data-str="4">D<small>147 Hz</small></button>
       <button type="button" class="strBtn" data-str="3">G<small>196 Hz</small></button>
       <button type="button" class="strBtn" data-str="2">B<small>247 Hz</small></button>
-      <button type="button" class="strBtn" data-str="1">e<small>high · 330 Hz</small></button>
+      <button type="button" class="strBtn" data-str="1">E<small>High · 330 Hz</small></button>
     </div>
     <div id="tuneNote">—</div>
-    <div id="tuneHz">The note you play will show up here</div>
-    <div id="tuneVerdict">Pick a string to tune</div>
+    <div id="tuneHz">The Note You Play Will Show Up Here</div>
+    <div id="tuneVerdict">Pick A String To Tune</div>
     <div id="gauge" aria-hidden="true"><div class="zone"></div><div class="mid"></div><div id="needle"></div></div>
-    <div class="gLabels"><span>▼ too low</span><span>in tune</span><span>too high ▲</span></div>
-    <button id="micBtn" type="button">🎤 Start listening</button>
+    <div class="gLabels"><span>▼ Too Low</span><span>In Tune</span><span>Too High ▲</span></div>
+    <button id="micBtn" type="button">🎤 Start Listening</button>
     <div id="tuneMsg" role="status"></div>
-    <p style="margin:14px 0 0"><button class="btn" id="tunerClose" type="button">Done — back to the song</button></p>
+    <p style="margin:14px 0 0"><button class="btn" id="tunerClose" type="button">Done — Back To The Song</button></p>
   </div>
 </div>
 
 <div id="libSheet" role="dialog" aria-modal="true" aria-labelledby="libTitle">
   <div id="libCard">
     <h2 id="libTitle">📚 Your Song Library</h2>
-    <p class="libHint">Songs you open are saved here, on this phone. To add one: tap <b>Find songs — GtpTabs</b>, download the song's Guitar Pro file, then open it once with <b>📂 Load file</b> — it files itself here, and from then on it's one tap.</p>
+    <p class="libHint">Songs You Open Are Saved Here, On This Phone. To Add One: Tap <b>Find Songs — GtpTabs</b>, Download The Song's Guitar Pro File, Then Open It Once With <b>📂 Load File</b> — It Files Itself Here, And From Then On It's One Tap.</p>
     <div id="libList"></div>
     <p style="margin:12px 0 0"><button class="btn" id="libClose" type="button">Close</button></p>
   </div>
@@ -310,33 +310,33 @@ input[type=range]{flex:1;accent-color:var(--blue);height:34px}
     <h2 id="helpTitle">How Guitar Buddy Works</h2>
     <div style="background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px">
       <h3 style="margin:0 0 6px">Buddy Help Desk</h3>
-      <p style="margin:0 0 8px">Questions, problems, or an idea for the app? Tap the button and your email app opens, already addressed to the Buddy Help Desk. A real person answers.</p>
-      <p style="margin:0"><a class="crm-btn" href="mailto:builderbuddyapp@gmail.com?subject=Buddy%20Help%20Desk%20-%20Guitar%20Buddy">Email the Buddy Help Desk</a></p>
+      <p style="margin:0 0 8px">Questions, Problems, Or An Idea For The App? Tap The Button And Your Email App Opens, Already Addressed To The Buddy Help Desk. A Real Person Answers.</p>
+      <p style="margin:0"><a class="crm-btn" href="mailto:builderbuddyapp@gmail.com?subject=Buddy%20Help%20Desk%20-%20Guitar%20Buddy">Email The Buddy Help Desk</a></p>
     </div>
-    <p>Watch the neck. When a big gold dot lights up on a string, play that string at that fret — the number in the dot is the fret. The sound you hear is the note you're playing.</p>
+    <p>Watch The Neck. When A Big Gold Dot Lights Up On A String, Play That String At That Fret — The Number In The Dot Is The Fret. The Sound You Hear Is The Note You're Playing.</p>
     <h3>Getting A New Song (One At A Time)</h3>
     <ol>
-      <li>Tap <b>Find songs — GtpTabs</b>. It's a free library of Guitar Pro files — no account needed.</li>
-      <li>Search the song you want, open its page, and tap <span class="kbd">Download file</span>. The song lands in your phone's Downloads as a real Guitar Pro file (<span class="kbd">.gp5</span>, <span class="kbd">.gpx</span> and the like).</li>
-      <li>Come back here and tap <b>📂 Load file</b>, pick that one file, and press Play. One song at a time — nothing big gets downloaded.</li>
-      <li>The song files itself into your <b>📚 Library</b> automatically. Next time, just tap <b>📚 Library</b> and pick it — no downloading again. The library lives on this phone, inside the app.</li>
+      <li>Tap <b>Find Songs — GtpTabs</b>. It's A Free Library Of Guitar Pro Files — No Account Needed.</li>
+      <li>Search The Song You Want, Open Its Page, And Tap <span class="kbd">Download File</span>. The Song Lands In Your Phone's Downloads As A Real Guitar Pro File (<span class="kbd">.Gp5</span>, <span class="kbd">.Gpx</span> And The Like).</li>
+      <li>Come Back Here And Tap <b>📂 Load File</b>, Pick That One File, And Press Play. One Song At A Time — Nothing Big Gets Downloaded.</li>
+      <li>The Song Files Itself Into Your <b>📚 Library</b> Automatically. Next Time, Just Tap <b>📚 Library</b> And Pick It — No Downloading Again. The Library Lives On This Phone, Inside The App.</li>
     </ol>
-    <p><b>Good to know:</b> Guitar Pro files (<span class="kbd">.gp3</span>, <span class="kbd">.gp4</span>, <span class="kbd">.gp5</span>, <span class="kbd">.gp</span>, <span class="kbd">.gpx</span>) play fully — every instrument in the file sounds, and each one gets its own Band button so you can shut the others off and hear just the guitar. Plain text tabs (<span class="kbd">.txt</span>) play note-for-note too.</p>
+    <p><b>Good To Know:</b> Guitar Pro Files (<span class="kbd">.Gp3</span>, <span class="kbd">.Gp4</span>, <span class="kbd">.Gp5</span>, <span class="kbd">.Gp</span>, <span class="kbd">.Gpx</span>) Play Fully — Every Instrument In The File Sounds, And Each One Gets Its Own Band Button So You Can Shut The Others Off And Hear Just The Guitar. Plain Text Tabs (<span class="kbd">.Txt</span>) Play Note-For-Note Too.</p>
     <h3>The Buttons</h3>
     <ul>
-      <li><b>▶ Play</b> — starts and pauses. That's the main button.</li>
-      <li><b>⏪ −10s</b> — jumps back 10 seconds, any time, so you can redo the bit that just went by.</li>
-      <li><b>Speed</b> — slide it down to slow the song down while you learn it. The pitch stays the same.</li>
-      <li><b>Band buttons</b> — tap Bass, Drums or another part off to hear just your guitar part on its own. Tap again to bring them back.</li>
-      <li><b>Neck shows</b> — pick which instrument the fretboard follows. Lead guitar and rhythm guitar play different patterns — switch between them and watch the neck change. Works for the bass part too.</li>
-      <li><b>Right hand / Left hand</b> — flips the whole neck over, so a left-handed guitar sits the way you hold it.</li>
-      <li><b>Guitar tone</b> — Clean is the plain guitar sound. Distorted runs the guitar tracks through a distortion stage, for rock songs. The bass and drums stay clean either way.</li>
-      <li><b>Notes coming up</b> — ON shows the next notes early as dim dots, so your fingers can get there in time. OFF shows only the note playing right now.</li>
-      <li><b>🎤 Tuner</b> — tunes your real guitar through the phone's microphone. Standard tuning (E A D G B e): pick a string, play it on its own, and it tells you plainly — too low, too high, or in tune.</li>
+      <li><b>▶ Play</b> — Starts And Pauses. That's The Main Button.</li>
+      <li><b>⏪ −10S</b> — Jumps Back 10 Seconds, Any Time, So You Can Redo The Bit That Just Went By.</li>
+      <li><b>Speed</b> — Slide It Down To Slow The Song Down While You Learn It. The Pitch Stays The Same.</li>
+      <li><b>Band Buttons</b> — Tap Bass, Drums Or Another Part Off To Hear Just Your Guitar Part On Its Own. Tap Again To Bring Them Back.</li>
+      <li><b>Neck Shows</b> — Pick Which Instrument The Fretboard Follows. Lead Guitar And Rhythm Guitar Play Different Patterns — Switch Between Them And Watch The Neck Change. Works For The Bass Part Too.</li>
+      <li><b>Right Hand / Left Hand</b> — Flips The Whole Neck Over, So A Left-Handed Guitar Sits The Way You Hold It.</li>
+      <li><b>Guitar Tone</b> — Clean Is The Plain Guitar Sound. Distorted Runs The Guitar Tracks Through A Distortion Stage, For Rock Songs. The Bass And Drums Stay Clean Either Way.</li>
+      <li><b>Notes Coming Up</b> — ON Shows The Next Notes Early As Dim Dots, So Your Fingers Can Get There In Time. OFF Shows Only The Note Playing Right Now.</li>
+      <li><b>🎤 Tuner</b> — Tunes Your Real Guitar Through The Phone's Microphone. Standard Tuning (E A D G B E): Pick A String, Play It On Its Own, And It Tells You Plainly — Too Low, Too High, Or In Tune.</li>
     </ul>
     <h3>Built By A Tradesman, For Tradesmen.</h3>
-    <p>$25 one-time. No Ads. No Bloatware. No Subscriptions. During Installation, please be patient — Android Play Protect scans the app during Installation. The scan is there to protect you and your device. It's your reassurance that our products are clean and safe. Only Permission required is Location, to assist the built-in browser function that you have full control of.</p>
-    <p style="text-align:center;margin-top:16px"><button class="btn" id="helpClose" type="button" style="background:var(--blue);color:#0d1826;border-color:#1f4e79">Got it — back to playing</button></p>
+    <p>$25 One-Time. No Ads. No Bloatware. No Subscriptions. During Installation, Please Be Patient — Android Play Protect Scans The App During Installation. The Scan Is There To Protect You And Your Device. It's Your Reassurance That Our Products Are Clean And Safe. Only Permission Required Is Location, To Assist The Built-In Browser Function That You Have Full Control Of.</p>
+    <p style="text-align:center;margin-top:16px"><button class="btn" id="helpClose" type="button" style="background:var(--blue);color:#0d1826;border-color:#1f4e79">Got It — Back To Playing</button></p>
   </div>
 </div>
 
