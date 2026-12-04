@@ -55,11 +55,9 @@ https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
 https://jmp2.uk/plu-6abab32a198ce62db3f7e54d.m3u8
 #EXTINF:-1 tvg-id="6a8dd1d49547fd4fecc14d86" tvg-chno="95" tvg-logo="https://images.pluto.tv/channels/6a8dd1d49547fd4fecc14d86/colorLogoPNG_1792077640221.png" group-title="Sitcoms",UPN Sitcoms Pluto TV
 https://jmp2.uk/plu-6a8dd1d49547fd4fecc14d86.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089" tvg-chno="203" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b9392625-7499-4aea-b5bb-dff7694fbfb5/CGC_Logo_ForDarkBackgrounds_1500x1000.png" group-title="Sitcoms",Corner Gas
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089/?X-Plex-Token=aZRMm1rUGzWNcqe78Ap7
-#EXTINF:-1 tvg-id="223627443ebe5007b1b9461cc1ea297e" tvg-chno="310" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/223627443ebe5007b1b9461cc1ea297e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1788370831477_US_ROKU_LIFEWITHDEREK_INFOHUD_260x147.png" group-title="Sitcoms",Life with Derek
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089" tvg-chno="202" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b9392625-7499-4aea-b5bb-dff7694fbfb5/CGC_Logo_ForDarkBackgrounds_1500x1000.png" group-title="Sitcoms",Corner Gas
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
+#EXTINF:-1 tvg-id="223627443ebe5007b1b9461cc1ea297e" tvg-chno="345" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/223627443ebe5007b1b9461cc1ea297e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1788370831477_US_ROKU_LIFEWITHDEREK_INFOHUD_260x147.png" group-title="Sitcoms",Life with Derek
 https://jmp2.uk/rok-223627443ebe5007b1b9461cc1ea297e.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69a51cc47c245b3390e8a4d6" tvg-chno="390" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ca481e04-130f-4151-9c91-0735b38ea2cc/WHT_TEXT_CBC-SchittsCreek-FAST_Plex_LOGO-COL-ON-DARK_1500x1140_-_Catherine_CooRDXk.png" group-title="Sitcoms",Schitts Creek
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69a51cc47c245b3390e8a4d6/?X-Plex-Token=aZRMm1rUGzWNcqe78Ap7
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7" tvg-chno="425" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6b38aaa6-5232-47c9-b139-da66586aee88/ThatGirl_Logo_ColorRDX.png" group-title="Sitcoms",That Girl
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7/?X-Plex-Token=aZRMm1rUGzWNcqe78Ap7
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7" tvg-chno="462" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6b38aaa6-5232-47c9-b139-da66586aee88/ThatGirl_Logo_ColorRDX.png" group-title="Sitcoms",That Girl
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
