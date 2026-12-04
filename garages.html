@@ -366,17 +366,153 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
     </div>
   </section>
 
-  <!-- PURCHASE DESTINATION: when the store product for these packages exists, set
-       PURCHASE_URL at the top of the picker script below to that product page URL —
-       a one-line change. While PURCHASE_URL is empty, the Go button shows the
-       "store listing is being built" note instead of navigating. No dead links. -->
+  <!-- PURCHASE DESTINATION: the Go button looks the picked size up in the LINKS
+       table at the top of the picker script below — each entry is that exact
+       package's store Share link, so the buyer lands on their package. -->
   <script>
   (function(){
     "use strict";
-    // PURCHASE_URL — where this package is stored for purchase (the store product page).
-    // Leave empty until the store product exists; wiring the real destination later
-    // is a one-line change — this constant only.
-    var PURCHASE_URL = "";
+    // LINKS — each picked package's own store Share link, keyed "width x length - wall height".
+    var LINKS = {
+      "12x20-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=Q6gubbETi8LKotVo1N0nWw%3D%3D",
+      "12x20-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=mWGPC-df4ZKKFu73yv6F5Q%3D%3D",
+      "12x20-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=GGr0A81-SAU9M6PHz0f6yQ%3D%3D",
+      "12x24-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=dgimGcW7ipvlq7zH-FS4vg%3D%3D",
+      "12x24-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=3gW8pb5_dcBsvPJaInjjAw%3D%3D",
+      "12x24-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=yTqPbXsPN3maOqE5U6jcjQ%3D%3D",
+      "12x28-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=IyKncxlrYYIl1PTDqKfAnQ%3D%3D",
+      "12x28-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=i7tKaOw7nH6rGddlA7hOew%3D%3D",
+      "12x28-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=4rMsB7pbuOy0u-R04GWtoQ%3D%3D",
+      "12x32-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=yO1ZG7M3BYj2RryOZHlF3g%3D%3D",
+      "12x32-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=Wia6uTnhM1DFJWD1t2yE9Q%3D%3D",
+      "12x32-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=bafkyLWP3hS6kCCoEHf3wQ%3D%3D",
+      "12x36-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=TopUWtZZAWsrntrUj-KfFw%3D%3D",
+      "12x36-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=1M5Hn_zL5_KObwdS_PpaNQ%3D%3D",
+      "12x36-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=w0lmecwo5lOJP0ZIPY83HQ%3D%3D",
+      "12x40-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=O1_2OTm_AQdzH6xNnBMjaQ%3D%3D",
+      "12x40-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=9aXH2qjup3wcUvz25cj1BQ%3D%3D",
+      "12x40-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=1gxOc8B2ZUOMYWuoQCcwHQ%3D%3D",
+      "12x44-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=1Wx4h5DBtlKs7fU2a2D0Ug%3D%3D",
+      "12x44-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=SnTzC303ruMeZRjGyjkNHA%3D%3D",
+      "12x44-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=AXWQFzoK-P8DIZMyj8nh1A%3D%3D",
+      "12x48-8": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=gOYtXDK82ShMDSXrgTLrKQ%3D%3D",
+      "12x48-9": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=uYT9r4jxW06H2n1XWv2M5w%3D%3D",
+      "12x48-10": "https://projectbuddyapp.gumroad.com/l/nwtnui?option=oCdx1ZqjJtiAJ3ZISZhJHg%3D%3D",
+      "16x20-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=gsSyz-xJskSW1R81DXE6KQ%3D%3D",
+      "16x20-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=MS8tzbU9UQtGlhX1LfPaRw%3D%3D",
+      "16x20-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=dbHZIcsZ2NeUA2XG51uiKw%3D%3D",
+      "16x24-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=Prp36MYx0tQ34xCIz8Ha_w%3D%3D",
+      "16x24-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=7jo7vkhr8Zz5b5gSbKpWlQ%3D%3D",
+      "16x24-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=-HruGmGBSluidQpmrHfv0A%3D%3D",
+      "16x28-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=XumIck0TAHHKBYHvBp1Mbg%3D%3D",
+      "16x28-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=_gEYKQ5sxHpkLrYmBV35vw%3D%3D",
+      "16x28-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=Z8EAsW14ClDwj3mNOfZZxw%3D%3D",
+      "16x32-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=YjwHW8cAl7kmCqPR7bLj_g%3D%3D",
+      "16x32-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=FCTLtt1Ot5wxBObzZsQ47g%3D%3D",
+      "16x32-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=GquSiw-FEm1D1FPRMx-bTA%3D%3D",
+      "16x36-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=ocG_RCSkruYnCbhn9eTXkg%3D%3D",
+      "16x36-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=iAouxsjjsT7ae_etyljFMw%3D%3D",
+      "16x36-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=hanODskGbL9NyVCt-fA0XQ%3D%3D",
+      "16x40-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=edaS782LPa5D7Qe_vSwUMQ%3D%3D",
+      "16x40-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=7v0F_4HLdB5Qi4f-K8t1Ug%3D%3D",
+      "16x40-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=BKE74fChW_KXdmAf1BBQQA%3D%3D",
+      "16x44-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=C-qruEwOBQiRVndU7stn9A%3D%3D",
+      "16x44-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=Hqo282wo6rff8ZZLV_f7vg%3D%3D",
+      "16x44-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=LFIj024omy7zW2F5OZSXOw%3D%3D",
+      "16x48-8": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=FWrUUFDtlkIppYQ0ji-irA%3D%3D",
+      "16x48-9": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=opmnRxZgF3-zUAaXJlUvgQ%3D%3D",
+      "16x48-10": "https://projectbuddyapp.gumroad.com/l/ldarmm?option=EAUQaMfqqMtqggz8t61F3Q%3D%3D",
+      "20x20-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=aoJntaFepGNlp4JntLRb5w%3D%3D",
+      "20x20-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=rD5Ww9YJben7Cbrp-5V5FA%3D%3D",
+      "20x20-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=ym0f4JJNOlf2Q4IC9WJaKA%3D%3D",
+      "20x24-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=g_NvfuyoJix3aIn02Bf6WQ%3D%3D",
+      "20x24-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=NLVHPnVMNBgcSXq3czF9kQ%3D%3D",
+      "20x24-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=wdRQAUkmYTgrz62szE5XPg%3D%3D",
+      "20x28-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=oABq7fmHAe85Hf7x934FXw%3D%3D",
+      "20x28-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=sPIsPGtXx9godB12qz4i3Q%3D%3D",
+      "20x28-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=DNQtKNODtoKeWuwfkLryng%3D%3D",
+      "20x32-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=lwKn59pW4-nhdrz1WjskKw%3D%3D",
+      "20x32-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=_llTnCM_mR-cHxDwRyX3Kg%3D%3D",
+      "20x32-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=m7jqSYq8Mk7Q8XomQDDgcg%3D%3D",
+      "20x36-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=R-pmE0uSJQrzPruBy3zpcQ%3D%3D",
+      "20x36-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=n9YLyJFdEVUWNovmtXqHlw%3D%3D",
+      "20x36-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=MKeR-v-3B5iJs3Hm1_z8_A%3D%3D",
+      "20x40-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=h0VYN6kIp-voONRwADE1vg%3D%3D",
+      "20x40-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=lEE74Ww4EVerMgX13sCApQ%3D%3D",
+      "20x40-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=h_8G-cfdg5WaVwVrXGpHrw%3D%3D",
+      "20x44-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=yWpxYaxYF6A6xgN_SzDNZg%3D%3D",
+      "20x44-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=x91ndhkG3jHPNsBM_cs11w%3D%3D",
+      "20x44-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=vF5fglRAaIw95U0EUNjp2w%3D%3D",
+      "20x48-8": "https://projectbuddyapp.gumroad.com/l/pldap?option=nV34zJACe4TTy4md0LCDnA%3D%3D",
+      "20x48-9": "https://projectbuddyapp.gumroad.com/l/pldap?option=puIUlMkIGFj3cklWsK6Jhg%3D%3D",
+      "20x48-10": "https://projectbuddyapp.gumroad.com/l/pldap?option=t6N-nXKCbwNVZx0LogFS-Q%3D%3D",
+      "24x24-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=Hz3rlOxyLrF7gfsBcvs5xg%3D%3D",
+      "24x24-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=1YwdIVQcTt7IviCBz3l8aA%3D%3D",
+      "24x24-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=JckNCgH-rvzcwWFjLTuMRQ%3D%3D",
+      "24x28-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=i8uBFJme_0qd4xOYe2XvsQ%3D%3D",
+      "24x28-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=wF0E_UJyR7l-NPiFR0ky8A%3D%3D",
+      "24x28-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=jAf0NrC-s-BBE4_chjxFrg%3D%3D",
+      "24x32-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=2R-TLmY2sI8vCr38QeTDmQ%3D%3D",
+      "24x32-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=qSxPNUfICpceWXSWHpSWEA%3D%3D",
+      "24x32-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=o20yfEXsYKETD108eEfG_A%3D%3D",
+      "24x36-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=IrJQeMrVNlpxqPN9RZ-Ncg%3D%3D",
+      "24x36-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=ew0lUx4JUeibSQhzimdNgw%3D%3D",
+      "24x36-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=GgcbXgT6jgvjAoZ-u2T6iw%3D%3D",
+      "24x40-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=EsvpnKMFWJNP5WZMs4P9Uw%3D%3D",
+      "24x40-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=5ghgvGzob0S_K7XXx1Zbaw%3D%3D",
+      "24x40-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=BrFH4aOcTxKlUnlt73w9mA%3D%3D",
+      "24x44-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=CSBy4me6EzXirKfH5N6QqA%3D%3D",
+      "24x44-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=Bye9xGa3bWVoZqTl5DQ_xw%3D%3D",
+      "24x44-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=Ls6KKr9lP5FXOyQV0I5pbQ%3D%3D",
+      "24x48-8": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=dSiUOT8TSqpXa9oh0kU0RA%3D%3D",
+      "24x48-9": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=ozz6yK2RyAzJcJmZcP-ErQ%3D%3D",
+      "24x48-10": "https://projectbuddyapp.gumroad.com/l/kcrtek?option=yYgWloE-dtNud4RNCHEEWQ%3D%3D",
+      "28x28-8": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=KSGBfV_2OoBSTW_Kd2xKdQ%3D%3D",
+      "28x28-9": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=fZL_eMnVvYGWumuR8FIHfw%3D%3D",
+      "28x28-10": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=hjCEKnfI7OXNIOee2o96MQ%3D%3D",
+      "28x32-8": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=exO-Hwox2gR_ER-KRVeQdg%3D%3D",
+      "28x32-9": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=lANFGS2ZdHMOT-jZ9c0MBw%3D%3D",
+      "28x32-10": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=aLk9bEaQCw2baxKt1ikCew%3D%3D",
+      "28x36-8": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=Q0P-rcqfaXmHmuX_Yezd_g%3D%3D",
+      "28x36-9": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=Tfu2c2NBblg2GUDWFbkjmg%3D%3D",
+      "28x36-10": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=Te1tUQmvNf7GqF9iODrCDQ%3D%3D",
+      "28x40-8": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=rkabsUeFpyG9g9T6G4fecA%3D%3D",
+      "28x40-9": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=oXao0o515c1-jlwsLpnaoA%3D%3D",
+      "28x40-10": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=RS5CreBoJrRLgpBEhpWbNQ%3D%3D",
+      "28x44-8": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=UrZEP0JjPDE1yQif2h-qow%3D%3D",
+      "28x44-9": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=F8MGSU54sm_XkgUH6jLwpA%3D%3D",
+      "28x44-10": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=yQEGMhNAZ_lbiVhJBRh2pA%3D%3D",
+      "28x48-8": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=l2mCaaJlNROYh4J_j8VVnA%3D%3D",
+      "28x48-9": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=JplvjxfzUPvjZ1s2JHXn0g%3D%3D",
+      "28x48-10": "https://projectbuddyapp.gumroad.com/l/smtwqa?option=UlPZCrCjQ2cWNrQ-ICEN-A%3D%3D",
+      "32x32-8": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=3Ha9zBcNrwOujUguJ48NxQ%3D%3D",
+      "32x32-9": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=EtYpf7ErqygH7zM04AAm2w%3D%3D",
+      "32x32-10": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=tTg0bbWPbCAWhnZAlkqNOQ%3D%3D",
+      "32x36-8": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=glVHYk5Y5A317ASA8HM0tw%3D%3D",
+      "32x36-9": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=_-PrdBwiefq-kNbPpn7uKg%3D%3D",
+      "32x36-10": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=c8lFKRI10T1cZEPLdm9U9g%3D%3D",
+      "32x40-8": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=QNCuN2gmvdWv_AeZ1IO3pw%3D%3D",
+      "32x40-9": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=eha-u9zjd1gZqBonZRdNBQ%3D%3D",
+      "32x40-10": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=Qk3mF3augGRSvu-TInIJ7w%3D%3D",
+      "32x44-8": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=hO4mMvdQhYrUgp5c5TPNqg%3D%3D",
+      "32x44-9": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=sALyq2Ejvz0y00gIsfNT-A%3D%3D",
+      "32x44-10": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=es9sP-lVpzGFKw7o-pTWDQ%3D%3D",
+      "32x48-8": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=OxMrcL55XN5evWKJftWUDg%3D%3D",
+      "32x48-9": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=Gtny-4R9j77u0CST_mo2kw%3D%3D",
+      "32x48-10": "https://projectbuddyapp.gumroad.com/l/ugfhf?option=b0dlvDwPOXpgESgd22dtCQ%3D%3D",
+      "36x36-8": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=SL5EdI0ea_4bjQav1kI0rQ%3D%3D",
+      "36x36-9": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=f_Hzdd3dGIdYVB7HBwVB4g%3D%3D",
+      "36x36-10": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=WT3VPaRDidaOdK9E8LDl-A%3D%3D",
+      "36x40-8": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=Z75Kv36MT7msA-DcQlrCAw%3D%3D",
+      "36x40-9": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=kWNbibrkg-h2kPy723ZiTA%3D%3D",
+      "36x40-10": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=x3TgXbNtq3n7cZ-h4m0V9A%3D%3D",
+      "36x44-8": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=YdeAFMJdzjjeT9ruoLPxqw%3D%3D",
+      "36x44-9": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=T64GJJi8kn_8bDYU4z1jGw%3D%3D",
+      "36x44-10": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=AJ1Um5ofMr37_-OaSsXnTQ%3D%3D",
+      "36x48-8": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=z6p4HDB8OxZ_SuRYV8m1hw%3D%3D",
+      "36x48-9": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=thfIUalp_M3f2A0X4sm81A%3D%3D",
+      "36x48-10": "https://projectbuddyapp.gumroad.com/l/hqvieem?option=QBiu4KgbysDmguD3UYhReA%3D%3D"
+    };
     var LENGTHS = {
       "12": [20, 24, 28, 32, 36, 40, 44, 48],
       "16": [20, 24, 28, 32, 36, 40, 44, 48],
@@ -424,8 +560,9 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
     lSel.addEventListener('change', update);
     hSel.addEventListener('change', update);
     goBtn.addEventListener('click', function(){
-      if (PURCHASE_URL){ window.location.href = PURCHASE_URL; return; }
-      // No store yet: point the visitor at the honest note instead of navigating.
+      var url = LINKS[wSel.value + 'x' + lSel.value + '-' + hSel.value];
+      if (url){ window.location.href = url; return; }
+      // No link for this pick: point the visitor at the note instead of navigating.
       noteEl.classList.add('picker-note-flash');
       setTimeout(function(){ noteEl.classList.remove('picker-note-flash'); }, 1800);
     });
