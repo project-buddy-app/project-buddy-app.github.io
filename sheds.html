@@ -361,17 +361,29 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
     </div>
   </section>
 
-  <!-- PURCHASE DESTINATION: when the store product for these packages exists, set
-       PURCHASE_URL at the top of the picker script below to that product page URL —
-       a one-line change. While PURCHASE_URL is empty, the Go button shows the
-       "store listing is being built" note instead of navigating. No dead links. -->
+  <!-- PURCHASE DESTINATION: the Go button looks the picked size up in the LINKS
+       table at the top of the picker script below — each entry is that exact
+       package's store Share link, so the buyer lands on their package. -->
   <script>
   (function(){
     "use strict";
-    // PURCHASE_URL — where this package is stored for purchase (the store product page).
-    // Leave empty until the store product exists; wiring the real destination later
-    // is a one-line change — this constant only.
-    var PURCHASE_URL = "";
+    // LINKS — each picked package's own store Share link, keyed "width x length".
+    var LINKS = {
+      "4x6": "https://projectbuddyapp.gumroad.com/l/cljidk?option=JPTMkz1H5wtt8SogWO6KVw%3D%3D",
+      "4x8": "https://projectbuddyapp.gumroad.com/l/cljidk?option=VWkk0aCEbNOeI3gNkV5ooQ%3D%3D",
+      "4x10": "https://projectbuddyapp.gumroad.com/l/cljidk?option=qPICyeNKLyv1pmqCvrlz_A%3D%3D",
+      "4x12": "https://projectbuddyapp.gumroad.com/l/cljidk?option=9RMRN8QpuISUA_Yt7owvcA%3D%3D",
+      "6x6": "https://projectbuddyapp.gumroad.com/l/cljidk?option=6NvrSnW95gOPSotcPTZsIw%3D%3D",
+      "6x8": "https://projectbuddyapp.gumroad.com/l/cljidk?option=yP8-6UgI_HoFslw6gx4RgA%3D%3D",
+      "6x10": "https://projectbuddyapp.gumroad.com/l/cljidk?option=5-Yc_710LEWY2hv6SCmmRQ%3D%3D",
+      "6x12": "https://projectbuddyapp.gumroad.com/l/cljidk?option=9zfHXHEFW6kLAl2igdZPwA%3D%3D",
+      "8x8": "https://projectbuddyapp.gumroad.com/l/cljidk?option=_VsXp20YY0yeBg8fWBVmXw%3D%3D",
+      "8x10": "https://projectbuddyapp.gumroad.com/l/cljidk?option=tqL8IaRVjH3iaHl0e82nrw%3D%3D",
+      "8x12": "https://projectbuddyapp.gumroad.com/l/cljidk?option=n-4poQJcI2v6jSHswufnrg%3D%3D",
+      "10x10": "https://projectbuddyapp.gumroad.com/l/cljidk?option=MS3goOaLBEbEk1awAkOLrA%3D%3D",
+      "10x12": "https://projectbuddyapp.gumroad.com/l/cljidk?option=GpI7-9CXA3c0bIaqbJ1odQ%3D%3D",
+      "12x12": "https://projectbuddyapp.gumroad.com/l/cljidk?option=Mjc-3CGtHMi8JlFTqubV7g%3D%3D"
+    };
     var LENGTHS = {
       "4": [6, 8, 10, 12],
       "6": [6, 8, 10, 12],
@@ -415,8 +427,9 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
     wSel.addEventListener('change', fillLengths);
     lSel.addEventListener('change', update);
     goBtn.addEventListener('click', function(){
-      if (PURCHASE_URL){ window.location.href = PURCHASE_URL; return; }
-      // No store yet: point the visitor at the honest note instead of navigating.
+      var url = LINKS[wSel.value + 'x' + lSel.value];
+      if (url){ window.location.href = url; return; }
+      // No link for this pick: point the visitor at the note instead of navigating.
       noteEl.classList.add('picker-note-flash');
       setTimeout(function(){ noteEl.classList.remove('picker-note-flash'); }, 1800);
     });
