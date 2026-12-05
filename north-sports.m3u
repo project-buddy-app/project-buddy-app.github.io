@@ -1,175 +1,161 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63504925a97bd70eaef54f01" tvg-chno="149" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d1076185-58d6-411b-ba73-1126837074dd/Plex_cornhole__1500x1000_white_-_Brendan_Canning_white_rdx.png" group-title="Sports",ACL Cornhole TV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63504925a97bd70eaef54f01/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68caada21fabab6eb2e99331" tvg-chno="165" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f6d14e42-d9be-4f81-893f-cb676d32c473/BassmasterChannel_DarkBackground_-_Will_Flowers.png" group-title="Sports",Bassmaster
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68caada21fabab6eb2e99331/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6970fdabbde579fb71262401" tvg-chno="183" tvg-logo="https://provider-static.plex.tv/epg/cms/production/573ed04e-775e-41c9-a367-81b9597eff00/Channel_Logo_Color_Evann_D___AdamoRDX_WHT_LETTERS.png" group-title="Sports",Bowling TV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6970fdabbde579fb71262401/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2" tvg-chno="259" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b3f56031-6337-4d19-a487-9edefea3ce28/CHANNEL_LOGO_3X2.png" group-title="Sports",FUEL TV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163" tvg-chno="269" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e91b406b-11dc-43b4-96eb-a775852a8b98/Gone_Fishing_whiteRDX.png" group-title="Sports",Gone Fishing
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="400000008" tvg-chno="379" tvg-logo="https://canvas-lb.tubitv.com/opts/8h7HYVpDz2amhw==/085bca04-c806-4a7f-bb0c-d38fe352f3e3/CHgQeDoFMS4xLjlAAQ==" group-title="Sports",NHL
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63504925a97bd70eaef54f01" tvg-chno="145" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d1076185-58d6-411b-ba73-1126837074dd/Plex_cornhole__1500x1000_white_-_Brendan_Canning_white_rdx.png" group-title="Sports",ACL Cornhole TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63504925a97bd70eaef54f01/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68caada21fabab6eb2e99331" tvg-chno="161" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f6d14e42-d9be-4f81-893f-cb676d32c473/BassmasterChannel_DarkBackground_-_Will_Flowers.png" group-title="Sports",Bassmaster
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68caada21fabab6eb2e99331/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6970fdabbde579fb71262401" tvg-chno="179" tvg-logo="https://provider-static.plex.tv/epg/cms/production/573ed04e-775e-41c9-a367-81b9597eff00/Channel_Logo_Color_Evann_D___AdamoRDX_WHT_LETTERS.png" group-title="Sports",Bowling TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6970fdabbde579fb71262401/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2" tvg-chno="254" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b3f56031-6337-4d19-a487-9edefea3ce28/CHANNEL_LOGO_3X2.png" group-title="Sports",FUEL TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="400000008" tvg-chno="369" tvg-logo="https://canvas-lb.tubitv.com/opts/8h7HYVpDz2amhw==/085bca04-c806-4a7f-bb0c-d38fe352f3e3/CHgQeDoFMS4xLjlAAQ==" group-title="Sports",NHL
 https://live-manifest.production-public.tubi.io/live/2cfb4368-6c7e-4075-bc1f-69f7141a8012/playlist.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60afc726623f2f002c5bb49f" tvg-chno="407" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e081c886-d798-4438-855b-2f1fb10c50ee/poker-night-tv.png" group-title="Sports",Poker Night TV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60afc726623f2f002c5bb49f/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc" tvg-chno="411" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png" group-title="Sports",PursuitUP
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37" tvg-chno="443" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eaf0f82d-10b5-4ad5-b673-caeca5180eab/SV_4C_LOGO_LIGHT_1500x1000.png" group-title="Sports",SPEEDVISION
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f6b8e7900b0950040d0f2b2" tvg-chno="489" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c40e4f88-6f5c-4f2a-8d54-e6812e25771c/wpt_logo.png" group-title="Sports",The World Poker Tour
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f6b8e7900b0950040d0f2b2/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="USBD25000161U" tvg-chno="896" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000161U_20250304T041450SQUARE.png" group-title="Sports",ACC Digital Network
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc" tvg-chno="399" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png" group-title="Sports",PursuitUP
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63628eb88e4b18ca22f897dc/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37" tvg-chno="429" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eaf0f82d-10b5-4ad5-b673-caeca5180eab/SV_4C_LOGO_LIGHT_1500x1000.png" group-title="Sports",SPEEDVISION
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6349ed0eb1adc4cfa571fd37/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f6b8e7900b0950040d0f2b2" tvg-chno="475" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c40e4f88-6f5c-4f2a-8d54-e6812e25771c/wpt_logo.png" group-title="Sports",The World Poker Tour
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f6b8e7900b0950040d0f2b2/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="USBD25000161U" tvg-chno="870" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000161U_20250304T041450SQUARE.png" group-title="Sports",ACC Digital Network
 https://jmp2.uk/stvp-USBD25000161U
-#EXTINF:-1 tvg-id="66fd394e9269330008413302" tvg-chno="897" tvg-logo="https://images.pluto.tv/channels/66fd394e9269330008413302/colorLogoPNG_1748591008644.png" group-title="Sports",AWSN
+#EXTINF:-1 tvg-id="66fd394e9269330008413302" tvg-chno="871" tvg-logo="https://images.pluto.tv/channels/66fd394e9269330008413302/colorLogoPNG_1748591008644.png" group-title="Sports",AWSN
 https://jmp2.uk/plu-66fd394e9269330008413302.m3u8
-#EXTINF:-1 tvg-id="45d1a1d195389ccd95894d31b7d8627d" tvg-chno="898" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/45d1a1d195389ccd95894d31b7d8627d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783653182084_logo_aym3_UHD_channel_identifier_260x147.png" group-title="Sports",AYM Sports 3 USA
+#EXTINF:-1 tvg-id="45d1a1d195389ccd95894d31b7d8627d" tvg-chno="872" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/45d1a1d195389ccd95894d31b7d8627d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783653182084_logo_aym3_UHD_channel_identifier_260x147.png" group-title="Sports",AYM Sports 3 USA
 https://jmp2.uk/rok-45d1a1d195389ccd95894d31b7d8627d.m3u8
-#EXTINF:-1 tvg-id="5ebc8688f3697d00072f7cf8" tvg-chno="899" tvg-logo="https://images.pluto.tv/channels/5ebc8688f3697d00072f7cf8/colorLogoPNG.png" group-title="Sports",Bellator MMA
+#EXTINF:-1 tvg-id="5ebc8688f3697d00072f7cf8" tvg-chno="873" tvg-logo="https://images.pluto.tv/channels/5ebc8688f3697d00072f7cf8/colorLogoPNG.png" group-title="Sports",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-#EXTINF:-1 tvg-id="CA4100001H8" tvg-chno="900" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100001H8_20260421T140754SQUARE.png" group-title="Sports",Big 12 Studios
+#EXTINF:-1 tvg-id="CA4100001H8" tvg-chno="874" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100001H8_20260421T140754SQUARE.png" group-title="Sports",Big 12 Studios
 https://jmp2.uk/stvp-CA4100001H8
-#EXTINF:-1 tvg-id="USBD12000183X" tvg-chno="901" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000183X_20250428T223415SQUARE.png" group-title="Sports",Billiard TV
+#EXTINF:-1 tvg-id="USBD12000183X" tvg-chno="875" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000183X_20250428T223415SQUARE.png" group-title="Sports",Billiard TV
 https://jmp2.uk/stvp-USBD12000183X
-#EXTINF:-1 tvg-id="5e9f2c05172a0f0007db4786" tvg-chno="902" tvg-logo="https://images.pluto.tv/channels/5e9f2c05172a0f0007db4786/colorLogoPNG_1731837352945.png" group-title="Sports",CBS Sports HQ
+#EXTINF:-1 tvg-id="5e9f2c05172a0f0007db4786" tvg-chno="876" tvg-logo="https://images.pluto.tv/channels/5e9f2c05172a0f0007db4786/colorLogoPNG_1731837352945.png" group-title="Sports",CBS Sports HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-#EXTINF:-1 tvg-id="b238edf1869657abb47970bc9b7bfce1" tvg-chno="903" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b238edf1869657abb47970bc9b7bfce1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1720447133788_Roku_HUD_CHGO.png" group-title="Sports",CHGO Sports
+#EXTINF:-1 tvg-id="b238edf1869657abb47970bc9b7bfce1" tvg-chno="877" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b238edf1869657abb47970bc9b7bfce1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1720447133788_Roku_HUD_CHGO.png" group-title="Sports",CHGO Sports
 https://jmp2.uk/rok-b238edf1869657abb47970bc9b7bfce1.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b" tvg-chno="904" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9129e12-83ad-45ee-9429-6ad91a9041d6/C_S_WhiteLogo_1500x1000.png" group-title="Sports",Cowboy+ Sports
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="6a30478d0be0264f4a4e227c" tvg-chno="905" tvg-logo="https://images.pluto.tv/channels/6a30478d0be0264f4a4e227c/colorLogoPNG_1789664021838.png" group-title="Sports",CW Presents WWE NXT
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b" tvg-chno="878" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9129e12-83ad-45ee-9429-6ad91a9041d6/C_S_WhiteLogo_1500x1000.png" group-title="Sports",Cowboy+ Sports
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="6a30478d0be0264f4a4e227c" tvg-chno="879" tvg-logo="https://images.pluto.tv/channels/6a30478d0be0264f4a4e227c/colorLogoPNG_1789664021838.png" group-title="Sports",CW Presents WWE NXT
 https://jmp2.uk/plu-6a30478d0be0264f4a4e227c.m3u8
-#EXTINF:-1 tvg-id="649b6898f2ec0000081a9460" tvg-chno="906" tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" group-title="Sports",DAZN Ringside
+#EXTINF:-1 tvg-id="649b6898f2ec0000081a9460" tvg-chno="880" tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" group-title="Sports",DAZN Ringside
 https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
-#EXTINF:-1 tvg-id="647f07e74cfc2c0008a2e557" tvg-chno="907" tvg-logo="https://images.pluto.tv/channels/647f07e74cfc2c0008a2e557/colorLogoPNG.png" group-title="Sports",DAZN TV
+#EXTINF:-1 tvg-id="647f07e74cfc2c0008a2e557" tvg-chno="881" tvg-logo="https://images.pluto.tv/channels/647f07e74cfc2c0008a2e557/colorLogoPNG.png" group-title="Sports",DAZN TV
 https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
-#EXTINF:-1 tvg-id="6400f731d200410008f9b339" tvg-chno="908" tvg-logo="https://images.pluto.tv/channels/6400f731d200410008f9b339/colorLogoPNG_1767979567752.png" group-title="Sports",Discovery Turbo TV
+#EXTINF:-1 tvg-id="6400f731d200410008f9b339" tvg-chno="882" tvg-logo="https://images.pluto.tv/channels/6400f731d200410008f9b339/colorLogoPNG_1767979567752.png" group-title="Sports",Discovery Turbo TV
 https://jmp2.uk/plu-6400f731d200410008f9b339.m3u8
-#EXTINF:-1 tvg-id="USBD700013BW" tvg-chno="909" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700013BW_20251202T005911SQUARE.png" group-title="Sports",DraftKings Network
+#EXTINF:-1 tvg-id="USBD700013BW" tvg-chno="883" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700013BW_20251202T005911SQUARE.png" group-title="Sports",DraftKings Network
 https://jmp2.uk/stvp-USBD700013BW
-#EXTINF:-1 tvg-id="ESPN2.us" tvg-chno="910" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2 HD (720p)
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-chno="884" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2 HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPNU.us" tvg-chno="911" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",ESPNU HD (720p)
+#EXTINF:-1 tvg-id="ESPNU.us" tvg-chno="885" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="Sports",ESPNU HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-#EXTINF:-1 tvg-id="USBD1200020Y4" tvg-chno="912" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200020Y4_20260325T191716SQUARE.png" group-title="Sports",Field & Stream
-https://jmp2.uk/stvp-USBD1200020Y4
-#EXTINF:-1 tvg-id="6a67825875fd5e3828e83703" tvg-chno="913" tvg-logo="https://images.pluto.tv/channels/6a67825875fd5e3828e83703/colorLogoPNG_1785780851784.png" group-title="Sports",FloHockey 24/7
+#EXTINF:-1 tvg-id="6a67825875fd5e3828e83703" tvg-chno="886" tvg-logo="https://images.pluto.tv/channels/6a67825875fd5e3828e83703/colorLogoPNG_1785780851784.png" group-title="Sports",FloHockey 24/7
 https://jmp2.uk/plu-6a67825875fd5e3828e83703.m3u8
-#EXTINF:-1 tvg-id="58e6bfd1c4819af32ead547dbc82e1f8" tvg-chno="914" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/58e6bfd1c4819af32ead547dbc82e1f8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1771353198884_FloRacing_HUDLogo.png" group-title="Sports",FloRacing 24/7
+#EXTINF:-1 tvg-id="58e6bfd1c4819af32ead547dbc82e1f8" tvg-chno="887" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/58e6bfd1c4819af32ead547dbc82e1f8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1771353198884_FloRacing_HUDLogo.png" group-title="Sports",FloRacing 24/7
 https://jmp2.uk/rok-58e6bfd1c4819af32ead547dbc82e1f8.m3u8
-#EXTINF:-1 tvg-id="5a74b8e1e22a61737979c6bf" tvg-chno="915" tvg-logo="https://images.pluto.tv/channels/5a74b8e1e22a61737979c6bf/colorLogoPNG.png" group-title="Sports",FOX Sports
+#EXTINF:-1 tvg-id="5a74b8e1e22a61737979c6bf" tvg-chno="888" tvg-logo="https://images.pluto.tv/channels/5a74b8e1e22a61737979c6bf/colorLogoPNG.png" group-title="Sports",FOX Sports
 https://jmp2.uk/plu-5a74b8e1e22a61737979c6bf.m3u8
-#EXTINF:-1 tvg-id="613683" tvg-chno="916" tvg-logo="https://canvas-lb.tubitv.com/opts/50bQ3M9R_pEUzg==/69e052e9-4264-45cf-93f6-6218f998abc4/CHgQeDoFMS4xLjlAAQ==" group-title="Sports",FOX Sports on Tubi
+#EXTINF:-1 tvg-id="613683" tvg-chno="889" tvg-logo="https://canvas-lb.tubitv.com/opts/50bQ3M9R_pEUzg==/69e052e9-4264-45cf-93f6-6218f998abc4/CHgQeDoFMS4xLjlAAQ==" group-title="Sports",FOX Sports on Tubi
 https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8
-#EXTINF:-1 tvg-id="9b3f0b588b03c9126a053d3eebfc58db" tvg-chno="917" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/9b3f0b588b03c9126a053d3eebfc58db/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1736789758464_FreeTV_Asia_HUD_Logo_.png" group-title="Sports",FreeTV Asia
+#EXTINF:-1 tvg-id="9b3f0b588b03c9126a053d3eebfc58db" tvg-chno="890" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/9b3f0b588b03c9126a053d3eebfc58db/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1736789758464_FreeTV_Asia_HUD_Logo_.png" group-title="Sports",FreeTV Asia
 https://jmp2.uk/rok-9b3f0b588b03c9126a053d3eebfc58db.m3u8
-#EXTINF:-1 tvg-id="USAJ2200023Z0" tvg-chno="918" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200023Z0_20251014T230120SQUARE.png" group-title="Sports",fubo Sports Network
+#EXTINF:-1 tvg-id="USAJ2200023Z0" tvg-chno="891" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200023Z0_20251014T230120SQUARE.png" group-title="Sports",fubo Sports Network
 https://jmp2.uk/stvp-USAJ2200023Z0
-#EXTINF:-1 tvg-id="CA4400001O0" tvg-chno="919" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4400001O0_20260421T140800SQUARE.png" group-title="Sports",Game & Fish TV
+#EXTINF:-1 tvg-id="CA4400001O0" tvg-chno="892" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4400001O0_20260421T140800SQUARE.png" group-title="Sports",Game & Fish TV
 https://jmp2.uk/stvp-CA4400001O0
-#EXTINF:-1 tvg-id="CA290000616" tvg-chno="920" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA290000616_20260421T140404SQUARE.png" group-title="Sports",Hagerty
+#EXTINF:-1 tvg-id="CA290000616" tvg-chno="893" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA290000616_20260421T140404SQUARE.png" group-title="Sports",Hagerty
 https://jmp2.uk/stvp-CA290000616
-#EXTINF:-1 tvg-id="HBCUGOSports.us" tvg-chno="921" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="Sports",HBCU-GO Sports (720p)
+#EXTINF:-1 tvg-id="HBCUGOSports.us" tvg-chno="894" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="Sports",HBCU-GO Sports (720p)
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="108bd1c824eaca47592ec02c00f0a18a" tvg-chno="922" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/108bd1c824eaca47592ec02c00f0a18a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747839494339_InTheHeatOfTheNight_HUDLogo_Centered_260x147.png" group-title="Sports",In The Heat of the Night
+#EXTINF:-1 tvg-id="108bd1c824eaca47592ec02c00f0a18a" tvg-chno="895" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/108bd1c824eaca47592ec02c00f0a18a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747839494339_InTheHeatOfTheNight_HUDLogo_Centered_260x147.png" group-title="Sports",In The Heat of the Night
 https://jmp2.uk/rok-108bd1c824eaca47592ec02c00f0a18a.m3u8
-#EXTINF:-1 tvg-id="671645c4529ac900080c9a0b" tvg-chno="923" tvg-logo="https://images.pluto.tv/channels/671645c4529ac900080c9a0b/colorLogoPNG.png" group-title="Sports",MODUS Super Series Darts
-https://jmp2.uk/plu-671645c4529ac900080c9a0b.m3u8
-#EXTINF:-1 tvg-id="65bcc9c8d77d450008b34c6b" tvg-chno="924" tvg-logo="https://images.pluto.tv/channels/65bcc9c8d77d450008b34c6b/colorLogoPNG.png" group-title="Sports",Monster Jam
+#EXTINF:-1 tvg-id="65bcc9c8d77d450008b34c6b" tvg-chno="896" tvg-logo="https://images.pluto.tv/channels/65bcc9c8d77d450008b34c6b/colorLogoPNG.png" group-title="Sports",Monster Jam
 https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
-#EXTINF:-1 tvg-id="US3500007C4" tvg-chno="925" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500007C4_20260421T143306SQUARE.png" group-title="Sports",MotoGP Channel
+#EXTINF:-1 tvg-id="US3500007C4" tvg-chno="897" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500007C4_20260421T143306SQUARE.png" group-title="Sports",MotoGP Channel
 https://jmp2.uk/stvp-US3500007C4
-#EXTINF:-1 tvg-id="USBD300021B8" tvg-chno="926" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300021B8_20240520T220114SQUARE.png" group-title="Sports",MSG SportsZone
+#EXTINF:-1 tvg-id="USBD300021B8" tvg-chno="898" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300021B8_20240520T220114SQUARE.png" group-title="Sports",MSG SportsZone
 https://jmp2.uk/stvp-USBD300021B8
-#EXTINF:-1 tvg-id="CA700002VS" tvg-chno="927" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA700002VS_20250523T235632SQUARE.png" group-title="Sports",NASCAR Channel
+#EXTINF:-1 tvg-id="CA700002VS" tvg-chno="899" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA700002VS_20250523T235632SQUARE.png" group-title="Sports",NASCAR Channel
 https://jmp2.uk/stvp-CA700002VS
-#EXTINF:-1 tvg-id="6549306c83595c000815a696" tvg-chno="928" tvg-logo="https://images.pluto.tv/channels/6549306c83595c000815a696/colorLogoPNG.png" group-title="Sports",NBC Sports NOW
+#EXTINF:-1 tvg-id="6549306c83595c000815a696" tvg-chno="900" tvg-logo="https://images.pluto.tv/channels/6549306c83595c000815a696/colorLogoPNG.png" group-title="Sports",NBC Sports NOW
 https://jmp2.uk/plu-6549306c83595c000815a696.m3u8
-#EXTINF:-1 tvg-id="US300062TG" tvg-chno="929" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300062TG_20261023T223608SQUARE.png" group-title="Sports",NESN Nation
+#EXTINF:-1 tvg-id="US300062TG" tvg-chno="901" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300062TG_20261023T223608SQUARE.png" group-title="Sports",NESN Nation
 https://jmp2.uk/stvp-US300062TG
-#EXTINF:-1 tvg-id="CABC2300006OP" tvg-chno="930" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300006OP_20260421T140531SQUARE.png" group-title="Sports",NHRA TV
+#EXTINF:-1 tvg-id="CABC2300006OP" tvg-chno="902" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300006OP_20260421T140531SQUARE.png" group-title="Sports",NHRA TV
 https://jmp2.uk/stvp-CABC2300006OP
-#EXTINF:-1 tvg-id="CA2600001D9" tvg-chno="931" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2600001D9_20260421T141225SQUARE.png" group-title="Sports",One Championship TV
+#EXTINF:-1 tvg-id="CA2600001D9" tvg-chno="903" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2600001D9_20260421T141225SQUARE.png" group-title="Sports",One Championship TV
 https://jmp2.uk/stvp-CA2600001D9
-#EXTINF:-1 tvg-id="CAAJ2700030ON" tvg-chno="932" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700030ON_20260421T140954SQUARE.png" group-title="Sports",Outside TV
+#EXTINF:-1 tvg-id="CAAJ2700030ON" tvg-chno="904" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700030ON_20260421T140954SQUARE.png" group-title="Sports",Outside TV
 https://jmp2.uk/stvp-CAAJ2700030ON
-#EXTINF:-1 tvg-id="60d39387706fe50007fda8e8" tvg-chno="933" tvg-logo="https://images.pluto.tv/channels/60d39387706fe50007fda8e8/colorLogoPNG.png" group-title="Sports",PBR RidePass
+#EXTINF:-1 tvg-id="60d39387706fe50007fda8e8" tvg-chno="905" tvg-logo="https://images.pluto.tv/channels/60d39387706fe50007fda8e8/colorLogoPNG.png" group-title="Sports",PBR RidePass
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
-#EXTINF:-1 tvg-id="CAAJ34000089L" tvg-chno="934" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ34000089L_20260421T140223SQUARE.png" group-title="Sports",People Are Awesome
+#EXTINF:-1 tvg-id="CAAJ34000089L" tvg-chno="906" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ34000089L_20260421T140223SQUARE.png" group-title="Sports",People Are Awesome
 https://jmp2.uk/stvp-CAAJ34000089L
-#EXTINF:-1 tvg-id="6334a574605f140007e233c4" tvg-chno="935" tvg-logo="https://images.pluto.tv/channels/6334a574605f140007e233c4/colorLogoPNG.png" group-title="Sports",PFL MMA
+#EXTINF:-1 tvg-id="6334a574605f140007e233c4" tvg-chno="907" tvg-logo="https://images.pluto.tv/channels/6334a574605f140007e233c4/colorLogoPNG.png" group-title="Sports",PFL MMA
 https://jmp2.uk/plu-6334a574605f140007e233c4.m3u8
-#EXTINF:-1 tvg-id="9ec48964d9b9502396f19fcb3a527074" tvg-chno="936" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/9ec48964d9b9502396f19fcb3a527074/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1720539914940_Roku_HUD_PHLY.png" group-title="Sports",PHLY Sports
+#EXTINF:-1 tvg-id="9ec48964d9b9502396f19fcb3a527074" tvg-chno="908" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/9ec48964d9b9502396f19fcb3a527074/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1720539914940_Roku_HUD_PHLY.png" group-title="Sports",PHLY Sports
 https://jmp2.uk/rok-9ec48964d9b9502396f19fcb3a527074.m3u8
-#EXTINF:-1 tvg-id="CA110000152" tvg-chno="937" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA110000152_20260915T034628SQUARE.png" group-title="Sports",PickleballTV
+#EXTINF:-1 tvg-id="CA110000152" tvg-chno="909" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA110000152_20260915T034628SQUARE.png" group-title="Sports",PickleballTV
 https://jmp2.uk/stvp-CA110000152
-#EXTINF:-1 tvg-id="69c592dff0f1a7d732dc6e36" tvg-chno="938" tvg-logo="https://images.pluto.tv/channels/69c592dff0f1a7d732dc6e36/colorLogoPNG_1774557827331.png" group-title="Sports",Pluto TV Cars
+#EXTINF:-1 tvg-id="69c592dff0f1a7d732dc6e36" tvg-chno="910" tvg-logo="https://images.pluto.tv/channels/69c592dff0f1a7d732dc6e36/colorLogoPNG_1774557827331.png" group-title="Sports",Pluto TV Cars
 https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
-#EXTINF:-1 tvg-id="639b4f75d3d35c0007d37b30" tvg-chno="939" tvg-logo="https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png" group-title="Sports",Pluto TV Snooker 900
+#EXTINF:-1 tvg-id="639b4f75d3d35c0007d37b30" tvg-chno="911" tvg-logo="https://images.pluto.tv/channels/639b4f75d3d35c0007d37b30/colorLogoPNG_1759333260607.png" group-title="Sports",Pluto TV Snooker 900
 https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
-#EXTINF:-1 tvg-id="5fc54366b04b2300072e31af" tvg-chno="940" tvg-logo="https://images.pluto.tv/channels/5fc54366b04b2300072e31af/colorLogoPNG.png" group-title="Sports",PokerGO
+#EXTINF:-1 tvg-id="5fc54366b04b2300072e31af" tvg-chno="912" tvg-logo="https://images.pluto.tv/channels/5fc54366b04b2300072e31af/colorLogoPNG.png" group-title="Sports",PokerGO
 https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
-#EXTINF:-1 tvg-id="a208207740dabd5e846e107b84db9123" tvg-chno="941" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a208207740dabd5e846e107b84db9123/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1778891092269_Info-HUD-channel-Identifier_260x147.png" group-title="Sports",PopCorn Central
+#EXTINF:-1 tvg-id="a208207740dabd5e846e107b84db9123" tvg-chno="913" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a208207740dabd5e846e107b84db9123/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1778891092269_Info-HUD-channel-Identifier_260x147.png" group-title="Sports",PopCorn Central
 https://jmp2.uk/rok-a208207740dabd5e846e107b84db9123.m3u8
-#EXTINF:-1 tvg-id="CABD1200016E8" tvg-chno="942" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200016E8_20261013T224434SQUARE.png" group-title="Sports",POWERNATION
+#EXTINF:-1 tvg-id="CABD1200016E8" tvg-chno="914" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200016E8_20261013T224434SQUARE.png" group-title="Sports",POWERNATION
 https://jmp2.uk/stvp-CABD1200016E8
-#EXTINF:-1 tvg-id="CABD1200015FS" tvg-chno="943" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200015FS_20260825T040526SQUARE.png" group-title="Sports",RACER Select
-https://jmp2.uk/stvp-CABD1200015FS
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-chno="944" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports",Red Bull TV US (1080p)
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-chno="915" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports",Red Bull TV US (1080p)
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="CA3900001GT" tvg-chno="945" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3900001GT_20260421T141234SQUARE.png" group-title="Sports",RYZ Sports Network
+#EXTINF:-1 tvg-id="CA3900001GT" tvg-chno="916" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3900001GT_20260421T141234SQUARE.png" group-title="Sports",RYZ Sports Network
 https://jmp2.uk/stvp-CA3900001GT
-#EXTINF:-1 tvg-id="US400221W2" tvg-chno="946" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400221W2_20261009T160658SQUARE.png" group-title="Sports",Scripps Sports Network
+#EXTINF:-1 tvg-id="US400221W2" tvg-chno="917" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400221W2_20261009T160658SQUARE.png" group-title="Sports",Scripps Sports Network
 https://jmp2.uk/stvp-US400221W2
-#EXTINF:-1 tvg-id="6a8d96aa2cfd341eb5809214" tvg-chno="947" tvg-logo="https://images.pluto.tv/channels/6a8d96aa2cfd341eb5809214/colorLogoPNG_1790272809808.png" group-title="Sports",SI TV
+#EXTINF:-1 tvg-id="6a8d96aa2cfd341eb5809214" tvg-chno="918" tvg-logo="https://images.pluto.tv/channels/6a8d96aa2cfd341eb5809214/colorLogoPNG_1790272809808.png" group-title="Sports",SI TV
 https://jmp2.uk/plu-6a8d96aa2cfd341eb5809214.m3u8
-#EXTINF:-1 tvg-id="99951611" tvg-chno="948" tvg-logo="https://image.xumo.com/v1/channels/channel/99951611/168x168.png?type=color_onBlack" group-title="Sports",Ski & Snowboard World Cup
-https://dbrb49pjoymg4.cloudfront.net/10001/99951611/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951611&ads.xumo_streamId=99951611&ads.channelId=99951611&ads.channelName=C15SkiAndSnowboardWorldCup&ads.caid=C15SkiAndSnowboardWorldCup&ads.csid=xumo_web_C15SkiAndSnowboardWorldCup_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4563&ads.xumo_contentName=C15SkiAndSnowboardWorldCup&ads.xumo_providerId=4563&ads.xumo_providerName=C15SkiAndSnowboardWorldCup&ads.asnw=&ads.xumo_channelName=C15SkiAndSnowboardWorldCup&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=81373b25-a215-470d-b4b4-5bf4c3fcca67&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69b845bb8b510f5b7fff04b2" tvg-chno="949" tvg-logo="https://provider-static.plex.tv/b/epg/channels/logos/gracenote/bee17a80ac9fa302e4aae1735393d727.png" group-title="Sports",SLVR Sports and Entertainment (SLVR)
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b845bb8b510f5b7fff04b2/?X-Plex-Token=LbY6gL2W2YA-MKoGkCs_
-#EXTINF:-1 tvg-id="USBA300031OT" tvg-chno="950" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300031OT_20261103T171519SQUARE.png" group-title="Sports",SportsGrid
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69b845bb8b510f5b7fff04b2" tvg-chno="919" tvg-logo="https://provider-static.plex.tv/b/epg/channels/logos/gracenote/bee17a80ac9fa302e4aae1735393d727.png" group-title="Sports",SLVR Sports and Entertainment (SLVR)
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b845bb8b510f5b7fff04b2/?X-Plex-Token=M7QJqFbsZTGJpz_b3qGc
+#EXTINF:-1 tvg-id="USBA300031OT" tvg-chno="920" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300031OT_20261103T171519SQUARE.png" group-title="Sports",SportsGrid
 https://jmp2.uk/stvp-USBA300031OT
-#EXTINF:-1 tvg-id="us-rightsboosterltd_scl_1" tvg-chno="951" tvg-logo="http://img.platform.wurl.dev/channel/1102/lg/129bb3/LG-400x225_v1.png" group-title="Sports",Strongman Champions League
-https://wurlrightsbooster.global.transmit.live/hls/6823bc03ec440b38950aff0b/playlist.m3u8
-#EXTINF:-1 tvg-id="USBB10000058A" tvg-chno="952" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB10000058A_20250826T234505SQUARE.png" group-title="Sports",SURFER TV
+#EXTINF:-1 tvg-id="USBB10000058A" tvg-chno="921" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB10000058A_20250826T234505SQUARE.png" group-title="Sports",SURFER TV
 https://jmp2.uk/stvp-USBB10000058A
-#EXTINF:-1 tvg-id="SwerveSports.us" tvg-chno="953" tvg-logo="https://i.imgur.com/GT0Yi2T.png" group-title="Sports",Swerve Sports (720p)
+#EXTINF:-1 tvg-id="SwerveSports.us" tvg-chno="922" tvg-logo="https://i.imgur.com/GT0Yi2T.png" group-title="Sports",Swerve Sports (720p)
 https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="8886bc5cea175ba011a228c63b22e0d5" tvg-chno="954" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8886bc5cea175ba011a228c63b22e0d5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790878764745_swerve_sports_talk_logo_hud.png" group-title="Sports",Swerve Sports Talk
+#EXTINF:-1 tvg-id="8886bc5cea175ba011a228c63b22e0d5" tvg-chno="923" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8886bc5cea175ba011a228c63b22e0d5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790878764745_swerve_sports_talk_logo_hud.png" group-title="Sports",Swerve Sports Talk
 https://jmp2.uk/rok-8886bc5cea175ba011a228c63b22e0d5.m3u8
-#EXTINF:-1 tvg-id="683df56f5195c2a60a3f5559" tvg-chno="955" tvg-logo="https://images.pluto.tv/channels/683df56f5195c2a60a3f5559/colorLogoPNG_1775667541424.png" group-title="Sports",Swerve Women’s Sports
+#EXTINF:-1 tvg-id="683df56f5195c2a60a3f5559" tvg-chno="924" tvg-logo="https://images.pluto.tv/channels/683df56f5195c2a60a3f5559/colorLogoPNG_1775667541424.png" group-title="Sports",Swerve Women’s Sports
 https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8
-#EXTINF:-1 tvg-id="US3900007ZW" tvg-chno="956" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900007ZW_20260421T143018SQUARE.png" group-title="Sports",Team USA TV
+#EXTINF:-1 tvg-id="US3900007ZW" tvg-chno="925" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900007ZW_20260421T143018SQUARE.png" group-title="Sports",Team USA TV
 https://jmp2.uk/stvp-US3900007ZW
-#EXTINF:-1 tvg-id="US2900014UU" tvg-chno="957" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900014UU_20260421T143243SQUARE.png" group-title="Sports",The Jim Rome Show
+#EXTINF:-1 tvg-id="US2900014UU" tvg-chno="926" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900014UU_20260421T143243SQUARE.png" group-title="Sports",The Jim Rome Show
 https://jmp2.uk/stvp-US2900014UU
-#EXTINF:-1 tvg-id="62ea4dadce395f0007086df2" tvg-chno="958" tvg-logo="https://images.pluto.tv/channels/62ea4dadce395f0007086df2/colorLogoPNG.png" group-title="Sports",TNA Wrestling
+#EXTINF:-1 tvg-id="62ea4dadce395f0007086df2" tvg-chno="927" tvg-logo="https://images.pluto.tv/channels/62ea4dadce395f0007086df2/colorLogoPNG.png" group-title="Sports",TNA Wrestling
 https://jmp2.uk/plu-62ea4dadce395f0007086df2.m3u8
-#EXTINF:-1 tvg-id="638e10220aa6a6000726979f" tvg-chno="959" tvg-logo="https://images.pluto.tv/channels/638e10220aa6a6000726979f/colorLogoPNG_1756376814913.png" group-title="Sports",Top Gear
+#EXTINF:-1 tvg-id="638e10220aa6a6000726979f" tvg-chno="928" tvg-logo="https://images.pluto.tv/channels/638e10220aa6a6000726979f/colorLogoPNG_1756376814913.png" group-title="Sports",Top Gear
 https://jmp2.uk/plu-638e10220aa6a6000726979f.m3u8
-#EXTINF:-1 tvg-id="64d160f53c785e0008df525e" tvg-chno="960" tvg-logo="https://images.pluto.tv/channels/64d160f53c785e0008df525e/colorLogoPNG.png" group-title="Sports",Top Rank Classics
+#EXTINF:-1 tvg-id="64d160f53c785e0008df525e" tvg-chno="929" tvg-logo="https://images.pluto.tv/channels/64d160f53c785e0008df525e/colorLogoPNG.png" group-title="Sports",Top Rank Classics
 https://jmp2.uk/plu-64d160f53c785e0008df525e.m3u8
-#EXTINF:-1 tvg-id="USBB5200027Z5" tvg-chno="961" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200027Z5_20260117T020411SQUARE.png" group-title="Sports",Torque
+#EXTINF:-1 tvg-id="USBB5200027Z5" tvg-chno="930" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200027Z5_20260117T020411SQUARE.png" group-title="Sports",Torque
 https://jmp2.uk/stvp-USBB5200027Z5
-#EXTINF:-1 tvg-id="CA1800005O1" tvg-chno="962" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1800005O1_20261109T015851SQUARE.png" group-title="Sports",Triton Poker
+#EXTINF:-1 tvg-id="CA1800005O1" tvg-chno="931" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1800005O1_20261109T015851SQUARE.png" group-title="Sports",Triton Poker
 https://jmp2.uk/stvp-CA1800005O1
-#EXTINF:-1 tvg-id="66ed3eb27358ce000830df49" tvg-chno="963" tvg-logo="https://images.pluto.tv/channels/66ed3eb27358ce000830df49/colorLogoPNG.png" group-title="Sports",UFC
+#EXTINF:-1 tvg-id="66ed3eb27358ce000830df49" tvg-chno="932" tvg-logo="https://images.pluto.tv/channels/66ed3eb27358ce000830df49/colorLogoPNG.png" group-title="Sports",UFC
 https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8
-#EXTINF:-1 tvg-id="CA11000032G" tvg-chno="964" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA11000032G_20250523T232021SQUARE.png" group-title="Sports",Unbeaten Sports Channel
+#EXTINF:-1 tvg-id="CA11000032G" tvg-chno="933" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA11000032G_20250523T232021SQUARE.png" group-title="Sports",Unbeaten Sports Channel
 https://jmp2.uk/stvp-CA11000032G
-#EXTINF:-1 tvg-id="8346cc0f3d415e39875fca80b67fd951" tvg-chno="965" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8346cc0f3d415e39875fca80b67fd951/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1701820121460_Universal-Western-ROKU-HUD-LOGO-260x147.png" group-title="Sports",Universal Westerns
+#EXTINF:-1 tvg-id="8346cc0f3d415e39875fca80b67fd951" tvg-chno="934" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8346cc0f3d415e39875fca80b67fd951/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1701820121460_Universal-Western-ROKU-HUD-LOGO-260x147.png" group-title="Sports",Universal Westerns
 https://jmp2.uk/rok-8346cc0f3d415e39875fca80b67fd951.m3u8
-#EXTINF:-1 tvg-id="CABB2500034Q4" tvg-chno="966" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2500034Q4_20260421T140457SQUARE.png" group-title="Sports",Waypoint TV
+#EXTINF:-1 tvg-id="CABB2500034Q4" tvg-chno="935" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2500034Q4_20260421T140457SQUARE.png" group-title="Sports",Waypoint TV
 https://jmp2.uk/stvp-CABB2500034Q4
-#EXTINF:-1 tvg-id="6972546cc62833833a187f50" tvg-chno="967" tvg-logo="https://images.pluto.tv/channels/6972546cc62833833a187f50/colorLogoPNG_1770648792020.png" group-title="Sports",Willow Sports
+#EXTINF:-1 tvg-id="6972546cc62833833a187f50" tvg-chno="936" tvg-logo="https://images.pluto.tv/channels/6972546cc62833833a187f50/colorLogoPNG_1770648792020.png" group-title="Sports",Willow Sports
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
-#EXTINF:-1 tvg-id="6a8d96996d62a56d3bdd959c" tvg-chno="968" tvg-logo="https://images.pluto.tv/channels/6a8d96996d62a56d3bdd959c/colorLogoPNG_1789399217901.png" group-title="Sports",Wired2Fish TV
+#EXTINF:-1 tvg-id="6a8d96996d62a56d3bdd959c" tvg-chno="937" tvg-logo="https://images.pluto.tv/channels/6a8d96996d62a56d3bdd959c/colorLogoPNG_1789399217901.png" group-title="Sports",Wired2Fish TV
 https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
-#EXTINF:-1 tvg-id="686d8dd294a028da3ac59566" tvg-chno="969" tvg-logo="https://images.pluto.tv/channels/686d8dd294a028da3ac59566/colorLogoPNG_1753992941899.png" group-title="Sports",Women's Sports Network
+#EXTINF:-1 tvg-id="686d8dd294a028da3ac59566" tvg-chno="938" tvg-logo="https://images.pluto.tv/channels/686d8dd294a028da3ac59566/colorLogoPNG_1753992941899.png" group-title="Sports",Women's Sports Network
 https://jmp2.uk/plu-686d8dd294a028da3ac59566.m3u8
-#EXTINF:-1 tvg-id="62ea4b755e8e770007387b79" tvg-chno="970" tvg-logo="https://images.pluto.tv/channels/62ea4b755e8e770007387b79/colorLogoPNG.png" group-title="Sports",World Poker Tour
+#EXTINF:-1 tvg-id="62ea4b755e8e770007387b79" tvg-chno="939" tvg-logo="https://images.pluto.tv/channels/62ea4b755e8e770007387b79/colorLogoPNG.png" group-title="Sports",World Poker Tour
 https://jmp2.uk/plu-62ea4b755e8e770007387b79.m3u8
-#EXTINF:-1 tvg-id="302d8d86738c0ab83d0ca3a5e2df3492" tvg-chno="971" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/302d8d86738c0ab83d0ca3a5e2df3492/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1757537081513_Xena_260x147_2x1_channel_logo_center_align_EFEFEF_transparent_bkgd_roku_PNG.png" group-title="Sports",Xena
+#EXTINF:-1 tvg-id="302d8d86738c0ab83d0ca3a5e2df3492" tvg-chno="940" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/302d8d86738c0ab83d0ca3a5e2df3492/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1757537081513_Xena_260x147_2x1_channel_logo_center_align_EFEFEF_transparent_bkgd_roku_PNG.png" group-title="Sports",Xena
 https://jmp2.uk/rok-302d8d86738c0ab83d0ca3a5e2df3492.m3u8
-#EXTINF:-1 tvg-id="US3200012O8" tvg-chno="972" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3200012O8_20260421T143258SQUARE.png" group-title="Sports",Yahoo! Sports Network
+#EXTINF:-1 tvg-id="US3200012O8" tvg-chno="941" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3200012O8_20260421T143258SQUARE.png" group-title="Sports",Yahoo! Sports Network
 https://jmp2.uk/stvp-US3200012O8
