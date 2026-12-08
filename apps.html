@@ -87,7 +87,7 @@ a.pill:hover{border-color:rgba(255,210,31,.5);color:#fff}
 .jump-pills .pill{background:linear-gradient(180deg,#fff3a0,#ffe970 30%,#ffd21f 55%,#e6a800);color:#241a00;border-color:rgba(0,0,0,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -6px 12px rgba(146,96,0,.35),0 4px 12px rgba(0,0,0,.35)}
 .jump-pills a.pill:hover{border-color:rgba(0,0,0,.3);color:#241a00}
 .jump-pills .pill{display:flex;align-items:center;justify-content:center;text-align:center}
-.jump-pills a.pill{font-size:16px;text-decoration:none!important}
+.jump-pills .pill{font-size:16px;font-family:inherit;cursor:pointer}
 .jump-pills a.pill,.jump-pills a.pill span,.jump-pills a.pill:link,.jump-pills a.pill:visited,.jump-pills a.pill:hover,.jump-pills a.pill:active{text-decoration:none!important;-webkit-text-decoration:none!important;border-bottom:none!important}
 
 /* HERO */
@@ -297,14 +297,14 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
       <p>One Screen Per Trade. Same Glassy Look, Same Feet-Inch-Fraction Brain, Numbers That Flow From One Buddy To The Next. Every Single Below Is A <b style="color:#eaf3ff">Full Trade Calculator</b> — The Depth Of A Professional Construction Calculator, Aimed At One Trade — Never A Cut-Down Form.</p>
     </div>
     <div class="jump-pills" style="display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-bottom:20px" aria-label="Jump to a Buddy">
-        <a class="pill" href="apps.html#framer"><span>Framer<br>Buddy</span></a>
-        <a class="pill" href="apps.html#roofer"><span>Roofer<br>Buddy</span></a>
-        <a class="pill" href="apps.html#concrete"><span>Concrete<br>Buddy</span></a>
-        <a class="pill" href="apps.html#siding"><span>Siding<br>Buddy</span></a>
-        <a class="pill" href="apps.html#drywall"><span>Drywall<br>Buddy</span></a>
-        <a class="pill" href="apps.html#paint"><span>Paint<br>Buddy</span></a>
-        <a class="pill" href="apps.html#finishing"><span>Finishing<br>Buddy</span></a>
-        <a class="pill" href="apps.html#punch-clock"><span>Punch Clock<br>Buddy</span></a>
+        <button type="button" class="pill" onclick="document.getElementById('framer').scrollIntoView()"><span>Framer<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('roofer').scrollIntoView()"><span>Roofer<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('concrete').scrollIntoView()"><span>Concrete<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('siding').scrollIntoView()"><span>Siding<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('drywall').scrollIntoView()"><span>Drywall<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('paint').scrollIntoView()"><span>Paint<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('finishing').scrollIntoView()"><span>Finishing<br>Buddy</span></button>
+        <button type="button" class="pill" onclick="document.getElementById('punch-clock').scrollIntoView()"><span>Punch Clock<br>Buddy</span></button>
     </div>
   <div class="strip glass" style="margin-bottom:12px">
     <div><b>Calculators Do The Math</b><span>Fixed, Tested Math — Stairs, Spans And Quantities Are Never Guesswork.</span></div>
