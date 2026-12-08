@@ -1,27 +1,27 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
 #EXTINF:-1 tvg-id="5f36d726234ce10007784f2a" tvg-chno="23" tvg-logo="https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png" group-title="Specialty",The Bob Ross Channel
 https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
-#EXTINF:-1 tvg-id="63565e744d02930007bf2818" tvg-chno="219" tvg-logo="https://images.pluto.tv/channels/63565e744d02930007bf2818/colorLogoPNG_1731835860429.png" group-title="Specialty",Festive Fireplace
+#EXTINF:-1 tvg-id="63565e744d02930007bf2818" tvg-chno="220" tvg-logo="https://images.pluto.tv/channels/63565e744d02930007bf2818/colorLogoPNG_1731835860429.png" group-title="Specialty",Festive Fireplace
 https://jmp2.uk/plu-63565e744d02930007bf2818.m3u8
 #EXTINF:-1 tvg-id="5f8a02476b72230007e62b7d" tvg-chno="263" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Specialty",HSN
 https://jmp2.uk/plu-5f8a02476b72230007e62b7d.m3u8
-#EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-chno="347" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Specialty",Pluto TV Mistletoe
+#EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-chno="348" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Specialty",Pluto TV Mistletoe
 https://jmp2.uk/plu-5d9ccd538661290009ecbdb7.m3u8
 #EXTINF:-1 tvg-id="5bdcdf1e851dd5632e2c11d1" tvg-chno="354" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Specialty",QVC
 https://jmp2.uk/plu-5bdcdf1e851dd5632e2c11d1.m3u8
 #EXTINF:-1 tvg-id="67817323dd7846fe546940dd" tvg-chno="355" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Specialty",QVC2
 https://jmp2.uk/plu-67817323dd7846fe546940dd.m3u8
-#EXTINF:-1 tvg-id="68ee9a999938143525bfc385" tvg-chno="372" tvg-logo="https://images.pluto.tv/channels/68ee9a999938143525bfc385/colorLogoPNG_1760999630595.png" group-title="Specialty",Shop LC
+#EXTINF:-1 tvg-id="68ee9a999938143525bfc385" tvg-chno="374" tvg-logo="https://images.pluto.tv/channels/68ee9a999938143525bfc385/colorLogoPNG_1760999630595.png" group-title="Specialty",Shop LC
 https://jmp2.uk/plu-68ee9a999938143525bfc385.m3u8
-#EXTINF:-1 tvg-id="6728c70fc7626f0008b27f52" tvg-chno="391" tvg-logo="https://images.pluto.tv/channels/6728c70fc7626f0008b27f52/colorLogoPNG_1731835968597.png" group-title="Specialty",Stingray Holidayscapes
+#EXTINF:-1 tvg-id="6728c70fc7626f0008b27f52" tvg-chno="393" tvg-logo="https://images.pluto.tv/channels/6728c70fc7626f0008b27f52/colorLogoPNG_1731835968597.png" group-title="Specialty",Stingray Holidayscapes
 https://jmp2.uk/plu-6728c70fc7626f0008b27f52.m3u8
-#EXTINF:-1 tvg-id="8b564fb868f8f1d49a1986123724ef18" tvg-chno="392" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8b564fb868f8f1d49a1986123724ef18/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260428060_StingrayStargaze_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Stargaze
+#EXTINF:-1 tvg-id="8b564fb868f8f1d49a1986123724ef18" tvg-chno="394" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8b564fb868f8f1d49a1986123724ef18/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260428060_StingrayStargaze_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Stargaze
 https://jmp2.uk/rok-8b564fb868f8f1d49a1986123724ef18.m3u8
-#EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-chno="393" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79876f8f79d0394ba8982259393e5e32/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260443435_StingrayZENlife_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Zen Life
+#EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-chno="395" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79876f8f79d0394ba8982259393e5e32/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260443435_StingrayZENlife_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Zen Life
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
-#EXTINF:-1 tvg-id="CA600002VE" tvg-chno="466" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600002VE_20250630T233024SQUARE.png" group-title="Specialty",ZenLIFE by Stingray
+#EXTINF:-1 tvg-id="CA600002VE" tvg-chno="465" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600002VE_20250630T233024SQUARE.png" group-title="Specialty",ZenLIFE by Stingray
 https://jmp2.uk/stvp-CA600002VE
 #EXTINF:-1 tvg-id="62ea41f42db3220007db97a6" tvg-chno="610" tvg-logo="https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png" group-title="Specialty",Pluto TV Christmas
 https://jmp2.uk/plu-62ea41f42db3220007db97a6.m3u8
-#EXTINF:-1 tvg-id="6ad9030e9cc13e30e3011217" tvg-chno="676" tvg-logo="https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png" group-title="Specialty",Deal Zone
+#EXTINF:-1 tvg-id="6ad9030e9cc13e30e3011217" tvg-chno="677" tvg-logo="https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png" group-title="Specialty",Deal Zone
 https://jmp2.uk/plu-6ad9030e9cc13e30e3011217.m3u8

@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="US3700005GP" tvg-chno="3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700005GP_20260916T005112SQUARE.png" group-title="Series",BBC Drama Classics
 https://jmp2.uk/stvp-US3700005GP
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63068b870bbec3b06755a0ee" tvg-chno="6" tvg-logo="https://provider-static.plex.tv/epg/cms/production/898a6ea0-15c2-476e-a7a9-18bbe0aa6e0e/PLEX_DOCTOR_WHO_CLASSIC_Logo_Light_1500X1000.png" group-title="Series",Classic Doctor Who
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63068b870bbec3b06755a0ee/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63068b870bbec3b06755a0ee/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="5f15e3cccf49290007053c67" tvg-chno="7" tvg-logo="https://images.pluto.tv/channels/5f15e3cccf49290007053c67/colorLogoPNG.png" group-title="Series",Classic TV Drama
 https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8
 #EXTINF:-1 tvg-id="6a2b0eab9465b98649cd0d2f" tvg-chno="9" tvg-logo="https://images.pluto.tv/channels/6a2b0eab9465b98649cd0d2f/colorLogoPNG_1782946685197.png" group-title="Series",Diagnosis Murder
@@ -40,58 +40,60 @@ https://jmp2.uk/plu-687ff00ff6bc08130f16ab81.m3u8
 #EXTINF:-1 tvg-id="6a2b0d669465b98649cd0ba1" tvg-chno="186" tvg-logo="https://images.pluto.tv/channels/6a2b0d669465b98649cd0ba1/colorLogoPNG_1782946583491.png" group-title="Series",Charmed
 https://jmp2.uk/plu-6a2b0d669465b98649cd0ba1.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66ce3ef09ac0b1441b19ca2b" tvg-chno="194" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1c8909c9-e161-4bca-afd4-649b7486a01b/Continuum_Channel_Logo_White.png" group-title="Series",Continuum
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66ce3ef09ac0b1441b19ca2b/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="6a2b0f2509705ebdf781231d" tvg-chno="207" tvg-logo="https://images.pluto.tv/channels/6a2b0f2509705ebdf781231d/colorLogoPNG_1782946772357.png" group-title="Series",Dr. Quinn Medicine Woman
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66ce3ef09ac0b1441b19ca2b/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="6a2b0f2509705ebdf781231d" tvg-chno="209" tvg-logo="https://images.pluto.tv/channels/6a2b0f2509705ebdf781231d/colorLogoPNG_1782946772357.png" group-title="Series",Dr. Quinn Medicine Woman
 https://jmp2.uk/plu-6a2b0f2509705ebdf781231d.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-635195e9ccee3e1547a8831a" tvg-chno="217" tvg-logo="https://provider-static.plex.tv/epg/cms/production/77115f01-d00a-4ef0-bb00-dcb3896e1c09/f5c7ee72e5a980b3ac2a31fd94e112e8.png" group-title="Series",Farscape
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-635195e9ccee3e1547a8831a/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="6a2b0e66c2b638404f0a4ffb" tvg-chno="237" tvg-logo="https://images.pluto.tv/channels/6a2b0e66c2b638404f0a4ffb/colorLogoPNG_1782946863231.png" group-title="Series",Ghost Whisperer
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-635195e9ccee3e1547a8831a" tvg-chno="218" tvg-logo="https://provider-static.plex.tv/epg/cms/production/77115f01-d00a-4ef0-bb00-dcb3896e1c09/f5c7ee72e5a980b3ac2a31fd94e112e8.png" group-title="Series",Farscape
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-635195e9ccee3e1547a8831a/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="6a2b0e66c2b638404f0a4ffb" tvg-chno="238" tvg-logo="https://images.pluto.tv/channels/6a2b0e66c2b638404f0a4ffb/colorLogoPNG_1782946863231.png" group-title="Series",Ghost Whisperer
 https://jmp2.uk/plu-6a2b0e66c2b638404f0a4ffb.m3u8
-#EXTINF:-1 tvg-id="60f75771dfc72a00071fd0e0" tvg-chno="246" tvg-logo="https://images.pluto.tv/channels/60f75771dfc72a00071fd0e0/colorLogoPNG.png" group-title="Series",Gunsmoke
+#EXTINF:-1 tvg-id="60f75771dfc72a00071fd0e0" tvg-chno="247" tvg-logo="https://images.pluto.tv/channels/60f75771dfc72a00071fd0e0/colorLogoPNG.png" group-title="Series",Gunsmoke
 https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64f1177d79fd56092f9061bf" tvg-chno="257" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2fb512c1-2609-47fb-848c-35b3fc1caf1a/FilmRise_HighwayToHeaven_Logo_Color_StackedRDX.png" group-title="Series",Highway to Heaven
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64f1177d79fd56092f9061bf/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64f1177d79fd56092f9061bf/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66f6b6baac1a1890ef197a4b" tvg-chno="264" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e34b413-32fc-4600-8b29-94562670814c/Hunter_Logo_Dark.png" group-title="Series",Hunter
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66f6b6baac1a1890ef197a4b/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66f6b6baac1a1890ef197a4b/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6876f8e2e50e77c59c8940c0" tvg-chno="269" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5124527a-f21e-4f9a-b43a-6275fbf1aae3/ITHOTN_logo_dark_-_Carl_HoffelderRDX.png" group-title="Series",In The Heat Of The Night by MGM
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6876f8e2e50e77c59c8940c0/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="62b97c5f0d8c8e0007cf48b9" tvg-chno="290" tvg-logo="https://images.pluto.tv/channels/62b97c5f0d8c8e0007cf48b9/colorLogoPNG_1785353377746.png" group-title="Series",Life & Legend of Wyatt Earp
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6876f8e2e50e77c59c8940c0/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="62b97c5f0d8c8e0007cf48b9" tvg-chno="289" tvg-logo="https://images.pluto.tv/channels/62b97c5f0d8c8e0007cf48b9/colorLogoPNG_1785353377746.png" group-title="Series",Life & Legend of Wyatt Earp
 https://jmp2.uk/plu-62b97c5f0d8c8e0007cf48b9.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6515fd4f2ff655e77635c628" tvg-chno="303" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c2eba068-98bd-4070-a669-7573db4224a4/McLeodsDaughters_Logo_Light_1500x1000_-_Harry_Marshall.png" group-title="Series",McLeods Daughters
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6515fd4f2ff655e77635c628/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6515fd4f2ff655e77635c628" tvg-chno="304" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c2eba068-98bd-4070-a669-7573db4224a4/McLeodsDaughters_Logo_Light_1500x1000_-_Harry_Marshall.png" group-title="Series",McLeods Daughters
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6515fd4f2ff655e77635c628/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67f592e6c97eb27725c8855f" tvg-chno="311" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1db7ca58-f6ab-4533-b342-969a37c960b4/SpooksMI5_Logo_Light_1500x1000_-_Harry_Marshall.png" group-title="Series",MI-5
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67f592e6c97eb27725c8855f/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="CA4600001IG" tvg-chno="319" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4600001IG_20261204T022212SQUARE.png" group-title="Series",Murdoch Mysteries
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67f592e6c97eb27725c8855f/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="CA4600001IG" tvg-chno="318" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4600001IG_20261204T022212SQUARE.png" group-title="Series",Murdoch Mysteries
 https://jmp2.uk/stvp-CA4600001IG
-#EXTINF:-1 tvg-id="f04f8db430242735a3270d72f0091a73" tvg-chno="320" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f04f8db430242735a3270d72f0091a73/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161966872_mutant_x_logo_hud.png" group-title="Series",Mutant X
+#EXTINF:-1 tvg-id="f04f8db430242735a3270d72f0091a73" tvg-chno="319" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f04f8db430242735a3270d72f0091a73/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161966872_mutant_x_logo_hud.png" group-title="Series",Mutant X
 https://jmp2.uk/rok-f04f8db430242735a3270d72f0091a73.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66b13a1f4893b3d48c72db19" tvg-chno="352" tvg-logo="https://provider-static.plex.tv/epg/cms/production/095a8052-aeaf-4d68-afcb-9454ed96b8ab/PrimetimeSoaps_plex_dark_1500x1000.png" group-title="Series",Primetime Soaps
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66b13a1f4893b3d48c72db19/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="400000064" tvg-chno="373" tvg-logo="https://canvas-lb.tubitv.com/opts/dt0VWOtvi4zTRw==/2601f920-7f1b-4a8f-a583-00b77ede189e/CHgQeDoFMS4xLjlAAQ==" group-title="Series",Silent Witness and New Tricks
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66b13a1f4893b3d48c72db19/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="400000064" tvg-chno="375" tvg-logo="https://canvas-lb.tubitv.com/opts/dt0VWOtvi4zTRw==/2601f920-7f1b-4a8f-a583-00b77ede189e/CHgQeDoFMS4xLjlAAQ==" group-title="Series",Silent Witness and New Tricks
 https://live-manifest.production-public.tubi.io/live/0dbee090-5f28-4184-8d79-95fe8756904b/playlist.m3u8
-#EXTINF:-1 tvg-id="5efbd39f8c4ce900075d7698" tvg-chno="386" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="Series",Star Trek
+#EXTINF:-1 tvg-id="5efbd39f8c4ce900075d7698" tvg-chno="388" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="Series",Star Trek
 https://jmp2.uk/plu-5efbd39f8c4ce900075d7698.m3u8
-#EXTINF:-1 tvg-id="695c32671ca20bb8ca7fd8f7" tvg-chno="387" tvg-logo="https://images.pluto.tv/channels/695c32671ca20bb8ca7fd8f7/colorLogoPNG_1768440939423.png" group-title="Series",Star Trek: Enterprise
+#EXTINF:-1 tvg-id="695c32671ca20bb8ca7fd8f7" tvg-chno="389" tvg-logo="https://images.pluto.tv/channels/695c32671ca20bb8ca7fd8f7/colorLogoPNG_1768440939423.png" group-title="Series",Star Trek: Enterprise
 https://jmp2.uk/plu-695c32671ca20bb8ca7fd8f7.m3u8
-#EXTINF:-1 tvg-id="693bf37b75432d022c85ef01" tvg-chno="388" tvg-logo="https://images.pluto.tv/channels/693bf37b75432d022c85ef01/colorLogoPNG_1765536677197.png" group-title="Series",Stargate
+#EXTINF:-1 tvg-id="693bf37b75432d022c85ef01" tvg-chno="390" tvg-logo="https://images.pluto.tv/channels/693bf37b75432d022c85ef01/colorLogoPNG_1765536677197.png" group-title="Series",Stargate
 https://jmp2.uk/plu-693bf37b75432d022c85ef01.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-686ece9798f4de63d27483b9" tvg-chno="389" tvg-logo="https://provider-static.plex.tv/epg/cms/production/02ebeb10-ab05-461f-b571-dbb297023b64/Stargate_logo_dark_-_Carl_HoffeldeRDXr.png" group-title="Series",Stargate by MGM
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-686ece9798f4de63d27483b9/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-686ece9798f4de63d27483b9" tvg-chno="391" tvg-logo="https://provider-static.plex.tv/epg/cms/production/02ebeb10-ab05-461f-b571-dbb297023b64/Stargate_logo_dark_-_Carl_HoffeldeRDXr.png" group-title="Series",Stargate by MGM
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-686ece9798f4de63d27483b9/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6874409e46d1d8d8348e6b7e" tvg-chno="403" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0f4395c4-94b6-48e0-8c24-2a61850211d2/TeenWolf_logo_Attribution_-_Carl_HoffelderRdx.png" group-title="Series",Teen Wolf by MGM
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6874409e46d1d8d8348e6b7e/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="6aeb236892aa8f3b1f1bfdd9" tvg-chno="419" tvg-logo="https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png" group-title="Series",The Lone Ranger
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6874409e46d1d8d8348e6b7e/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67d9a3d663c5439aeaf61305" tvg-chno="407" tvg-logo="https://provider-static.plex.tv/epg/cms/production/761a81a4-bd1e-4250-a143-d5f7359414fd/The_Bold_And_The_Beautiful_TT_WHT_RDX.png" group-title="Series",The Bold and the Beautiful
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67d9a3d663c5439aeaf61305/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="6aeb236892aa8f3b1f1bfdd9" tvg-chno="418" tvg-logo="https://images.pluto.tv/channels/6aeb236892aa8f3b1f1bfdd9/colorLogoPNG_1793814363960.png" group-title="Series",The Lone Ranger
 https://jmp2.uk/plu-6aeb236892aa8f3b1f1bfdd9.m3u8
-#EXTINF:-1 tvg-id="6874ad743ffa5e0c917f6e20" tvg-chno="422" tvg-logo="https://images.pluto.tv/channels/6874ad743ffa5e0c917f6e20/colorLogoPNG_1758877093392.png" group-title="Series",The Outer Limits
+#EXTINF:-1 tvg-id="6874ad743ffa5e0c917f6e20" tvg-chno="421" tvg-logo="https://images.pluto.tv/channels/6874ad743ffa5e0c917f6e20/colorLogoPNG_1758877093392.png" group-title="Series",The Outer Limits
 https://jmp2.uk/plu-6874ad743ffa5e0c917f6e20.m3u8
 #EXTINF:-1 tvg-id="5e825550e758c700077b0aef" tvg-chno="425" tvg-logo="https://images.pluto.tv/channels/5e825550e758c700077b0aef/colorLogoPNG.png" group-title="Series",The Rifleman
 https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 #EXTINF:-1 tvg-id="67352ed93a61d4000881f9fa" tvg-chno="426" tvg-logo="https://images.pluto.tv/channels/67352ed93a61d4000881f9fa/colorLogoPNG_1732662672508.png" group-title="Series",The Twilight Zone
 https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8
-#EXTINF:-1 tvg-id="691b023a7613e09a8b209539" tvg-chno="431" tvg-logo="https://images.pluto.tv/channels/691b023a7613e09a8b209539/colorLogoPNG_1767288050074.png" group-title="Series",The X-Files
+#EXTINF:-1 tvg-id="691b023a7613e09a8b209539" tvg-chno="430" tvg-logo="https://images.pluto.tv/channels/691b023a7613e09a8b209539/colorLogoPNG_1767288050074.png" group-title="Series",The X-Files
 https://jmp2.uk/plu-691b023a7613e09a8b209539.m3u8
 #EXTINF:-1 tvg-id="635659445b4c4700076d2ad1" tvg-chno="448" tvg-logo="https://images.pluto.tv/channels/635659445b4c4700076d2ad1/colorLogoPNG.png" group-title="Series",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
-#EXTINF:-1 tvg-id="CA800004UD" tvg-chno="465" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA800004UD_20261104T180936SQUARE.png" group-title="Series",Z Nation
+#EXTINF:-1 tvg-id="CA800004UD" tvg-chno="464" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA800004UD_20261104T180936SQUARE.png" group-title="Series",Z Nation
 https://jmp2.uk/stvp-CA800004UD
 #EXTINF:-1 tvg-id="6a56ae45c868f8fd9818d59a" tvg-chno="737" tvg-logo="https://images.pluto.tv/channels/6a56ae45c868f8fd9818d59a/colorLogoPNG_1784070025390.png" group-title="Series",7th Heaven
 https://jmp2.uk/plu-6a56ae45c868f8fd9818d59a.m3u8
@@ -99,7 +101,7 @@ https://jmp2.uk/plu-6a56ae45c868f8fd9818d59a.m3u8
 https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
 #EXTINF:-1 tvg-id="62bdae69a47b6c00076af298" tvg-chno="739" tvg-logo="https://images.pluto.tv/channels/62bdae69a47b6c00076af298/colorLogoPNG.png" group-title="Series",Baywatch
 https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
-#EXTINF:-1 tvg-id="FREQ1726-US" tvg-chno="740" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/7311537574472115943/solid/rectangle/w1920_h1080/1qu5xqlzuqwr21ot83poosmmka.jpg" group-title="Series",BBC Drama
+#EXTINF:-1 tvg-id="FREQ1726-US" tvg-chno="740" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=225&url=https://images.frequency.com/video/gu79h5qc9s4813d7ciylukzqp/w1920_h1080/gu79h5qc9s4813d7ciylukzqp.jpg" group-title="Series",BBC Drama
 https://linear-1726.frequency.stream/dist/lg-us/1726/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="6ad12962e6621e77d3b88502" tvg-chno="741" tvg-logo="https://images.pluto.tv/channels/6ad12962e6621e77d3b88502/colorLogoPNG_1793913080406.png" group-title="Series",BET Drama Hits
 https://jmp2.uk/plu-6ad12962e6621e77d3b88502.m3u8
@@ -125,71 +127,67 @@ https://jmp2.uk/stvp-US25000075Y
 https://jmp2.uk/stvp-US25000063S
 #EXTINF:-1 tvg-id="62bdaf3470f09a000714a2f6" tvg-chno="752" tvg-logo="https://images.pluto.tv/channels/62bdaf3470f09a000714a2f6/colorLogoPNG_1796315747392.png" group-title="Series",Degrassi
 https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8
-#EXTINF:-1 tvg-id="99991381" tvg-chno="753" tvg-logo="https://image.xumo.com/v1/channels/channel/99991381/168x168.png?type=color_onBlack" group-title="Series",Demand Africa
-https://dbrb49pjoymg4.cloudfront.net/10001/99991381/hls/477.m3u8?ads.xumo_channelId=99991381&ads._fw_ifa_type=&ads._fw_did=67da8e02-2750-4399-9c34-179a1790b2d7&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=TheAfricaChannelDemandAfrica&ads.csid=xumo_web_TheAfricaChannelDemandAfrica_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Action,Drama,GD,GV,Entertainment&ads._fw_content_rating=&ads.xumo_contentId=1827&ads.xumo_contentName=TheAfricaChannelDemandAfrica&ads.xumo_providerId=1827&ads.xumo_providerName=TheAfricaChannelDemandAfrica&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991381&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=
-#EXTINF:-1 tvg-id="62e922f6675f71000736db3b" tvg-chno="754" tvg-logo="https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png" group-title="Series",Doc Martin
+#EXTINF:-1 tvg-id="62e922f6675f71000736db3b" tvg-chno="753" tvg-logo="https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png" group-title="Series",Doc Martin
 https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
-#EXTINF:-1 tvg-id="USBD700016JY" tvg-chno="755" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700016JY_20250211T021651SQUARE.png" group-title="Series",Dove Channel
+#EXTINF:-1 tvg-id="USBD700016JY" tvg-chno="754" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700016JY_20250211T021651SQUARE.png" group-title="Series",Dove Channel
 https://jmp2.uk/stvp-USBD700016JY
-#EXTINF:-1 tvg-id="65775af3b3801200084a3aa4" tvg-chno="756" tvg-logo="https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoPNG.png" group-title="Series",Feel Good Drama
+#EXTINF:-1 tvg-id="65775af3b3801200084a3aa4" tvg-chno="755" tvg-logo="https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoPNG.png" group-title="Series",Feel Good Drama
 https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93a4da5c870fb1e88f86f" tvg-chno="757" tvg-logo="https://provider-static.plex.tv/epg/cms/production/13008b9d-bc34-40e6-8bee-fc5e08b68bde/ClassicCinema_WHT_1500x1000.png" group-title="Series",Generation Drama
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93a4da5c870fb1e88f86f/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
-#EXTINF:-1 tvg-id="6729d651c7626f0008b5dacf" tvg-chno="758" tvg-logo="https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png" group-title="Series",Hearties Christmas 2026
+#EXTINF:-1 tvg-id="6729d651c7626f0008b5dacf" tvg-chno="756" tvg-logo="https://images.pluto.tv/channels/6729d651c7626f0008b5dacf/colorLogoPNG_1793357896689.png" group-title="Series",Hearties Christmas 2026
 https://jmp2.uk/plu-6729d651c7626f0008b5dacf.m3u8
-#EXTINF:-1 tvg-id="6a4bf0a89ad0c6d75edc026b" tvg-chno="759" tvg-logo="https://images.pluto.tv/channels/6a4bf0a89ad0c6d75edc026b/colorLogoPNG_1785174433318.png" group-title="Series",Jane the Virgin
+#EXTINF:-1 tvg-id="6a4bf0a89ad0c6d75edc026b" tvg-chno="757" tvg-logo="https://images.pluto.tv/channels/6a4bf0a89ad0c6d75edc026b/colorLogoPNG_1785174433318.png" group-title="Series",Jane the Virgin
 https://jmp2.uk/plu-6a4bf0a89ad0c6d75edc026b.m3u8
-#EXTINF:-1 tvg-id="99991348" tvg-chno="760" tvg-logo="https://image.xumo.com/v1/channels/channel/99991348/168x168.png?type=color_onBlack" group-title="Series",KOCOWA K-Drama
-https://live-content.xumo.com/285/content/XM0BT5UPFX7WZZ/29159611/master.m3u8
-#EXTINF:-1 tvg-id="US180001143" tvg-chno="761" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US180001143_20261120T223752SQUARE.png" group-title="Series",Las Vegas
+#EXTINF:-1 tvg-id="99991348" tvg-chno="758" tvg-logo="https://image.xumo.com/v1/channels/channel/99991348/168x168.png?type=color_onBlack" group-title="Series",KOCOWA K-Drama
+https://live-content.xumo.com/285/content/XM04ZY161579S0/22907243/master.m3u8
+#EXTINF:-1 tvg-id="US180001143" tvg-chno="759" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US180001143_20261120T223752SQUARE.png" group-title="Series",Las Vegas
 https://jmp2.uk/stvp-US180001143
-#EXTINF:-1 tvg-id="68758038552299d2b08162e3" tvg-chno="762" tvg-logo="https://images.pluto.tv/channels/68758038552299d2b08162e3/colorLogoPNG_1754039420438.png" group-title="Series",Law & Order
+#EXTINF:-1 tvg-id="68758038552299d2b08162e3" tvg-chno="760" tvg-logo="https://images.pluto.tv/channels/68758038552299d2b08162e3/colorLogoPNG_1754039420438.png" group-title="Series",Law & Order
 https://jmp2.uk/plu-68758038552299d2b08162e3.m3u8
-#EXTINF:-1 tvg-id="6aeb23543c78e938a844472a" tvg-chno="763" tvg-logo="https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png" group-title="Series",Little House on the Prairie
+#EXTINF:-1 tvg-id="6aeb23543c78e938a844472a" tvg-chno="761" tvg-logo="https://images.pluto.tv/channels/6aeb23543c78e938a844472a/colorLogoPNG_1793812534142.png" group-title="Series",Little House on the Prairie
 https://jmp2.uk/plu-6aeb23543c78e938a844472a.m3u8
-#EXTINF:-1 tvg-id="USAJ22000130U" tvg-chno="764" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ22000130U_20261117T052540SQUARE.png" group-title="Series",MHz Mysteries
+#EXTINF:-1 tvg-id="USAJ22000130U" tvg-chno="762" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ22000130U_20261117T052540SQUARE.png" group-title="Series",MHz Mysteries
 https://jmp2.uk/stvp-USAJ22000130U
-#EXTINF:-1 tvg-id="613260e4bdb71c00070d63fa" tvg-chno="765" tvg-logo="https://images.pluto.tv/channels/613260e4bdb71c00070d63fa/colorLogoPNG.png" group-title="Series",More TV Drama
+#EXTINF:-1 tvg-id="613260e4bdb71c00070d63fa" tvg-chno="763" tvg-logo="https://images.pluto.tv/channels/613260e4bdb71c00070d63fa/colorLogoPNG.png" group-title="Series",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
-#EXTINF:-1 tvg-id="65cf8d7428730900087c5907" tvg-chno="766" tvg-logo="https://images.pluto.tv/channels/65cf8d7428730900087c5907/colorLogoPNG.png" group-title="Series",Nashville
+#EXTINF:-1 tvg-id="65cf8d7428730900087c5907" tvg-chno="764" tvg-logo="https://images.pluto.tv/channels/65cf8d7428730900087c5907/colorLogoPNG.png" group-title="Series",Nashville
 https://jmp2.uk/plu-65cf8d7428730900087c5907.m3u8
-#EXTINF:-1 tvg-id="6ae9d1faa0c7adad77acf7e4" tvg-chno="767" tvg-logo="https://images.pluto.tv/channels/6ae9d1faa0c7adad77acf7e4/colorLogoPNG_1793728726459.png" group-title="Series",Nikita
+#EXTINF:-1 tvg-id="6ae9d1faa0c7adad77acf7e4" tvg-chno="765" tvg-logo="https://images.pluto.tv/channels/6ae9d1faa0c7adad77acf7e4/colorLogoPNG_1793728726459.png" group-title="Series",Nikita
 https://jmp2.uk/plu-6ae9d1faa0c7adad77acf7e4.m3u8
-#EXTINF:-1 tvg-id="6ae9d256d2ae5a36b3d3103d" tvg-chno="768" tvg-logo="https://images.pluto.tv/channels/6ae9d256d2ae5a36b3d3103d/colorLogoPNG_1793728817640.png" group-title="Series",Nip/Tuck
+#EXTINF:-1 tvg-id="6ae9d256d2ae5a36b3d3103d" tvg-chno="766" tvg-logo="https://images.pluto.tv/channels/6ae9d256d2ae5a36b3d3103d/colorLogoPNG_1793728817640.png" group-title="Series",Nip/Tuck
 https://jmp2.uk/plu-6ae9d256d2ae5a36b3d3103d.m3u8
-#EXTINF:-1 tvg-id="62fb9ade112ca70007d8441d" tvg-chno="769" tvg-logo="https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png" group-title="Series",Nonstop Drama
+#EXTINF:-1 tvg-id="62fb9ade112ca70007d8441d" tvg-chno="767" tvg-logo="https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png" group-title="Series",Nonstop Drama
 https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
-#EXTINF:-1 tvg-id="6a065830853a01a827f6dd65" tvg-chno="770" tvg-logo="https://images.pluto.tv/channels/6a065830853a01a827f6dd65/colorLogoPNG_1781131099315.png" group-title="Series",Pluto TV Action Drama
+#EXTINF:-1 tvg-id="6a065830853a01a827f6dd65" tvg-chno="768" tvg-logo="https://images.pluto.tv/channels/6a065830853a01a827f6dd65/colorLogoPNG_1781131099315.png" group-title="Series",Pluto TV Action Drama
 https://jmp2.uk/plu-6a065830853a01a827f6dd65.m3u8
-#EXTINF:-1 tvg-id="69d6c7befde57cd5ba0160c3" tvg-chno="771" tvg-logo="https://images.pluto.tv/channels/69d6c7befde57cd5ba0160c3/colorLogoPNG_1777488284970.png" group-title="Series",Pluto TV Hometown Drama
+#EXTINF:-1 tvg-id="69d6c7befde57cd5ba0160c3" tvg-chno="769" tvg-logo="https://images.pluto.tv/channels/69d6c7befde57cd5ba0160c3/colorLogoPNG_1777488284970.png" group-title="Series",Pluto TV Hometown Drama
 https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8
-#EXTINF:-1 tvg-id="6b04d1bfbd09e527332ff91c" tvg-chno="772" tvg-logo="https://images.pluto.tv/channels/6b04d1bfbd09e527332ff91c/colorLogoPNG_1795549080931.png" group-title="Series",Pluto TV Mystery Drama
+#EXTINF:-1 tvg-id="6b04d1bfbd09e527332ff91c" tvg-chno="770" tvg-logo="https://images.pluto.tv/channels/6b04d1bfbd09e527332ff91c/colorLogoPNG_1795549080931.png" group-title="Series",Pluto TV Mystery Drama
 https://jmp2.uk/plu-6b04d1bfbd09e527332ff91c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNovelas.us" tvg-chno="773" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png" group-title="Series",Pluto TV Novelas
+#EXTINF:-1 tvg-id="PlutoTVNovelas.us" tvg-chno="771" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png" group-title="Series",Pluto TV Novelas
 https://jmp2.uk/plu-5cf96c0222df39f1a338d163.m3u8
-#EXTINF:-1 tvg-id="6a4fd96d7652851fb490204f" tvg-chno="774" tvg-logo="https://images.pluto.tv/channels/6a4fd96d7652851fb490204f/colorLogoPNG_1785178336408.png" group-title="Series",Pluto TV Royal Drama
+#EXTINF:-1 tvg-id="6a4fd96d7652851fb490204f" tvg-chno="772" tvg-logo="https://images.pluto.tv/channels/6a4fd96d7652851fb490204f/colorLogoPNG_1785178336408.png" group-title="Series",Pluto TV Royal Drama
 https://jmp2.uk/plu-6a4fd96d7652851fb490204f.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68b9f495fcc3cf129dc29960" tvg-chno="775" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c0c7652e-f50f-4fd3-a26f-f0a6d78d4224/_Plex__ROMCOM_K-Drama_Logo_Light_Mode_Ji_Eun_Park.png" group-title="Series",ROMCOM K-Drama
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f495fcc3cf129dc29960/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="USBC1000004G8" tvg-chno="776" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000004G8_20250415T010001SQUARE.png" group-title="Series",Shades of Black
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68b9f495fcc3cf129dc29960" tvg-chno="773" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c0c7652e-f50f-4fd3-a26f-f0a6d78d4224/_Plex__ROMCOM_K-Drama_Logo_Light_Mode_Ji_Eun_Park.png" group-title="Series",ROMCOM K-Drama
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f495fcc3cf129dc29960/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="USBC1000004G8" tvg-chno="774" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000004G8_20250415T010001SQUARE.png" group-title="Series",Shades of Black
 https://jmp2.uk/stvp-USBC1000004G8
-#EXTINF:-1 tvg-id="USBD2500018X6" tvg-chno="777" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2500018X6_20261023T223625SQUARE.png" group-title="Series",Stories by AMC
+#EXTINF:-1 tvg-id="USBD2500018X6" tvg-chno="775" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2500018X6_20261023T223625SQUARE.png" group-title="Series",Stories by AMC
 https://jmp2.uk/stvp-USBD2500018X6
-#EXTINF:-1 tvg-id="5f24662bebe0f0000767de32" tvg-chno="778" tvg-logo="https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoPNG.png" group-title="Series",Supernatural Drama
+#EXTINF:-1 tvg-id="5f24662bebe0f0000767de32" tvg-chno="776" tvg-logo="https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoPNG.png" group-title="Series",Supernatural Drama
 https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
-#EXTINF:-1 tvg-id="62fa8176b9884200074ef5ae" tvg-chno="779" tvg-logo="https://images.pluto.tv/channels/62fa8176b9884200074ef5ae/colorLogoPNG.png" group-title="Series",The Walking Dead Universe
+#EXTINF:-1 tvg-id="62fa8176b9884200074ef5ae" tvg-chno="777" tvg-logo="https://images.pluto.tv/channels/62fa8176b9884200074ef5ae/colorLogoPNG.png" group-title="Series",The Walking Dead Universe
 https://jmp2.uk/plu-62fa8176b9884200074ef5ae.m3u8
-#EXTINF:-1 tvg-id="99991745" tvg-chno="780" tvg-logo="https://image.xumo.com/v1/channels/channel/99991745/168x168.png?type=color_onBlack" group-title="Series",The Wu Tang Collection TV
-https://live-content.xumo.com/2185/content/XM0U2ULCEF0U9O/23214274/master.m3u8
-#EXTINF:-1 tvg-id="6a56ae6e0cbe9fec861af567" tvg-chno="781" tvg-logo="https://images.pluto.tv/channels/6a56ae6e0cbe9fec861af567/colorLogoPNG_1784070124490.png" group-title="Series",Touched By An Angel
+#EXTINF:-1 tvg-id="99991745" tvg-chno="778" tvg-logo="https://image.xumo.com/v1/channels/channel/99991745/168x168.png?type=color_onBlack" group-title="Series",The Wu Tang Collection TV
+https://live-content.xumo.com/2185/content/XM0ALYXUPGIJSE/23587836/master.m3u8
+#EXTINF:-1 tvg-id="6a56ae6e0cbe9fec861af567" tvg-chno="779" tvg-logo="https://images.pluto.tv/channels/6a56ae6e0cbe9fec861af567/colorLogoPNG_1784070124490.png" group-title="Series",Touched By An Angel
 https://jmp2.uk/plu-6a56ae6e0cbe9fec861af567.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65621947b7d737841f30a4f7" tvg-chno="782" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bbaed7c4-c113-49e9-900b-aa96efdc8a8a/TVB_Pearl_Horizontal__White__-_Angus_Yip.png" group-title="Series",TVB Pearl Drama
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65621947b7d737841f30a4f7/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="WeTV.us" tvg-chno="783" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png" group-title="Series",We TV (1080p)
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65621947b7d737841f30a4f7" tvg-chno="780" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bbaed7c4-c113-49e9-900b-aa96efdc8a8a/TVB_Pearl_Horizontal__White__-_Angus_Yip.png" group-title="Series",TVB Pearl Drama
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65621947b7d737841f30a4f7/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="WeTV.us" tvg-chno="781" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png" group-title="Series",We TV (1080p)
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
-#EXTINF:-1 tvg-id="688a44cf5d73ec0a3f49718b" tvg-chno="784" tvg-logo="https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png" group-title="Series",Weeds / Nurse Jackie
+#EXTINF:-1 tvg-id="688a44cf5d73ec0a3f49718b" tvg-chno="782" tvg-logo="https://images.pluto.tv/channels/688a44cf5d73ec0a3f49718b/colorLogoPNG_1756145413989.png" group-title="Series",Weeds / Nurse Jackie
 https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8
-#EXTINF:-1 tvg-id="99951412" tvg-chno="785" tvg-logo="https://image.xumo.com/v1/channels/channel/99951412/168x168.png?type=color_onBlack" group-title="Series",Xena Warrior Princess
-https://live-content.xumo.com/4226/content/XM06FR0DI2GUDM/27661045/master.m3u8
-#EXTINF:-1 tvg-id="99991784" tvg-chno="786" tvg-logo="https://image.xumo.com/v1/channels/channel/99991784/168x168.png?type=color_onBlack" group-title="Series",Xumo Free Action & Drama TV
-https://live-content.xumo.com/4020/content/XM0MZWVYZMJDA5/26186231/master.m3u8
+#EXTINF:-1 tvg-id="99951412" tvg-chno="783" tvg-logo="https://image.xumo.com/v1/channels/channel/99951412/168x168.png?type=color_onBlack" group-title="Series",Xena Warrior Princess
+https://live-content.xumo.com/4226/content/XM0DF18IFW3P3E/27661462/master.m3u8
+#EXTINF:-1 tvg-id="99991784" tvg-chno="784" tvg-logo="https://image.xumo.com/v1/channels/channel/99991784/168x168.png?type=color_onBlack" group-title="Series",Xumo Free Action & Drama TV
+https://live-content.xumo.com/286/content/XM0N12ZRS96ZJT/22056143/master.m3u8

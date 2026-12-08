@@ -1,27 +1,25 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="656535fc2c46f30008870fae" tvg-chno="724" tvg-logo="https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png" group-title="Science & Nature",BBC Earth
+#EXTINF:-1 tvg-id="656535fc2c46f30008870fae" tvg-chno="725" tvg-logo="https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png" group-title="Science & Nature",BBC Earth
 https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
-#EXTINF:-1 tvg-id="673bf05ddaad7f0008ac7a5c" tvg-chno="725" tvg-logo="https://images.pluto.tv/channels/673bf05ddaad7f0008ac7a5c/colorLogoPNG.png" group-title="Science & Nature",Dinos 24/7
+#EXTINF:-1 tvg-id="673bf05ddaad7f0008ac7a5c" tvg-chno="726" tvg-logo="https://images.pluto.tv/channels/673bf05ddaad7f0008ac7a5c/colorLogoPNG.png" group-title="Science & Nature",Dinos 24/7
 https://jmp2.uk/plu-673bf05ddaad7f0008ac7a5c.m3u8
-#EXTINF:-1 tvg-id="664fd48894d5580008e45e7c" tvg-chno="726" tvg-logo="https://images.pluto.tv/channels/664fd48894d5580008e45e7c/colorLogoPNG.png" group-title="Science & Nature",Dog Whisperer with Cesar Millan
+#EXTINF:-1 tvg-id="664fd48894d5580008e45e7c" tvg-chno="727" tvg-logo="https://images.pluto.tv/channels/664fd48894d5580008e45e7c/colorLogoPNG.png" group-title="Science & Nature",Dog Whisperer with Cesar Millan
 https://jmp2.uk/plu-664fd48894d5580008e45e7c.m3u8
-#EXTINF:-1 tvg-id="5812bd9f249444e05d09cc4e" tvg-chno="727" tvg-logo="https://images.pluto.tv/channels/5812bd9f249444e05d09cc4e/colorLogoPNG.png" group-title="Science & Nature",Naturescape
+#EXTINF:-1 tvg-id="5812bd9f249444e05d09cc4e" tvg-chno="728" tvg-logo="https://images.pluto.tv/channels/5812bd9f249444e05d09cc4e/colorLogoPNG.png" group-title="Science & Nature",Naturescape
 https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8
-#EXTINF:-1 tvg-id="99991197" tvg-chno="728" tvg-logo="https://image.xumo.com/v1/channels/channel/99991197/168x168.png?type=color_onBlack" group-title="Science & Nature",NatureVision
-https://live-content.xumo.com/133/content/XM0B82ZVRNVLEO/18425990/master.m3u8
-#EXTINF:-1 tvg-id="PBS.us" tvg-chno="729" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Science & Nature",PBS KQED (1080p)
+#EXTINF:-1 tvg-id="99991197" tvg-chno="729" tvg-logo="https://image.xumo.com/v1/channels/channel/99991197/168x168.png?type=color_onBlack" group-title="Science & Nature",NatureVision
+https://live-content.xumo.com/133/content/XM01TC3J22M1LD/18008983/master.m3u8
+#EXTINF:-1 tvg-id="PBS.us" tvg-chno="730" tvg-logo="https://i.imgur.com/8c8isLj.png" group-title="Science & Nature",PBS KQED (1080p)
 https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
-#EXTINF:-1 tvg-id="640a64bd73e013000893d4e0" tvg-chno="730" tvg-logo="https://images.pluto.tv/channels/640a64bd73e013000893d4e0/colorLogoPNG.png" group-title="Science & Nature",PBS Nature
+#EXTINF:-1 tvg-id="640a64bd73e013000893d4e0" tvg-chno="731" tvg-logo="https://images.pluto.tv/channels/640a64bd73e013000893d4e0/colorLogoPNG.png" group-title="Science & Nature",PBS Nature
 https://jmp2.uk/plu-640a64bd73e013000893d4e0.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-656fb850cb7e8e6a9bc3f36e" tvg-chno="731" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" group-title="Science & Nature",Popular Science
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-656fb850cb7e8e6a9bc3f36e/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="4d62b7d4fc91fbc2b528eb10857d7ab8" tvg-chno="732" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4d62b7d4fc91fbc2b528eb10857d7ab8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161821038_space_live_logo_hud.png" group-title="Science & Nature",Space Live
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-656fb850cb7e8e6a9bc3f36e" tvg-chno="732" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" group-title="Science & Nature",Popular Science
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-656fb850cb7e8e6a9bc3f36e/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="4d62b7d4fc91fbc2b528eb10857d7ab8" tvg-chno="733" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4d62b7d4fc91fbc2b528eb10857d7ab8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161821038_space_live_logo_hud.png" group-title="Science & Nature",Space Live
 https://jmp2.uk/rok-4d62b7d4fc91fbc2b528eb10857d7ab8.m3u8
-#EXTINF:-1 tvg-id="CAAJ3400003T7" tvg-chno="733" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400003T7_20260428T032034SQUARE.png" group-title="Science & Nature",Stingray Naturescape
+#EXTINF:-1 tvg-id="CAAJ3400003T7" tvg-chno="734" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400003T7_20260428T032034SQUARE.png" group-title="Science & Nature",Stingray Naturescape
 https://jmp2.uk/stvp-CAAJ3400003T7
-#EXTINF:-1 tvg-id="99951347" tvg-chno="734" tvg-logo="https://image.xumo.com/v1/channels/channel/99951347/168x168.png?type=color_onBlack" group-title="Science & Nature",The Yorkshire Vet & Friends
-https://live-content.xumo.com/4102/content/XM0W4T77KX2SJK/27069891/master.m3u8
 #EXTINF:-1 tvg-id="ccfcc3307fa908684a95bf9643b1b935" tvg-chno="735" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ccfcc3307fa908684a95bf9643b1b935/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1754514295581_TOHShorts_InfoHUD_Mono.png" group-title="Science & Nature",This Old House Shorts
 https://jmp2.uk/rok-ccfcc3307fa908684a95bf9643b1b935.m3u8
 #EXTINF:-1 tvg-id="99951218" tvg-chno="736" tvg-logo="https://image.xumo.com/v1/channels/channel/99951218/168x168.png?type=color_onBlack" group-title="Science & Nature",Xumo Free Nature & Wildlife TV
-https://live-content.xumo.com/3878/content/XM0VEYABQLJLQ9/27619010/master.m3u8
+https://live-content.xumo.com/3878/content/XM0M7LJBU41DC1/27376645/master.m3u8

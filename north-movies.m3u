@@ -1,78 +1,80 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="00sReplay.us" tvg-chno="535" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Movies",00s Replay
+#EXTINF:-1 tvg-id="00sReplay.us" tvg-chno="534" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Movies",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
-#EXTINF:-1 tvg-id="24HourFreeMovies.us" tvg-chno="536" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="Movies",24 Hour Free Movies (720p)
+#EXTINF:-1 tvg-id="24HourFreeMovies.us" tvg-chno="535" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="Movies",24 Hour Free Movies (720p)
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
-#EXTINF:-1 tvg-id="50CentAction.us" tvg-chno="537" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="Movies",50 Cent Action (720p)
+#EXTINF:-1 tvg-id="50CentAction.us" tvg-chno="536" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="Movies",50 Cent Action (720p)
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
-#EXTINF:-1 tvg-id="70sCinema.us" tvg-chno="538" tvg-logo="https://i.imgur.com/mgXeEE4.png" group-title="Movies",70s Cinema
+#EXTINF:-1 tvg-id="70sCinema.us" tvg-chno="537" tvg-logo="https://i.imgur.com/mgXeEE4.png" group-title="Movies",70s Cinema
 https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
-#EXTINF:-1 tvg-id="80sRewind.us" tvg-chno="539" tvg-logo="https://i.imgur.com/nkEeYfI.png" group-title="Movies",80s Rewind
+#EXTINF:-1 tvg-id="80sRewind.us" tvg-chno="538" tvg-logo="https://i.imgur.com/nkEeYfI.png" group-title="Movies",80s Rewind
 https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-#EXTINF:-1 tvg-id="90sThrowback.us" tvg-chno="540" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Movies",90s Throwback
+#EXTINF:-1 tvg-id="90sThrowback.us" tvg-chno="539" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Movies",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
-#EXTINF:-1 tvg-id="AMCThrillers.us" tvg-chno="541" tvg-logo="https://i.imgur.com/EVD0aIt.png" group-title="Movies",AMC Thrillers (1080p)
+#EXTINF:-1 tvg-id="AMCThrillers.us" tvg-chno="540" tvg-logo="https://i.imgur.com/EVD0aIt.png" group-title="Movies",AMC Thrillers (1080p)
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a2c1370b91165254efdb3c" tvg-chno="542" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cf7b7e0a-feb0-49cf-8962-428a06c1becf/AtTheMovies_Logo_Dark_1500x1000.png" group-title="Movies",At the Movies
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a2c1370b91165254efdb3c/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
-#EXTINF:-1 tvg-id="BattlestarGalactica.us" tvg-chno="543" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png" group-title="Movies",Battlestar Galactica
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66a2c1370b91165254efdb3c" tvg-chno="541" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cf7b7e0a-feb0-49cf-8962-428a06c1becf/AtTheMovies_Logo_Dark_1500x1000.png" group-title="Movies",At the Movies
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66a2c1370b91165254efdb3c/?X-Plex-Token=AuLjZ4rX5R2ZkesBkkUQ
+#EXTINF:-1 tvg-id="BattlestarGalactica.us" tvg-chno="542" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png" group-title="Movies",Battlestar Galactica
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
-#EXTINF:-1 tvg-id="BETCinema.us" tvg-chno="544" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" group-title="Movies",BET Cinema
+#EXTINF:-1 tvg-id="BETCinema.us" tvg-chno="543" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" group-title="Movies",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
-#EXTINF:-1 tvg-id="BETComedyMovies.us" tvg-chno="545" tvg-logo="https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png" group-title="Movies",BET Comedy Movies
+#EXTINF:-1 tvg-id="BETComedyMovies.us" tvg-chno="544" tvg-logo="https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png" group-title="Movies",BET Comedy Movies
 https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
-#EXTINF:-1 tvg-id="68f690e7a25ba0aab32bed92" tvg-chno="546" tvg-logo="https://images.pluto.tv/channels/68f690e7a25ba0aab32bed92/colorLogoPNG_1760989733981.png" group-title="Movies",BET Holiday Movies
+#EXTINF:-1 tvg-id="68f690e7a25ba0aab32bed92" tvg-chno="545" tvg-logo="https://images.pluto.tv/channels/68f690e7a25ba0aab32bed92/colorLogoPNG_1760989733981.png" group-title="Movies",BET Holiday Movies
 https://jmp2.uk/plu-68f690e7a25ba0aab32bed92.m3u8
-#EXTINF:-1 tvg-id="BETVisionaries.us" tvg-chno="547" tvg-logo="https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png" group-title="Movies",BET Visionaries
+#EXTINF:-1 tvg-id="BETVisionaries.us" tvg-chno="546" tvg-logo="https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png" group-title="Movies",BET Visionaries
 https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
-#EXTINF:-1 tvg-id="Bonanza.us" tvg-chno="548" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Movies",Bonanza
+#EXTINF:-1 tvg-id="Bonanza.us" tvg-chno="547" tvg-logo="https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png" group-title="Movies",Bonanza
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
-#EXTINF:-1 tvg-id="62fb6d4308f5ec0007453c09" tvg-chno="549" tvg-logo="https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png" group-title="Movies",Christmas 365
+#EXTINF:-1 tvg-id="62fb6d4308f5ec0007453c09" tvg-chno="548" tvg-logo="https://images.pluto.tv/channels/62fb6d4308f5ec0007453c09/colorLogoPNG.png" group-title="Movies",Christmas 365
 https://jmp2.uk/plu-62fb6d4308f5ec0007453c09.m3u8
-#EXTINF:-1 tvg-id="Cinemax.us" tvg-chno="550" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Movies",Cinemax (United States) West (720p)
+#EXTINF:-1 tvg-id="Cinemax.us" tvg-chno="549" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Movies",Cinemax (United States) West (720p)
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-#EXTINF:-1 tvg-id="USAJ30000148W" tvg-chno="551" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ30000148W_20260421T133423SQUARE.png" group-title="Movies",CINEVAULT
-https://jmp2.uk/stvp-USAJ30000148W
-#EXTINF:-1 tvg-id="CA35000078O" tvg-chno="552" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000078O_20261116T194130SQUARE.png" group-title="Movies",Cinevault Westerns
+#EXTINF:-1 tvg-id="CA35000078O" tvg-chno="550" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000078O_20261116T194130SQUARE.png" group-title="Movies",Cinevault Westerns
 https://jmp2.uk/stvp-CA35000078O
-#EXTINF:-1 tvg-id="CAAJ3400009KT" tvg-chno="553" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400009KT_20260421T141155SQUARE.png" group-title="Movies",CINEVAULT: Classics
+#EXTINF:-1 tvg-id="CAAJ3400009KT" tvg-chno="551" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400009KT_20260421T141155SQUARE.png" group-title="Movies",CINEVAULT: Classics
 https://jmp2.uk/stvp-CAAJ3400009KT
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93cda8061ebfbca58c326" tvg-chno="554" tvg-logo="https://provider-static.plex.tv/epg/cms/production/742380e3-4ee9-468b-bfba-f045d76c7faf/ClassicCinema_Logo_Dark_1500x1000.png" group-title="Movies",Classic Cinema
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93cda8061ebfbca58c326/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
-#EXTINF:-1 tvg-id="ClassicMovieWesterns.us" tvg-chno="555" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Movies",Classic Movie Westerns
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93cda8061ebfbca58c326" tvg-chno="552" tvg-logo="https://provider-static.plex.tv/epg/cms/production/742380e3-4ee9-468b-bfba-f045d76c7faf/ClassicCinema_Logo_Dark_1500x1000.png" group-title="Movies",Classic Cinema
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93cda8061ebfbca58c326/?X-Plex-Token=AuLjZ4rX5R2ZkesBkkUQ
+#EXTINF:-1 tvg-id="ClassicMovieWesterns.us" tvg-chno="553" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" group-title="Movies",Classic Movie Westerns
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
-#EXTINF:-1 tvg-id="ClassicMoviesChannel.us" tvg-chno="556" tvg-logo="https://i.imgur.com/pQJxov2.png" group-title="Movies",Classic Movies Channel
+#EXTINF:-1 tvg-id="ClassicMoviesChannel.us" tvg-chno="554" tvg-logo="https://i.imgur.com/pQJxov2.png" group-title="Movies",Classic Movies Channel
 https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
-#EXTINF:-1 tvg-id="447d63b6da208bb796b69f0383c474a1" tvg-chno="557" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/447d63b6da208bb796b69f0383c474a1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728505178821_dangertv_hud.png" group-title="Movies",Danger TV
+#EXTINF:-1 tvg-id="447d63b6da208bb796b69f0383c474a1" tvg-chno="555" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/447d63b6da208bb796b69f0383c474a1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728505178821_dangertv_hud.png" group-title="Movies",Danger TV
 https://jmp2.uk/rok-447d63b6da208bb796b69f0383c474a1.m3u8
-#EXTINF:-1 tvg-id="CABC2300019UD" tvg-chno="558" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300019UD_20251110T235241SQUARE.png" group-title="Movies",Documentary+
+#EXTINF:-1 tvg-id="CABC2300019UD" tvg-chno="556" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300019UD_20251110T235241SQUARE.png" group-title="Movies",Documentary+
 https://jmp2.uk/stvp-CABC2300019UD
-#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-chno="559" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="Movies",Ebony TV by Lionsgate (1080p)
+#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-chno="557" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="Movies",Ebony TV by Lionsgate (1080p)
 https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
-#EXTINF:-1 tvg-id="691d1200c2185a44642f5e7c" tvg-chno="560" tvg-logo="https://images.pluto.tv/channels/691d1200c2185a44642f5e7c/colorLogoPNG_1764783865457.png" group-title="Movies",El Rey Rebel
+#EXTINF:-1 tvg-id="691d1200c2185a44642f5e7c" tvg-chno="558" tvg-logo="https://images.pluto.tv/channels/691d1200c2185a44642f5e7c/colorLogoPNG_1764783865457.png" group-title="Movies",El Rey Rebel
 https://jmp2.uk/plu-691d1200c2185a44642f5e7c.m3u8
-#EXTINF:-1 tvg-id="1e2a4ec82eb65f729ad7484337c0bcd4" tvg-chno="561" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1e2a4ec82eb65f729ad7484337c0bcd4/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659744073738_FMXHD_HUD_WHITE.png" group-title="Movies",FILMEX
+#EXTINF:-1 tvg-id="1e2a4ec82eb65f729ad7484337c0bcd4" tvg-chno="559" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1e2a4ec82eb65f729ad7484337c0bcd4/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659744073738_FMXHD_HUD_WHITE.png" group-title="Movies",FILMEX
 https://jmp2.uk/rok-1e2a4ec82eb65f729ad7484337c0bcd4.m3u8
-#EXTINF:-1 tvg-id="50cd4d6c632d5172834eb5b77fa395c6" tvg-chno="562" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/50cd4d6c632d5172834eb5b77fa395c6/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659744349180_FMXCHD_HUD_WHITE.png" group-title="Movies",FILMEX Clásico
+#EXTINF:-1 tvg-id="50cd4d6c632d5172834eb5b77fa395c6" tvg-chno="560" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/50cd4d6c632d5172834eb5b77fa395c6/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659744349180_FMXCHD_HUD_WHITE.png" group-title="Movies",FILMEX Clásico
 https://jmp2.uk/rok-50cd4d6c632d5172834eb5b77fa395c6.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69332df6ac5b3f9f53442370" tvg-chno="563" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1cea00fe-27e9-4de3-95f5-5bdc80f62c04/channel_logo_1500x1000_WHT.png" group-title="Movies",FilmRise Black TV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69332df6ac5b3f9f53442370/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae5808" tvg-chno="564" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e3a7b9a7-d7ce-47cb-a55f-2560ea11e6e3/FilmRise_BritishTV_1500x1000_Light_Logo.png" group-title="Movies",FilmRise British TV
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae5808/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
-#EXTINF:-1 tvg-id="CAAJ2700008QA" tvg-chno="565" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700008QA_20261130T210225SQUARE.png" group-title="Movies",FilmRise Classic TV
+#EXTINF:-1 tvg-id="CAAJ2700014EE" tvg-chno="561" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700014EE_20261109T015703SQUARE.png" group-title="Movies",FilmRise Action
+https://jmp2.uk/stvp-CAAJ2700014EE
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69332df6ac5b3f9f53442370" tvg-chno="562" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1cea00fe-27e9-4de3-95f5-5bdc80f62c04/channel_logo_1500x1000_WHT.png" group-title="Movies",FilmRise Black TV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69332df6ac5b3f9f53442370/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae5808" tvg-chno="563" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e3a7b9a7-d7ce-47cb-a55f-2560ea11e6e3/FilmRise_BritishTV_1500x1000_Light_Logo.png" group-title="Movies",FilmRise British TV
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae5808/?X-Plex-Token=AuLjZ4rX5R2ZkesBkkUQ
+#EXTINF:-1 tvg-id="CAAJ2700008QA" tvg-chno="564" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700008QA_20261130T210225SQUARE.png" group-title="Movies",FilmRise Classic TV
 https://jmp2.uk/stvp-CAAJ2700008QA
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68db6b54475aa6420c85f230" tvg-chno="566" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bf7b3f7d-f3d7-49e7-a2f6-f81ab380f737/FilmRise_Creators_1500x1000_Dark_Logo.png" group-title="Movies",FilmRise Creators
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68db6b54475aa6420c85f230/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="CAAJ40000077N" tvg-chno="567" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ40000077N_20261204T022107SQUARE.png" group-title="Movies",FilmRise Free Movies
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68db6b54475aa6420c85f230" tvg-chno="565" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bf7b3f7d-f3d7-49e7-a2f6-f81ab380f737/FilmRise_Creators_1500x1000_Dark_Logo.png" group-title="Movies",FilmRise Creators
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68db6b54475aa6420c85f230/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="CAAJ40000077N" tvg-chno="566" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ40000077N_20261204T022107SQUARE.png" group-title="Movies",FilmRise Free Movies
 https://jmp2.uk/stvp-CAAJ40000077N
-#EXTINF:-1 tvg-id="CA35000044I" tvg-chno="568" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000044I_20260303T094706SQUARE.png" group-title="Movies",FilmRise Horror
+#EXTINF:-1 tvg-id="CA35000044I" tvg-chno="567" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000044I_20260303T094706SQUARE.png" group-title="Movies",FilmRise Horror
 https://jmp2.uk/stvp-CA35000044I
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873" tvg-chno="569" tvg-logo="https://provider-static.plex.tv/epg/cms/production/db87895d-9c6d-446d-b303-e790561044dc/FilmRise_MadeInCanada_1500x1000_Light_Logo.png" group-title="Movies",FilmRise Made In Canada
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6933306bac5b3f9f53442372" tvg-chno="570" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2499ab6b-a57f-421a-869b-f311c1e052be/FilmRise_Mysteries_1500x1000_Light_Logo.png" group-title="Movies",FilmRise Mysteries
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6933306bac5b3f9f53442372/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873" tvg-chno="568" tvg-logo="https://provider-static.plex.tv/epg/cms/production/db87895d-9c6d-446d-b303-e790561044dc/FilmRise_MadeInCanada_1500x1000_Light_Logo.png" group-title="Movies",FilmRise Made In Canada
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6933306bac5b3f9f53442372" tvg-chno="569" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2499ab6b-a57f-421a-869b-f311c1e052be/FilmRise_Mysteries_1500x1000_Light_Logo.png" group-title="Movies",FilmRise Mysteries
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6933306bac5b3f9f53442372/?X-Plex-Token=AuLjZ4rX5R2ZkesBkkUQ
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06" tvg-chno="570" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a082f488-9d7e-4e89-be52-4b7e5c8d91d3/FilmRise_SciFi_1500x1000_Light_Logo.png" group-title="Movies",FilmRise Sci-Fi
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6449369eb3ff17382cae5803" tvg-chno="571" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ac25af2a-e4a5-45a1-a54c-715ab8718060/FilmRise_SeriesGratis_1500x1000_logo_light.png" group-title="Movies",FilmRise Series Gratis
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae5803/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae5803/?X-Plex-Token=AuLjZ4rX5R2ZkesBkkUQ
 #EXTINF:-1 tvg-id="CAAJ27000079E" tvg-chno="572" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ27000079E_20260421T140937SQUARE.png" group-title="Movies",FilmRise True Crime
 https://jmp2.uk/stvp-CAAJ27000079E
 #EXTINF:-1 tvg-id="CAAJ27000159K" tvg-chno="573" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ27000159K_20261016T224250SQUARE.png" group-title="Movies",FilmRise Western
@@ -82,13 +84,13 @@ https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 #EXTINF:-1 tvg-id="624f67e783acee9909159694148f04bc" tvg-chno="575" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/624f67e783acee9909159694148f04bc/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790370179333_FreTV-Terror-HUD_260x147.png" group-title="Movies",FreeTV Terror
 https://jmp2.uk/rok-624f67e783acee9909159694148f04bc.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9" tvg-chno="576" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b7f45f1-a835-422d-ab18-fb82d12a30de/ColoredLogo_FreshMovies_1500x1000RDX.png" group-title="Movies",Fresh Movies
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="691e0561e32eb094b835c418" tvg-chno="577" tvg-logo="https://images.pluto.tv/channels/691e0561e32eb094b835c418/colorLogoPNG_1765876969706.png" group-title="Movies",Fresh Movies by VVS Films
 https://jmp2.uk/plu-691e0561e32eb094b835c418.m3u8
 #EXTINF:-1 tvg-id="GravitasMovies.us" tvg-chno="578" tvg-logo="https://i.imgur.com/H2hD4vT.png" group-title="Movies",Gravitas Movies (1080p)
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63489a771159f6a5ce819b7b" tvg-chno="579" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0572c2c0-36cd-432f-8f7c-eabecb83f553/Grjngo-Westernfilme_logo_light_-_Toni_Newesil.png" group-title="Movies",Grjngo - Western Movies
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63489a771159f6a5ce819b7b/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63489a771159f6a5ce819b7b/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-chno="580" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="Movies",Hallmark Movies & More (1080p)
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 #EXTINF:-1 tvg-id="628e685ba3811100070551a8" tvg-chno="581" tvg-logo="https://images.pluto.tv/channels/628e685ba3811100070551a8/colorLogoPNG_1793556772258.png" group-title="Movies",Hallmark Movies & More Holiday Favorites
@@ -106,7 +108,7 @@ https://jmp2.uk/stvp-US1600002OK
 #EXTINF:-1 tvg-id="MaverickBlackCinema.us" tvg-chno="587" tvg-logo="https://images.fubo.tv/station_logos/maverick_black_cinema_c.png" group-title="Movies",Maverick Black Cinema (1080p)
 https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="99951574" tvg-chno="588" tvg-logo="https://image.xumo.com/v1/channels/channel/99951574/168x168.png?type=color_onBlack" group-title="Movies",MGM Celebrates Black Cinema
-https://dbrb49pjoymg4.cloudfront.net/10001/99951574/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951574&ads.xumo_streamId=99951574&ads.channelId=99951574&ads.channelName=MGMCelebratesBlackCinema&ads.caid=MGMCelebratesBlackCinema&ads.csid=xumo_web_MGMCelebratesBlackCinema_ssai&ads.genre=FF,IAB1-5,IAB14&ads._fw_content_genre=FF,IAB1-5,IAB14&ads._fw_coppa=0&ads.xumo_contentId=4495&ads.xumo_contentName=MGMCelebratesBlackCinema&ads.xumo_providerId=4495&ads.xumo_providerName=MGMCelebratesBlackCinema&ads.asnw=&ads.xumo_channelName=MGMCelebratesBlackCinema&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=154dea9e-51be-4b31-8dec-75f09198802f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+https://dbrb49pjoymg4.cloudfront.net/10001/99951574/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951574&ads.xumo_streamId=99951574&ads.channelId=99951574&ads.channelName=MGMCelebratesBlackCinema&ads.caid=MGMCelebratesBlackCinema&ads.csid=xumo_web_MGMCelebratesBlackCinema_ssai&ads.genre=FF,IAB1-5,IAB14&ads._fw_content_genre=FF,IAB1-5,IAB14&ads._fw_coppa=0&ads.xumo_contentId=4495&ads.xumo_contentName=MGMCelebratesBlackCinema&ads.xumo_providerId=4495&ads.xumo_providerName=MGMCelebratesBlackCinema&ads.asnw=&ads.xumo_channelName=MGMCelebratesBlackCinema&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=e7becdcb-d318-45aa-962c-73ecbf3d4d3a&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="3030ce6ed7c092f0b6780f05d10405f9" tvg-chno="589" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3030ce6ed7c092f0b6780f05d10405f9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1790026277485_mi_miedo_canal_logo_hud.png" group-title="Movies",Mi Miedo Canal
 https://jmp2.uk/rok-3030ce6ed7c092f0b6780f05d10405f9.m3u8
 #EXTINF:-1 tvg-id="US18000163F" tvg-chno="590" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000163F_20261130T205913SQUARE.png" group-title="Movies",Miramax Movie Channel
@@ -118,7 +120,7 @@ https://jmp2.uk/stvp-USBD3500032H0
 #EXTINF:-1 tvg-id="MovieMusicbyStingray.ca" tvg-chno="593" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Movies",Movie Music by Stingray (1080p)
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-65d90ec99c7a6da8c3ce57eb" tvg-chno="594" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cd9cec29-1cdc-4cd0-b7c2-cdd8fc377536/Color_White_MI_LOGO1_-_Simona_CampobassoRDX.png" group-title="Movies",Movieitaly Channel
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65d90ec99c7a6da8c3ce57eb/?X-Plex-Token=LtrZqfRZJwdsnsHMvUct
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65d90ec99c7a6da8c3ce57eb/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
 #EXTINF:-1 tvg-id="MovieSphere.us" tvg-chno="595" tvg-logo="https://i.imgur.com/h1ejU90.png" group-title="Movies",MovieSphere (1080p)
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="64a3d96f060e830008af6745" tvg-chno="596" tvg-logo="https://images.pluto.tv/channels/64a3d96f060e830008af6745/colorLogoPNG.png" group-title="Movies",MovieSphere by Lionsgate
@@ -130,7 +132,7 @@ https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NEWKMOVIES.us" tvg-chno="599" tvg-logo="https://i.imgur.com/wCgirjc.png" group-title="Movies",NEW K.MOVIES (1080p)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="99991386" tvg-chno="600" tvg-logo="https://image.xumo.com/v1/channels/channel/99991386/168x168.png?type=color_onBlack" group-title="Movies",NEW Korean MOVIES & SERIES
-https://live-content.xumo.com/1825/content/XM0BRV6312L2DR/24444453/master.m3u8
+https://live-content.xumo.com/1825/content/XM0VHDGCQOTV4T/24444726/master.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-chno="601" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" group-title="Movies",OuterSphere (1080p)
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-id="US8000024G" tvg-chno="602" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US8000024G_20260915T035051SQUARE.png" group-title="Movies",OUTflix Movies
@@ -200,7 +202,7 @@ https://jmp2.uk/plu-62fb6cd97b90e60007bc318a.m3u8
 #EXTINF:-1 tvg-id="ScaresbyShudder.us" tvg-chno="635" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" group-title="Movies",Scares by Shudder (1080p)
 https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-67ddc2c01d30518241f9249d" tvg-chno="636" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8baf6922-b7a2-45c8-9b38-394487e67a32/SM_Stacked_WHITEandRED_-_Paige_ShermanRDX.png" group-title="Movies",Shout! Movies
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67ddc2c01d30518241f9249d/?X-Plex-Token=z-DQLtECWF7M-CHxeckw
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67ddc2c01d30518241f9249d/?X-Plex-Token=AuLjZ4rX5R2ZkesBkkUQ
 #EXTINF:-1 tvg-id="StarTrekDeepSpaceNine.us" tvg-chno="637" tvg-logo="https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png" group-title="Movies",Star Trek: Deep Space Nine
 https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
 #EXTINF:-1 tvg-id="6675c88da1d7ad00084762cb" tvg-chno="638" tvg-logo="https://images.pluto.tv/channels/6675c88da1d7ad00084762cb/colorLogoPNG.png" group-title="Movies",Star Trek: The Motion Pictures
@@ -210,7 +212,7 @@ https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
 #EXTINF:-1 tvg-id="StarTrekVoyager.us" tvg-chno="640" tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" group-title="Movies",Star Trek: Voyager
 https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 #EXTINF:-1 tvg-id="99991300" tvg-chno="641" tvg-logo="https://image.xumo.com/v1/channels/channel/99991300/168x168.png?type=color_onBlack" group-title="Movies",Stash TV
-https://live-content.xumo.com/2492/content/XM00YNTTHNCCH4/27481931/master.m3u8
+https://live-content.xumo.com/2492/content/XM0LXQUMG82JFZ/27481616/master.m3u8
 #EXTINF:-1 tvg-id="SYFY.us" tvg-chno="642" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="Movies",SYFY (720p)
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="TheWildWildWest.us" tvg-chno="643" tvg-logo="https://images.pluto.tv/channels/664e640a0120f40008be4582/colorLogoPNG.png" group-title="Movies",The Wild Wild West
@@ -219,13 +221,15 @@ https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 https://jmp2.uk/plu-62fb6da41afad500077e9178.m3u8
 #EXTINF:-1 tvg-id="TVLandDrama.us" tvg-chno="645" tvg-logo="https://i.imgur.com/y1rXIAS.png" group-title="Movies",TV Land Drama
 https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8
-#EXTINF:-1 tvg-id="99951379" tvg-chno="646" tvg-logo="https://image.xumo.com/v1/channels/channel/99951379/168x168.png?type=color_onBlack" group-title="Movies",Urban TV + Movies by TV One
-https://dbrb49pjoymg4.cloudfront.net/10001/99951379/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951379&ads.xumo_streamId=99951379&ads.channelId=99951379&ads.channelName=TVOneStarsandStories&ads.caid=TVOneStarsandStories&ads.csid=xumo_web_TVOneStarsandStories_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4176&ads.xumo_contentName=TVOneStarsandStories&ads.xumo_providerId=4176&ads.xumo_providerName=TVOneStarsandStories&ads.asnw=&ads.xumo_channelName=TVOneStarsandStories&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=171e4956-760d-4ceb-9acf-066d05d9a433&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
-#EXTINF:-1 tvg-id="400000247" tvg-chno="647" tvg-logo="https://canvas-lb.tubitv.com/opts/YHgKVjodeiqL1w==/48b9d932-ac68-4e75-b063-e141b497bc44/CHgQeDoFMS4xLjlAAQ==" group-title="Movies",Urban TV + Movies TV One
+#EXTINF:-1 tvg-id="USBB3200030CG" tvg-chno="646" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200030CG_20261204T021841SQUARE.png" group-title="Movies",Universal Movies
+https://jmp2.uk/stvp-USBB3200030CG
+#EXTINF:-1 tvg-id="99951379" tvg-chno="647" tvg-logo="https://image.xumo.com/v1/channels/channel/99951379/168x168.png?type=color_onBlack" group-title="Movies",Urban TV + Movies by TV One
+https://dbrb49pjoymg4.cloudfront.net/10001/99951379/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951379&ads.xumo_streamId=99951379&ads.channelId=99951379&ads.channelName=TVOneStarsandStories&ads.caid=TVOneStarsandStories&ads.csid=xumo_web_TVOneStarsandStories_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4176&ads.xumo_contentName=TVOneStarsandStories&ads.xumo_providerId=4176&ads.xumo_providerName=TVOneStarsandStories&ads.asnw=&ads.xumo_channelName=TVOneStarsandStories&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=6d8b171b-51df-4745-b513-ff87d5c46456&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-id="400000247" tvg-chno="648" tvg-logo="https://canvas-lb.tubitv.com/opts/YHgKVjodeiqL1w==/48b9d932-ac68-4e75-b063-e141b497bc44/CHgQeDoFMS4xLjlAAQ==" group-title="Movies",Urban TV + Movies TV One
 https://live-manifest.production-public.tubi.io/live/826e59ea-a6bd-4d13-923e-eee7e8f2f938/playlist.m3u8
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-chno="648" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Movies",USA Network (720p)
+#EXTINF:-1 tvg-id="USANetwork.us" tvg-chno="649" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Movies",USA Network (720p)
 http://200.32.231.178/USA_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-chno="649" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="Movies",Wu Tang Collection (720p)
+#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-chno="650" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="Movies",Wu Tang Collection (720p)
 https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
-#EXTINF:-1 tvg-id="b953c51bbdf5866b3816740c3da7c124" tvg-chno="650" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b953c51bbdf5866b3816740c3da7c124/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787712789843_XumoHERFreeMovies_HUDlogo_centered_260x147_EFEFEF.png" group-title="Movies",Xumo Her Movies
+#EXTINF:-1 tvg-id="b953c51bbdf5866b3816740c3da7c124" tvg-chno="651" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b953c51bbdf5866b3816740c3da7c124/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787712789843_XumoHERFreeMovies_HUDlogo_centered_260x147_EFEFEF.png" group-title="Movies",Xumo Her Movies
 https://jmp2.uk/rok-b953c51bbdf5866b3816740c3da7c124.m3u8
