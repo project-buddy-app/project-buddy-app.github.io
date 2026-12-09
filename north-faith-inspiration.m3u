@@ -1,9 +1,7 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="ElevationChurchNetwork.us" tvg-chno="468" tvg-logo="https://i.imgur.com/VosP75g.png" group-title="Faith & Inspiration",Elevation Church Network (1080p)
+#EXTINF:-1 tvg-id="ElevationChurchNetwork.us" tvg-chno="476" tvg-logo="https://i.imgur.com/VosP75g.png" group-title="Faith & Inspiration",Elevation Church Network (1080p)
 https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="99951189" tvg-chno="469" tvg-logo="https://image.xumo.com/v1/channels/channel/99951189/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",FAITHOPE
-https://live-content.xumo.com/1869/content/XM0R8OVM1CVHGZ/28860959/master.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b" tvg-chno="470" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d32af01-5d94-4992-809c-4dd54b7099ea/judge_faith_White.png" group-title="Faith & Inspiration",Judge Faith
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b/?X-Plex-Token=yNy7YCSejmUabx-m5FXv
-#EXTINF:-1 tvg-id="99991666" tvg-chno="471" tvg-logo="https://image.xumo.com/v1/channels/channel/99991666/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",Xumo Free Christian Christmas
-https://live-content.xumo.com/1837/content/XM0E3KW5RAMNCX/21662944/master.m3u8
+#EXTINF:-1 tvg-id="99951189" tvg-chno="477" tvg-logo="https://image.xumo.com/v1/channels/channel/99951189/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",FAITHOPE
+https://live-content.xumo.com/3812/content/XM0J4QGUD6U96G/27217723/master.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b" tvg-chno="478" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d32af01-5d94-4992-809c-4dd54b7099ea/judge_faith_White.png" group-title="Faith & Inspiration",Judge Faith
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b/?X-Plex-Token=_2Qmp7JhmygnaK62wLGV
