@@ -56,6 +56,9 @@ img{max-width:100%}
 
 /* LAYOUT */
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px 56px}
+main.wrap{position:relative}
+main.wrap::before{content:'';position:fixed;top:0;right:0;bottom:0;left:0;background:linear-gradient(rgba(4,9,20,.62),rgba(4,9,20,.62)),url('packages-elevation.jpg') center/cover no-repeat;z-index:-1}
+@media(min-width:900px){main.wrap::before{left:212px}}
 section{margin-top:54px}
 .section-head{max-width:720px;margin-bottom:18px}
 .section-head h2{font-size:clamp(26px,4vw,36px);line-height:1.05;letter-spacing:-.02em;color:#eef5ff;margin:0 0 8px;font-weight:900}
