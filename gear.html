@@ -60,7 +60,7 @@ main.wrap{position:relative}
 main.wrap::before{content:'';position:fixed;top:0;right:0;bottom:0;left:0;background:linear-gradient(rgba(4,9,20,.62),rgba(4,9,20,.62)),url('apps-elevation.jpg') center/cover no-repeat;z-index:-1}
 @media(min-width:900px){main.wrap::before{left:212px}}
 section{margin-top:54px}
-.section-head{max-width:720px;margin-bottom:18px}
+.section-head{max-width:none;margin-bottom:12px}
 .section-head h2{font-size:clamp(26px,4vw,36px);line-height:1.05;letter-spacing:-.02em;color:#eef5ff;margin:0 0 8px;font-weight:900}
 .section-head p{margin:0;color:#b3cbe9;font-size:15.5px;line-height:1.6}
 .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#ffd21f;font-weight:800;margin-bottom:8px}
@@ -289,7 +289,7 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
 <main class="wrap" id="top">
 
   <section aria-label="Gear store">
-    <div class="section-head">
+    <div class="section-head card glass">
       <div class="kicker">Gear Store</div>
       <h2>Gear A Tradesman Would Stake His Name On</h2>
       <p>Curated Picks Only — No Wall Of Random Products. If It&rsquo;s Listed Here, It Earned Its Keep On Real Jobs First.</p>
@@ -314,7 +314,7 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
       <div class="gear glass" id="cat-work-gear"><div class="icon">🦺</div><h3>Work Gear</h3><p>Boots, Belts, Bags And Cold-Weather Gear For Northern Jobs.</p></div>
     </div>
 
-    <p style="margin-top:16px;color:#b3cbe9;font-size:14.5px;line-height:1.6">The Store Opens Once The Site Has Its Feet Under It — The Categories Above Are What&rsquo;s Coming. The Picks Come From The Man Behind <a class="more" href="index.html#about">Project Buddy →</a></p>
+    <div class="card glass" style="margin-top:12px"><p style="margin:0;color:#b3cbe9;font-size:14.5px;line-height:1.6">The Store Opens Once The Site Has Its Feet Under It — The Categories Above Are What&rsquo;s Coming. The Picks Come From The Man Behind <a class="more" href="index.html#about">Project Buddy →</a></p></div>
   </section>
 
 </main>
