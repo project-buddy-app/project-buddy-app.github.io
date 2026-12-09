@@ -513,14 +513,14 @@ footer .disc{max-width:52em;margin:10px auto 0;border-top:1px solid rgba(170,205
 
 <style>
 #hammerCursor{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;display:none;will-change:transform}
-#hammerCursor img{display:block;width:118px;height:auto;transform-origin:46.5% 62.7%;transition:transform .18s ease-out}
+#hammerCursor img{display:block;width:88.5px;height:auto;transform-origin:46.5% 62.7%;transition:transform .18s ease-out}
 #hammerCursor.swing img{transform:rotate(-22.5deg);transition:transform .06s ease-in}
 html.hammer-on,html.hammer-on *{cursor:none!important}
 </style>
 <script>
 (function(){
 if(!window.matchMedia||!matchMedia('(pointer:fine)').matches)return;
-var OX=0.465,OY=0.627,W=118,H=W*311/300;
+var OX=0.465,OY=0.627,W=88.5,H=W*311/300;
 var box=document.createElement('div');box.id='hammerCursor';
 var img=document.createElement('img');img.src='hammer-cursor.png';img.alt='';
 box.appendChild(img);document.body.appendChild(box);
