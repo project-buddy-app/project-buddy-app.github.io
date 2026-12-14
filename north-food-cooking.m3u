@@ -1,103 +1,89 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="5e84f54a82f05300080e6746" tvg-chno="419" tvg-logo="https://images.pluto.tv/channels/5e84f54a82f05300080e6746/colorLogoPNG.png" group-title="Food & Cooking",America's Test Kitchen
+#EXTINF:-1 tvg-id="5e84f54a82f05300080e6746" tvg-chno="373" tvg-logo="https://images.pluto.tv/channels/5e84f54a82f05300080e6746/colorLogoPNG.png" group-title="Food & Cooking",America's Test Kitchen
 https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
-#EXTINF:-1 tvg-id="69173ce8abd4703b27f71d44" tvg-chno="420" tvg-logo="https://images.pluto.tv/channels/69173ce8abd4703b27f71d44/colorLogoPNG_1763174482983.png" group-title="Food & Cooking",Anthony Bourdain: Parts Unknown
+#EXTINF:-1 tvg-id="69173ce8abd4703b27f71d44" tvg-chno="374" tvg-logo="https://images.pluto.tv/channels/69173ce8abd4703b27f71d44/colorLogoPNG_1763174482983.png" group-title="Food & Cooking",Anthony Bourdain: Parts Unknown
 https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8
-#EXTINF:-1 tvg-id="638e10de75c3a30007092693" tvg-chno="421" tvg-logo="https://images.pluto.tv/channels/638e10de75c3a30007092693/colorLogoPNG.png" group-title="Food & Cooking",Antiques Road Show UK
+#EXTINF:-1 tvg-id="638e10de75c3a30007092693" tvg-chno="375" tvg-logo="https://images.pluto.tv/channels/638e10de75c3a30007092693/colorLogoPNG.png" group-title="Food & Cooking",Antiques Road Show UK
 https://jmp2.uk/plu-638e10de75c3a30007092693.m3u8
-#EXTINF:-1 tvg-id="615b8ec39e878900073f419a" tvg-chno="422" tvg-logo="https://images.pluto.tv/channels/615b8ec39e878900073f419a/colorLogoPNG.png" group-title="Food & Cooking",Antiques Road Trip
+#EXTINF:-1 tvg-id="615b8ec39e878900073f419a" tvg-chno="376" tvg-logo="https://images.pluto.tv/channels/615b8ec39e878900073f419a/colorLogoPNG.png" group-title="Food & Cooking",Antiques Road Trip
 https://jmp2.uk/plu-615b8ec39e878900073f419a.m3u8
-#EXTINF:-1 tvg-id="5ce44810b421747ae467b7cd" tvg-chno="423" tvg-logo="https://images.pluto.tv/channels/5ce44810b421747ae467b7cd/colorLogoPNG_1782832480489.png" group-title="Food & Cooking",Antiques Roadshow UK
+#EXTINF:-1 tvg-id="5ce44810b421747ae467b7cd" tvg-chno="377" tvg-logo="https://images.pluto.tv/channels/5ce44810b421747ae467b7cd/colorLogoPNG_1782832480489.png" group-title="Food & Cooking",Antiques Roadshow UK
 https://jmp2.uk/plu-5ce44810b421747ae467b7cd.m3u8
-#EXTINF:-1 tvg-id="BBCFood.us" tvg-chno="424" tvg-logo="https://i.imgur.com/N3xiz4m.png" group-title="Food & Cooking",BBC Food
+#EXTINF:-1 tvg-id="BBCFood.us" tvg-chno="378" tvg-logo="https://i.imgur.com/N3xiz4m.png" group-title="Food & Cooking",BBC Food
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-id="CABD1200012B8" tvg-chno="425" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200012B8_20260818T061615SQUARE.png" group-title="Food & Cooking",BBC Home & Garden
+#EXTINF:-1 tvg-id="CABD1200012B8" tvg-chno="379" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200012B8_20260818T061615SQUARE.png" group-title="Food & Cooking",BBC Home & Garden
 https://jmp2.uk/stvp-CABD1200012B8
-#EXTINF:-1 tvg-id="US2600028R7" tvg-chno="426" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600028R7_20261006T051026SQUARE.png" group-title="Food & Cooking",BBC Travel
-https://jmp2.uk/stvp-US2600028R7
-#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-chno="427" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Food & Cooking",Beach Day
+#EXTINF:-1 tvg-id="68bb162bb3900870ec364cbe" tvg-chno="380" tvg-logo="https://images.pluto.tv/channels/68bb162bb3900870ec364cbe/colorLogoPNG_1757977922278.png" group-title="Food & Cooking",Beach Day
 https://jmp2.uk/plu-68bb162bb3900870ec364cbe.m3u8
-#EXTINF:-1 tvg-id="68bb167e00a2f063fdf7ee8f" tvg-chno="428" tvg-logo="https://images.pluto.tv/channels/68bb167e00a2f063fdf7ee8f/colorLogoPNG_1757722144825.png" group-title="Food & Cooking",Best of Bobby Flay by Food Network
+#EXTINF:-1 tvg-id="68bb167e00a2f063fdf7ee8f" tvg-chno="381" tvg-logo="https://images.pluto.tv/channels/68bb167e00a2f063fdf7ee8f/colorLogoPNG_1757722144825.png" group-title="Food & Cooking",Best of Bobby Flay by Food Network
 https://jmp2.uk/plu-68bb167e00a2f063fdf7ee8f.m3u8
-#EXTINF:-1 tvg-id="6ad79d62a4021a92c79545a6" tvg-chno="429" tvg-logo="https://images.pluto.tv/channels/6ad79d62a4021a92c79545a6/colorLogoPNG_1793381493439.png" group-title="Food & Cooking",Bizarre Foods with Andrew Zimmern
+#EXTINF:-1 tvg-id="6ad79d62a4021a92c79545a6" tvg-chno="382" tvg-logo="https://images.pluto.tv/channels/6ad79d62a4021a92c79545a6/colorLogoPNG_1793381493439.png" group-title="Food & Cooking",Bizarre Foods with Andrew Zimmern
 https://jmp2.uk/plu-6ad79d62a4021a92c79545a6.m3u8
-#EXTINF:-1 tvg-id="68bb16a500a2f063fdf89f8c" tvg-chno="430" tvg-logo="https://images.pluto.tv/channels/68bb16a500a2f063fdf89f8c/colorLogoPNG_1757718859405.png" group-title="Food & Cooking",Chef vs Chef by Food Network
+#EXTINF:-1 tvg-id="68bb16a500a2f063fdf89f8c" tvg-chno="383" tvg-logo="https://images.pluto.tv/channels/68bb16a500a2f063fdf89f8c/colorLogoPNG_1757718859405.png" group-title="Food & Cooking",Chef vs Chef by Food Network
 https://jmp2.uk/plu-68bb16a500a2f063fdf89f8c.m3u8
-#EXTINF:-1 tvg-id="68bb16e7f89c82a68bcc4397" tvg-chno="431" tvg-logo="https://images.pluto.tv/channels/68bb16e7f89c82a68bcc4397/colorLogoPNG_1758697632132.png" group-title="Food & Cooking",Chip & Jo: Feels Like Home by Magnolia Network
+#EXTINF:-1 tvg-id="68bb16e7f89c82a68bcc4397" tvg-chno="384" tvg-logo="https://images.pluto.tv/channels/68bb16e7f89c82a68bcc4397/colorLogoPNG_1758697632132.png" group-title="Food & Cooking",Chip & Jo: Feels Like Home by Magnolia Network
 https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
-#EXTINF:-1 tvg-id="cookscountrychannel_ccch_US" tvg-chno="432" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/CCCH/resized_2c7fcfd896760562b5e8c0f1c4a9c9959646e9d95ad7c71c40d11c5dc6b2fd32_6a187f2448d92e9fb64cd29a1080jpg_400_225.png" group-title="Food & Cooking",Cook's Country Channel
-https://amg01420-amg01420c5-lg-us-5093.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-cookscountrychannel-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="CookingChannel.us" tvg-chno="433" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" group-title="Food & Cooking",Cooking Channel (720p)
+#EXTINF:-1 tvg-id="CookingChannel.us" tvg-chno="385" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" group-title="Food & Cooking",Cooking Channel (720p)
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda" tvg-chno="434" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/cooking-panda.png" group-title="Food & Cooking",Cooking Panda
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda/?X-Plex-Token=5B99Gtosm3usqYVQ9gk5
-#EXTINF:-1 tvg-id="CA14000028T" tvg-chno="435" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA14000028T_20261130T210257SQUARE.png" group-title="Food & Cooking",CTV @ Home
-https://jmp2.uk/stvp-CA14000028T
-#EXTINF:-1 tvg-id="68bb16ba3efb41cd971f3ce6" tvg-chno="436" tvg-logo="https://images.pluto.tv/channels/68bb16ba3efb41cd971f3ce6/colorLogoPNG_1757719016994.png" group-title="Food & Cooking",Delicious Eats by Food Network
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda" tvg-chno="386" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/cooking-panda.png" group-title="Food & Cooking",Cooking Panda
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda/?X-Plex-Token=sowZSx-_m_MfydVUJqyW
+#EXTINF:-1 tvg-id="68bb16ba3efb41cd971f3ce6" tvg-chno="387" tvg-logo="https://images.pluto.tv/channels/68bb16ba3efb41cd971f3ce6/colorLogoPNG_1757719016994.png" group-title="Food & Cooking",Delicious Eats by Food Network
 https://jmp2.uk/plu-68bb16ba3efb41cd971f3ce6.m3u8
-#EXTINF:-1 tvg-id="62fb62081afad500077e915e" tvg-chno="437" tvg-logo="https://images.pluto.tv/channels/62fb62081afad500077e915e/colorLogoPNG.png" group-title="Food & Cooking",Fixers and Flippers
+#EXTINF:-1 tvg-id="62fb62081afad500077e915e" tvg-chno="388" tvg-logo="https://images.pluto.tv/channels/62fb62081afad500077e915e/colorLogoPNG.png" group-title="Food & Cooking",Fixers and Flippers
 https://jmp2.uk/plu-62fb62081afad500077e915e.m3u8
-#EXTINF:-1 tvg-id="FoodNetwork.us" tvg-chno="438" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Food & Cooking",Food Network (United States) (720p)
+#EXTINF:-1 tvg-id="FoodNetwork.us" tvg-chno="389" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Food & Cooking",Food Network (United States) (720p)
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="68bb16916523408b14bac7f8" tvg-chno="439" tvg-logo="https://images.pluto.tv/channels/68bb16916523408b14bac7f8/colorLogoPNG_1757969887631.png" group-title="Food & Cooking",Home Cooking by Food Network
+#EXTINF:-1 tvg-id="68bb16916523408b14bac7f8" tvg-chno="390" tvg-logo="https://images.pluto.tv/channels/68bb16916523408b14bac7f8/colorLogoPNG_1757969887631.png" group-title="Food & Cooking",Home Cooking by Food Network
 https://jmp2.uk/plu-68bb16916523408b14bac7f8.m3u8
-#EXTINF:-1 tvg-id="6334a3355471ee0007609e21" tvg-chno="440" tvg-logo="https://images.pluto.tv/channels/6334a3355471ee0007609e21/colorLogoPNG_1763240202978.png" group-title="Food & Cooking",Home for the Holidays
+#EXTINF:-1 tvg-id="6334a3355471ee0007609e21" tvg-chno="391" tvg-logo="https://images.pluto.tv/channels/6334a3355471ee0007609e21/colorLogoPNG_1763240202978.png" group-title="Food & Cooking",Home for the Holidays
 https://jmp2.uk/plu-6334a3355471ee0007609e21.m3u8
-#EXTINF:-1 tvg-id="5dc1cb279c91420009db261d" tvg-chno="441" tvg-logo="https://images.pluto.tv/channels/5dc1cb279c91420009db261d/colorLogoPNG.png" group-title="Food & Cooking",Home.Made.Nation
+#EXTINF:-1 tvg-id="5dc1cb279c91420009db261d" tvg-chno="392" tvg-logo="https://images.pluto.tv/channels/5dc1cb279c91420009db261d/colorLogoPNG.png" group-title="Food & Cooking",Home.Made.Nation
 https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8
-#EXTINF:-1 tvg-id="62e92967cd663f0007e604fd" tvg-chno="442" tvg-logo="https://images.pluto.tv/channels/62e92967cd663f0007e604fd/colorLogoPNG.png" group-title="Food & Cooking",Homeful
+#EXTINF:-1 tvg-id="62e92967cd663f0007e604fd" tvg-chno="393" tvg-logo="https://images.pluto.tv/channels/62e92967cd663f0007e604fd/colorLogoPNG.png" group-title="Food & Cooking",Homeful
 https://jmp2.uk/plu-62e92967cd663f0007e604fd.m3u8
-#EXTINF:-1 tvg-id="USAJ2200009C2" tvg-chno="443" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200009C2_20251209T230204SQUARE.png" group-title="Food & Cooking",Hungry
-https://jmp2.uk/stvp-USAJ2200009C2
-#EXTINF:-1 tvg-id="62e926429cb58900088f951f" tvg-chno="444" tvg-logo="https://images.pluto.tv/channels/62e926429cb58900088f951f/colorLogoPNG.png" group-title="Food & Cooking",Income Property
+#EXTINF:-1 tvg-id="62e926429cb58900088f951f" tvg-chno="394" tvg-logo="https://images.pluto.tv/channels/62e926429cb58900088f951f/colorLogoPNG.png" group-title="Food & Cooking",Income Property
 https://jmp2.uk/plu-62e926429cb58900088f951f.m3u8
-#EXTINF:-1 tvg-id="CABB2500030GT" tvg-chno="445" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2500030GT_20260421T140453SQUARE.png" group-title="Food & Cooking",JOURNY TV
+#EXTINF:-1 tvg-id="CABB2500030GT" tvg-chno="395" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB2500030GT_20260421T140453SQUARE.png" group-title="Food & Cooking",JOURNY TV
 https://jmp2.uk/stvp-CABB2500030GT
-#EXTINF:-1 tvg-id="62e91b5ca909cb0008114ae4" tvg-chno="446" tvg-logo="https://images.pluto.tv/channels/62e91b5ca909cb0008114ae4/colorLogoPNG.png" group-title="Food & Cooking",Leave it to Bryan
+#EXTINF:-1 tvg-id="62e91b5ca909cb0008114ae4" tvg-chno="396" tvg-logo="https://images.pluto.tv/channels/62e91b5ca909cb0008114ae4/colorLogoPNG.png" group-title="Food & Cooking",Leave it to Bryan
 https://jmp2.uk/plu-62e91b5ca909cb0008114ae4.m3u8
-#EXTINF:-1 tvg-id="99951151" tvg-chno="447" tvg-logo="https://image.xumo.com/v1/channels/channel/99951151/168x168.png?type=color_onBlack" group-title="Food & Cooking",Lidia's Kitchen
-https://live-content.xumo.com/2064/content/XM0BJAMDNBWQ51/28321093/master.m3u8
-#EXTINF:-1 tvg-id="USBB40000028E" tvg-chno="448" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB40000028E_20250325T014929SQUARE.png" group-title="Food & Cooking",NBC LX Home
+#EXTINF:-1 tvg-id="USBB40000028E" tvg-chno="397" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB40000028E_20250325T014929SQUARE.png" group-title="Food & Cooking",NBC LX Home
 https://jmp2.uk/stvp-USBB40000028E
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac" tvg-chno="449" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" group-title="Food & Cooking",NEW KFOOD
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=5B99Gtosm3usqYVQ9gk5
-#EXTINF:-1 tvg-id="66ff0cf663292d0008320cf8" tvg-chno="450" tvg-logo="https://images.pluto.tv/channels/66ff0cf663292d0008320cf8/colorLogoPNG.png" group-title="Food & Cooking",No Reservations
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac" tvg-chno="398" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" group-title="Food & Cooking",NEW KFOOD
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=sowZSx-_m_MfydVUJqyW
+#EXTINF:-1 tvg-id="66ff0cf663292d0008320cf8" tvg-chno="399" tvg-logo="https://images.pluto.tv/channels/66ff0cf663292d0008320cf8/colorLogoPNG.png" group-title="Food & Cooking",No Reservations
 https://jmp2.uk/plu-66ff0cf663292d0008320cf8.m3u8
-#EXTINF:-1 tvg-id="CABD1700001QB" tvg-chno="451" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1700001QB_20260505T062332SQUARE.png" group-title="Food & Cooking",PBS Antiques Roadshow
+#EXTINF:-1 tvg-id="CABD1700001QB" tvg-chno="400" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1700001QB_20260505T062332SQUARE.png" group-title="Food & Cooking",PBS Antiques Roadshow
 https://jmp2.uk/stvp-CABD1700001QB
-#EXTINF:-1 tvg-id="US13000081O" tvg-chno="452" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US13000081O_20250915T233907SQUARE.png" group-title="Food & Cooking",PBS Food
+#EXTINF:-1 tvg-id="US13000081O" tvg-chno="401" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US13000081O_20250915T233907SQUARE.png" group-title="Food & Cooking",PBS Food
 https://jmp2.uk/stvp-US13000081O
-#EXTINF:-1 tvg-id="CA13000084U" tvg-chno="453" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA13000084U_20260929T044648SQUARE.png" group-title="Food & Cooking",PBS Travel
-https://jmp2.uk/stvp-CA13000084U
-#EXTINF:-1 tvg-id="5877ac8cb791f4eb4a140d81" tvg-chno="454" tvg-logo="https://images.pluto.tv/channels/5877ac8cb791f4eb4a140d81/colorLogoPNG.png" group-title="Food & Cooking",Pluto TV Food
+#EXTINF:-1 tvg-id="5877ac8cb791f4eb4a140d81" tvg-chno="402" tvg-logo="https://images.pluto.tv/channels/5877ac8cb791f4eb4a140d81/colorLogoPNG.png" group-title="Food & Cooking",Pluto TV Food
 https://jmp2.uk/plu-5877ac8cb791f4eb4a140d81.m3u8
-#EXTINF:-1 tvg-id="CA1400017PU" tvg-chno="455" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400017PU_20261125T214810SQUARE.png" group-title="Food & Cooking",Property Brothers
+#EXTINF:-1 tvg-id="CA1400017PU" tvg-chno="403" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400017PU_20261125T214810SQUARE.png" group-title="Food & Cooking",Property Brothers
 https://jmp2.uk/stvp-CA1400017PU
-#EXTINF:-1 tvg-id="62fb61992443200008c59aef" tvg-chno="456" tvg-logo="https://images.pluto.tv/channels/62fb61992443200008c59aef/colorLogoPNG.png" group-title="Food & Cooking",Reno Duo
+#EXTINF:-1 tvg-id="62fb61992443200008c59aef" tvg-chno="404" tvg-logo="https://images.pluto.tv/channels/62fb61992443200008c59aef/colorLogoPNG.png" group-title="Food & Cooking",Reno Duo
 https://jmp2.uk/plu-62fb61992443200008c59aef.m3u8
-#EXTINF:-1 tvg-id="62fb6057f923fb0007eafb24" tvg-chno="457" tvg-logo="https://images.pluto.tv/channels/62fb6057f923fb0007eafb24/colorLogoPNG.png" group-title="Food & Cooking",Reno Rehab
+#EXTINF:-1 tvg-id="62fb6057f923fb0007eafb24" tvg-chno="405" tvg-logo="https://images.pluto.tv/channels/62fb6057f923fb0007eafb24/colorLogoPNG.png" group-title="Food & Cooking",Reno Rehab
 https://jmp2.uk/plu-62fb6057f923fb0007eafb24.m3u8
-#EXTINF:-1 tvg-id="6565430c9d5ac4000822f508" tvg-chno="458" tvg-logo="https://images.pluto.tv/channels/6565430c9d5ac4000822f508/colorLogoPNG.png" group-title="Food & Cooking",Rustic Retreats
+#EXTINF:-1 tvg-id="6565430c9d5ac4000822f508" tvg-chno="406" tvg-logo="https://images.pluto.tv/channels/6565430c9d5ac4000822f508/colorLogoPNG.png" group-title="Food & Cooking",Rustic Retreats
 https://jmp2.uk/plu-6565430c9d5ac4000822f508.m3u8
-#EXTINF:-1 tvg-id="68509fe882d704acfc5bacd1" tvg-chno="459" tvg-logo="https://images.pluto.tv/channels/68509fe882d704acfc5bacd1/colorLogoPNG_1750914005853.png" group-title="Food & Cooking",Tastemade Smokehouse
+#EXTINF:-1 tvg-id="68509fe882d704acfc5bacd1" tvg-chno="407" tvg-logo="https://images.pluto.tv/channels/68509fe882d704acfc5bacd1/colorLogoPNG_1750914005853.png" group-title="Food & Cooking",Tastemade Smokehouse
 https://jmp2.uk/plu-68509fe882d704acfc5bacd1.m3u8
-#EXTINF:-1 tvg-id="CAAJ3400016J9" tvg-chno="460" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400016J9_20260421T140420SQUARE.png" group-title="Food & Cooking",The Design Network
+#EXTINF:-1 tvg-id="CAAJ3400016J9" tvg-chno="408" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400016J9_20260421T140420SQUARE.png" group-title="Food & Cooking",The Design Network
 https://jmp2.uk/stvp-CAAJ3400016J9
-#EXTINF:-1 tvg-id="CA4500002UA" tvg-chno="461" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4500002UA_20260804T050240SQUARE.png" group-title="Food & Cooking",The Emeril Lagasse Channel
-https://jmp2.uk/stvp-CA4500002UA
-#EXTINF:-1 tvg-id="64dab9df3d48f40008868091" tvg-chno="462" tvg-logo="https://images.pluto.tv/channels/64dab9df3d48f40008868091/colorLogoPNG.png" group-title="Food & Cooking",The Jamie Oliver Channel
+#EXTINF:-1 tvg-id="64dab9df3d48f40008868091" tvg-chno="409" tvg-logo="https://images.pluto.tv/channels/64dab9df3d48f40008868091/colorLogoPNG.png" group-title="Food & Cooking",The Jamie Oliver Channel
 https://jmp2.uk/plu-64dab9df3d48f40008868091.m3u8
-#EXTINF:-1 tvg-id="67b4b8b47d8025b1610a0a57" tvg-chno="463" tvg-logo="https://images.pluto.tv/channels/67b4b8b47d8025b1610a0a57/colorLogoPNG.png" group-title="Food & Cooking",The Martha Stewart Channel
+#EXTINF:-1 tvg-id="67b4b8b47d8025b1610a0a57" tvg-chno="410" tvg-logo="https://images.pluto.tv/channels/67b4b8b47d8025b1610a0a57/colorLogoPNG.png" group-title="Food & Cooking",The Martha Stewart Channel
 https://jmp2.uk/plu-67b4b8b47d8025b1610a0a57.m3u8
-#EXTINF:-1 tvg-id="6ad7a7be43496b8a1caf7082" tvg-chno="464" tvg-logo="https://images.pluto.tv/channels/6ad7a7be43496b8a1caf7082/colorLogoPNG_1793382170130.png" group-title="Food & Cooking",The Repair Shop
+#EXTINF:-1 tvg-id="6ad7a7be43496b8a1caf7082" tvg-chno="411" tvg-logo="https://images.pluto.tv/channels/6ad7a7be43496b8a1caf7082/colorLogoPNG_1793382170130.png" group-title="Food & Cooking",The Repair Shop
 https://jmp2.uk/plu-6ad7a7be43496b8a1caf7082.m3u8
-#EXTINF:-1 tvg-id="CABB25000248J" tvg-chno="465" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB25000248J_20261116T194158SQUARE.png" group-title="Food & Cooking",This Old House
+#EXTINF:-1 tvg-id="CABB25000248J" tvg-chno="412" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB25000248J_20261116T194158SQUARE.png" group-title="Food & Cooking",This Old House
 https://jmp2.uk/stvp-CABB25000248J
-#EXTINF:-1 tvg-id="6540ff4f7312a40008297b59" tvg-chno="466" tvg-logo="https://images.pluto.tv/channels/6540ff4f7312a40008297b59/colorLogoPNG.png" group-title="Food & Cooking",Tiny House Nation
+#EXTINF:-1 tvg-id="6540ff4f7312a40008297b59" tvg-chno="413" tvg-logo="https://images.pluto.tv/channels/6540ff4f7312a40008297b59/colorLogoPNG.png" group-title="Food & Cooking",Tiny House Nation
 https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8
-#EXTINF:-1 tvg-id="656542ae4261ca00082154a8" tvg-chno="467" tvg-logo="https://images.pluto.tv/channels/656542ae4261ca00082154a8/colorLogoPNG.png" group-title="Food & Cooking",Ultimate Builds
+#EXTINF:-1 tvg-id="656542ae4261ca00082154a8" tvg-chno="414" tvg-logo="https://images.pluto.tv/channels/656542ae4261ca00082154a8/colorLogoPNG.png" group-title="Food & Cooking",Ultimate Builds
 https://jmp2.uk/plu-656542ae4261ca00082154a8.m3u8
-#EXTINF:-1 tvg-id="6532e7fa045c3d0008514ca7" tvg-chno="468" tvg-logo="https://images.pluto.tv/channels/6532e7fa045c3d0008514ca7/colorLogoPNG.png" group-title="Food & Cooking",Warner Bros. TV Sweet Escapes
+#EXTINF:-1 tvg-id="6532e7fa045c3d0008514ca7" tvg-chno="415" tvg-logo="https://images.pluto.tv/channels/6532e7fa045c3d0008514ca7/colorLogoPNG.png" group-title="Food & Cooking",Warner Bros. TV Sweet Escapes
 https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
-#EXTINF:-1 tvg-id="9995117" tvg-chno="469" tvg-logo="https://image.xumo.com/v1/channels/channel/9995117/168x168.png?type=color_onBlack" group-title="Food & Cooking",Xumo Free Food TV
-https://live-content.xumo.com/260/content/XM0UMK8IOI2340/23393755/master.m3u8
+#EXTINF:-1 tvg-id="9995117" tvg-chno="416" tvg-logo="https://image.xumo.com/v1/channels/channel/9995117/168x168.png?type=color_onBlack" group-title="Food & Cooking",Xumo Free Food TV
+https://live-content.xumo.com/2487/content/XM04WAL92SQB25/25780294/master.m3u8
