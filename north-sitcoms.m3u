@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="5f7796e470510900070d4e3d" tvg-chno="5" tvg-logo="https://images.pluto.tv/channels/5f7796e470510900070d4e3d/colorLogoPNG_1731835751688.png" group-title="Sitcoms",Beverly Hillbillies
+#EXTINF:-1 tvg-id="5f7796e470510900070d4e3d" tvg-chno="4" tvg-logo="https://images.pluto.tv/channels/5f7796e470510900070d4e3d/colorLogoPNG_1731835751688.png" group-title="Sitcoms",Beverly Hillbillies
 https://jmp2.uk/plu-5f7796e470510900070d4e3d.m3u8
-#EXTINF:-1 tvg-id="65cf8bdaa25d5e00081e1e5d" tvg-chno="28" tvg-logo="https://images.pluto.tv/channels/65cf8bdaa25d5e00081e1e5d/colorLogoPNG.png" group-title="Sitcoms",Anger Management
+#EXTINF:-1 tvg-id="65cf8bdaa25d5e00081e1e5d" tvg-chno="27" tvg-logo="https://images.pluto.tv/channels/65cf8bdaa25d5e00081e1e5d/colorLogoPNG.png" group-title="Sitcoms",Anger Management
 https://jmp2.uk/plu-65cf8bdaa25d5e00081e1e5d.m3u8
-#EXTINF:-1 tvg-id="65cf8b9328730900087c5324" tvg-chno="29" tvg-logo="https://images.pluto.tv/channels/65cf8b9328730900087c5324/colorLogoPNG.png" group-title="Sitcoms",Are We There Yet?
+#EXTINF:-1 tvg-id="65cf8b9328730900087c5324" tvg-chno="28" tvg-logo="https://images.pluto.tv/channels/65cf8b9328730900087c5324/colorLogoPNG.png" group-title="Sitcoms",Are We There Yet?
 https://jmp2.uk/plu-65cf8b9328730900087c5324.m3u8
 #EXTINF:-1 tvg-id="62bdb7f0db2eb30007376d4d" tvg-chno="33" tvg-logo="https://images.pluto.tv/channels/62bdb7f0db2eb30007376d4d/colorLogoPNG.png" group-title="Sitcoms",Cheers
 https://jmp2.uk/plu-62bdb7f0db2eb30007376d4d.m3u8
@@ -25,35 +25,35 @@ https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8
 https://jmp2.uk/plu-62f4f414c2ba130007f8b24e.m3u8
 #EXTINF:-1 tvg-id="US3700002P0" tvg-chno="48" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700002P0_20260421T143015SQUARE.png" group-title="Sitcoms",Laff More
 https://jmp2.uk/stvp-US3700002P0
-#EXTINF:-1 tvg-id="6132619f9ddaa50007e7dd86" tvg-chno="50" tvg-logo="https://images.pluto.tv/channels/6132619f9ddaa50007e7dd86/colorLogoPNG.png" group-title="Sitcoms",More TV Sitcoms
+#EXTINF:-1 tvg-id="6132619f9ddaa50007e7dd86" tvg-chno="51" tvg-logo="https://images.pluto.tv/channels/6132619f9ddaa50007e7dd86/colorLogoPNG.png" group-title="Sitcoms",More TV Sitcoms
 https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
-#EXTINF:-1 tvg-id="6a315581df0b6d462c18397e" tvg-chno="57" tvg-logo="https://images.pluto.tv/channels/6a315581df0b6d462c18397e/colorLogoPNG_1783520464793.png" group-title="Sitcoms",Pluto TV 90s Hit Comedy
+#EXTINF:-1 tvg-id="6a315581df0b6d462c18397e" tvg-chno="59" tvg-logo="https://images.pluto.tv/channels/6a315581df0b6d462c18397e/colorLogoPNG_1783520464793.png" group-title="Sitcoms",Pluto TV 90s Hit Comedy
 https://jmp2.uk/plu-6a315581df0b6d462c18397e.m3u8
-#EXTINF:-1 tvg-id="62e91af00c43540007f2bb43" tvg-chno="59" tvg-logo="https://images.pluto.tv/channels/62e91af00c43540007f2bb43/colorLogoPNG.png" group-title="Sitcoms",Pluto TV Classic TV Families
+#EXTINF:-1 tvg-id="62e91af00c43540007f2bb43" tvg-chno="61" tvg-logo="https://images.pluto.tv/channels/62e91af00c43540007f2bb43/colorLogoPNG.png" group-title="Sitcoms",Pluto TV Classic TV Families
 https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
-#EXTINF:-1 tvg-id="6a71f490f5f14c2045cd6118" tvg-chno="61" tvg-logo="https://images.pluto.tv/channels/6a71f490f5f14c2045cd6118/colorLogoPNG_1787779574370.png" group-title="Sitcoms",Pluto TV TGIF Comedy
+#EXTINF:-1 tvg-id="6a71f490f5f14c2045cd6118" tvg-chno="63" tvg-logo="https://images.pluto.tv/channels/6a71f490f5f14c2045cd6118/colorLogoPNG_1787779574370.png" group-title="Sitcoms",Pluto TV TGIF Comedy
 https://jmp2.uk/plu-6a71f490f5f14c2045cd6118.m3u8
-#EXTINF:-1 tvg-id="6ad7c302365deb3f0242d25b" tvg-chno="66" tvg-logo="https://images.pluto.tv/channels/6ad7c302365deb3f0242d25b/colorLogoPNG_1792525168637.png" group-title="Sitcoms",Sabrina the Teenage Witch
+#EXTINF:-1 tvg-id="6ad7c302365deb3f0242d25b" tvg-chno="68" tvg-logo="https://images.pluto.tv/channels/6ad7c302365deb3f0242d25b/colorLogoPNG_1792525168637.png" group-title="Sitcoms",Sabrina the Teenage Witch
 https://jmp2.uk/plu-6ad7c302365deb3f0242d25b.m3u8
-#EXTINF:-1 tvg-id="633354b63df9700007f6a1b7" tvg-chno="68" tvg-logo="https://images.pluto.tv/channels/633354b63df9700007f6a1b7/colorLogoPNG.png" group-title="Sitcoms",Sitcom Legends
+#EXTINF:-1 tvg-id="633354b63df9700007f6a1b7" tvg-chno="70" tvg-logo="https://images.pluto.tv/channels/633354b63df9700007f6a1b7/colorLogoPNG.png" group-title="Sitcoms",Sitcom Legends
 https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
-#EXTINF:-1 tvg-id="62e9186f8b685d000773cf58" tvg-chno="72" tvg-logo="https://images.pluto.tv/channels/62e9186f8b685d000773cf58/colorLogoPNG.png" group-title="Sitcoms",Taxi
+#EXTINF:-1 tvg-id="62e9186f8b685d000773cf58" tvg-chno="74" tvg-logo="https://images.pluto.tv/channels/62e9186f8b685d000773cf58/colorLogoPNG.png" group-title="Sitcoms",Taxi
 https://jmp2.uk/plu-62e9186f8b685d000773cf58.m3u8
-#EXTINF:-1 tvg-id="62e9145ec07f2a00070e68dc" tvg-chno="73" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" group-title="Sitcoms",The Andy Griffith Show
+#EXTINF:-1 tvg-id="62e9145ec07f2a00070e68dc" tvg-chno="75" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" group-title="Sitcoms",The Andy Griffith Show
 https://jmp2.uk/plu-62e9145ec07f2a00070e68dc.m3u8
-#EXTINF:-1 tvg-id="6565fefdc917a50008485cc6" tvg-chno="74" tvg-logo="https://images.pluto.tv/channels/6565fefdc917a50008485cc6/colorLogoPNG.png" group-title="Sitcoms",The Beverly Hillbillies
+#EXTINF:-1 tvg-id="6565fefdc917a50008485cc6" tvg-chno="76" tvg-logo="https://images.pluto.tv/channels/6565fefdc917a50008485cc6/colorLogoPNG.png" group-title="Sitcoms",The Beverly Hillbillies
 https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
-#EXTINF:-1 tvg-id="66e2a94d167a8b000813485d" tvg-chno="75" tvg-logo="https://images.pluto.tv/channels/66e2a94d167a8b000813485d/colorLogoPNG.png" group-title="Sitcoms",The Conners
+#EXTINF:-1 tvg-id="66e2a94d167a8b000813485d" tvg-chno="77" tvg-logo="https://images.pluto.tv/channels/66e2a94d167a8b000813485d/colorLogoPNG.png" group-title="Sitcoms",The Conners
 https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8
-#EXTINF:-1 tvg-id="62e91384210bec0007ba714c" tvg-chno="76" tvg-logo="https://images.pluto.tv/channels/62e91384210bec0007ba714c/colorLogoPNG.png" group-title="Sitcoms",The Dick Van Dyke Show
+#EXTINF:-1 tvg-id="62e91384210bec0007ba714c" tvg-chno="78" tvg-logo="https://images.pluto.tv/channels/62e91384210bec0007ba714c/colorLogoPNG.png" group-title="Sitcoms",The Dick Van Dyke Show
 https://jmp2.uk/plu-62e91384210bec0007ba714c.m3u8
-#EXTINF:-1 tvg-id="64ca723a2bc49300081a8966" tvg-chno="78" tvg-logo="https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoPNG.png" group-title="Sitcoms",Three's Company
+#EXTINF:-1 tvg-id="64ca723a2bc49300081a8966" tvg-chno="80" tvg-logo="https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoPNG.png" group-title="Sitcoms",Three's Company
 https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
-#EXTINF:-1 tvg-id="6abab32a198ce62db3f7e54d" tvg-chno="80" tvg-logo="https://images.pluto.tv/channels/6abab32a198ce62db3f7e54d/colorLogoPNG_1790624268181.png" group-title="Sitcoms",TV Land Sitcoms
+#EXTINF:-1 tvg-id="6abab32a198ce62db3f7e54d" tvg-chno="82" tvg-logo="https://images.pluto.tv/channels/6abab32a198ce62db3f7e54d/colorLogoPNG_1790624268181.png" group-title="Sitcoms",TV Land Sitcoms
 https://jmp2.uk/plu-6abab32a198ce62db3f7e54d.m3u8
-#EXTINF:-1 tvg-id="6a8dd1d49547fd4fecc14d86" tvg-chno="81" tvg-logo="https://images.pluto.tv/channels/6a8dd1d49547fd4fecc14d86/colorLogoPNG_1792077640221.png" group-title="Sitcoms",UPN Sitcoms Pluto TV
+#EXTINF:-1 tvg-id="6a8dd1d49547fd4fecc14d86" tvg-chno="83" tvg-logo="https://images.pluto.tv/channels/6a8dd1d49547fd4fecc14d86/colorLogoPNG_1792077640221.png" group-title="Sitcoms",UPN Sitcoms Pluto TV
 https://jmp2.uk/plu-6a8dd1d49547fd4fecc14d86.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089" tvg-chno="159" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b9392625-7499-4aea-b5bb-dff7694fbfb5/CGC_Logo_ForDarkBackgrounds_1500x1000.png" group-title="Sitcoms",Corner Gas
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089/?X-Plex-Token=sowZSx-_m_MfydVUJqyW
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7" tvg-chno="327" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6b38aaa6-5232-47c9-b139-da66586aee88/ThatGirl_Logo_ColorRDX.png" group-title="Sitcoms",That Girl
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7/?X-Plex-Token=sowZSx-_m_MfydVUJqyW
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089" tvg-chno="167" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b9392625-7499-4aea-b5bb-dff7694fbfb5/CGC_Logo_ForDarkBackgrounds_1500x1000.png" group-title="Sitcoms",Corner Gas
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089/?X-Plex-Token=wdzacw7fmq_L7WsKPnsr
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7" tvg-chno="346" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6b38aaa6-5232-47c9-b139-da66586aee88/ThatGirl_Logo_ColorRDX.png" group-title="Sitcoms",That Girl
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e03664c63d8255360a2cd7/?X-Plex-Token=wdzacw7fmq_L7WsKPnsr
