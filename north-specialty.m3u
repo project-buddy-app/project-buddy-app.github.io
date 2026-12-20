@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
 #EXTINF:-1 tvg-id="5f36d726234ce10007784f2a" tvg-chno="23" tvg-logo="https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png" group-title="Specialty",The Bob Ross Channel
 https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be" tvg-chno="244" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="Specialty",FashionTV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=_VC_S6W3qxeqbBUEMEWL
-#EXTINF:-1 tvg-id="63565e744d02930007bf2818" tvg-chno="246" tvg-logo="https://images.pluto.tv/channels/63565e744d02930007bf2818/colorLogoPNG_1731835860429.png" group-title="Specialty",Festive Fireplace
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be" tvg-chno="247" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="Specialty",FashionTV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=XM5xRiikk3yi5KHZ4kMP
+#EXTINF:-1 tvg-id="63565e744d02930007bf2818" tvg-chno="249" tvg-logo="https://images.pluto.tv/channels/63565e744d02930007bf2818/colorLogoPNG_1731835860429.png" group-title="Specialty",Festive Fireplace
 https://jmp2.uk/plu-63565e744d02930007bf2818.m3u8
-#EXTINF:-1 tvg-id="5f8a02476b72230007e62b7d" tvg-chno="300" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Specialty",HSN
+#EXTINF:-1 tvg-id="5f8a02476b72230007e62b7d" tvg-chno="302" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Specialty",HSN
 https://jmp2.uk/plu-5f8a02476b72230007e62b7d.m3u8
 #EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-chno="396" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Specialty",Pluto TV Mistletoe
 https://jmp2.uk/plu-5d9ccd538661290009ecbdb7.m3u8
@@ -19,9 +19,9 @@ https://jmp2.uk/plu-68ee9a999938143525bfc385.m3u8
 https://jmp2.uk/plu-6728c70fc7626f0008b27f52.m3u8
 #EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-chno="449" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79876f8f79d0394ba8982259393e5e32/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260443435_StingrayZENlife_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Zen Life
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
-#EXTINF:-1 tvg-id="CA600002VE" tvg-chno="538" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600002VE_20250630T233024SQUARE.png" group-title="Specialty",ZenLIFE by Stingray
+#EXTINF:-1 tvg-id="CA600002VE" tvg-chno="536" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600002VE_20250630T233024SQUARE.png" group-title="Specialty",ZenLIFE by Stingray
 https://jmp2.uk/stvp-CA600002VE
-#EXTINF:-1 tvg-id="62ea41f42db3220007db97a6" tvg-chno="701" tvg-logo="https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png" group-title="Specialty",Pluto TV Christmas
+#EXTINF:-1 tvg-id="62ea41f42db3220007db97a6" tvg-chno="697" tvg-logo="https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png" group-title="Specialty",Pluto TV Christmas
 https://jmp2.uk/plu-62ea41f42db3220007db97a6.m3u8
-#EXTINF:-1 tvg-id="6ad9030e9cc13e30e3011217" tvg-chno="771" tvg-logo="https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png" group-title="Specialty",Deal Zone
+#EXTINF:-1 tvg-id="6ad9030e9cc13e30e3011217" tvg-chno="767" tvg-logo="https://images.pluto.tv/channels/6ad9030e9cc13e30e3011217/colorLogoPNG_1793196289560.png" group-title="Specialty",Deal Zone
 https://jmp2.uk/plu-6ad9030e9cc13e30e3011217.m3u8
