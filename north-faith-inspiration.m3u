@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="ElevationChurchNetwork.us" tvg-chno="541" tvg-logo="https://i.imgur.com/VosP75g.png" group-title="Faith & Inspiration",Elevation Church Network (1080p)
+#EXTINF:-1 tvg-id="ElevationChurchNetwork.us" tvg-chno="618" tvg-logo="https://i.imgur.com/VosP75g.png" group-title="Faith & Inspiration",Elevation Church Network (1080p)
 https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="99951189" tvg-chno="542" tvg-logo="https://image.xumo.com/v1/channels/channel/99951189/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",FAITHOPE
-https://live-content.xumo.com/1869/content/XM0DIONEMN1AXX/24322161/master.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b" tvg-chno="543" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d32af01-5d94-4992-809c-4dd54b7099ea/judge_faith_White.png" group-title="Faith & Inspiration",Judge Faith
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b/?X-Plex-Token=zDaZ3xio7GSKNQZK_Zt2
-#EXTINF:-1 tvg-id="99991666" tvg-chno="544" tvg-logo="https://image.xumo.com/v1/channels/channel/99991666/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",Xumo Free Christian Christmas
-https://live-content.xumo.com/288/content/XM0AEJ6VX1R800/20855518/remuxed-XUMO-11403/master.m3u8
+#EXTINF:-1 tvg-id="99951189" tvg-chno="619" tvg-logo="https://image.xumo.com/v1/channels/channel/99951189/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",FAITHOPE
+https://live-content.xumo.com/4138/content/XM0Q6HZYOZSMWX/28406760/master.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b" tvg-chno="620" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d32af01-5d94-4992-809c-4dd54b7099ea/judge_faith_White.png" group-title="Faith & Inspiration",Judge Faith
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b/?X-Plex-Token=Hst5XJb4n3BaiJpPLwMq
+#EXTINF:-1 tvg-id="99991666" tvg-chno="621" tvg-logo="https://image.xumo.com/v1/channels/channel/99991666/168x168.png?type=color_onBlack" group-title="Faith & Inspiration",Xumo Free Christian Christmas
+https://live-content.xumo.com/1837/content/XM07Z3IZFZQFDB/22052937/master.m3u8
