@@ -27,12 +27,12 @@ https://jmp2.uk/plu-6ad79d62a4021a92c79545a6.m3u8
 https://jmp2.uk/plu-68bb16a500a2f063fdf89f8c.m3u8
 #EXTINF:-1 tvg-id="68bb16e7f89c82a68bcc4397" tvg-chno="560" tvg-logo="https://images.pluto.tv/channels/68bb16e7f89c82a68bcc4397/colorLogoPNG_1758697632132.png" group-title="Food & Cooking",Chip & Jo: Feels Like Home by Magnolia Network
 https://jmp2.uk/plu-68bb16e7f89c82a68bcc4397.m3u8
-#EXTINF:-1 tvg-id="cookscountrychannel_ccch_US" tvg-chno="561" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/CCCH/resized_fa89f681671dd58e5d9a95bf122c5f83dedffa03bf2aff908133bd62b8d458cb_697cfe76ba50075430eaccaf1080jpg_400_225.png" group-title="Food & Cooking",Cook's Country Channel
+#EXTINF:-1 tvg-id="cookscountrychannel_ccch_US" tvg-chno="561" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/CCCH/resized_2fa232952c8bdb6e8e144c91d5ed6f66fa5a8f824c51b36e1d9abc1d36f6de7e_65baabdc2bf4bd00013af7271080jpg_400_225.png" group-title="Food & Cooking",Cook's Country Channel
 https://amg01420-amg01420c5-lg-us-5093.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-cookscountrychannel-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="CookingChannel.us" tvg-chno="562" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" group-title="Food & Cooking",Cooking Channel (720p)
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda" tvg-chno="563" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/cooking-panda.png" group-title="Food & Cooking",Cooking Panda
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda/?X-Plex-Token=6Uvba6CdrdzLdFJxxW9W
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda/?X-Plex-Token=PqjrmsffnRxX6Qyee3H2
 #EXTINF:-1 tvg-id="CA2600004XW" tvg-chno="564" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2600004XW_20251209T013610SQUARE.png" group-title="Food & Cooking",CraftsyTV
 https://jmp2.uk/stvp-CA2600004XW
 #EXTINF:-1 tvg-id="CA14000028T" tvg-chno="565" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA14000028T_20261130T210257SQUARE.png" group-title="Food & Cooking",CTV @ Home
@@ -62,7 +62,7 @@ https://jmp2.uk/stvp-CABB2500030GT
 #EXTINF:-1 tvg-id="62e91b5ca909cb0008114ae4" tvg-chno="577" tvg-logo="https://images.pluto.tv/channels/62e91b5ca909cb0008114ae4/colorLogoPNG.png" group-title="Food & Cooking",Leave it to Bryan
 https://jmp2.uk/plu-62e91b5ca909cb0008114ae4.m3u8
 #EXTINF:-1 tvg-id="99951151" tvg-chno="578" tvg-logo="https://image.xumo.com/v1/channels/channel/99951151/168x168.png?type=color_onBlack" group-title="Food & Cooking",Lidia's Kitchen
-https://live-content.xumo.com/2064/content/XM05R18N6FXRMK/23077998/master.m3u8
+https://live-content.xumo.com/2064/content/XM08BG707J77EH/24135710/master.m3u8
 #EXTINF:-1 tvg-id="USBC4400005HY" tvg-chno="579" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400005HY_20260421T143117SQUARE.png" group-title="Food & Cooking",Localish
 https://jmp2.uk/stvp-USBC4400005HY
 #EXTINF:-1 tvg-id="US300067FX" tvg-chno="580" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300067FX_20260929T044359SQUARE.png" group-title="Food & Cooking",Million Dollar Dream Home
@@ -70,7 +70,7 @@ https://jmp2.uk/stvp-US300067FX
 #EXTINF:-1 tvg-id="USBB40000028E" tvg-chno="581" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB40000028E_20250325T014929SQUARE.png" group-title="Food & Cooking",NBC LX Home
 https://jmp2.uk/stvp-USBB40000028E
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac" tvg-chno="582" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" group-title="Food & Cooking",NEW KFOOD
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=6Uvba6CdrdzLdFJxxW9W
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b9f5a3d60e5dd29263c7ac/?X-Plex-Token=PqjrmsffnRxX6Qyee3H2
 #EXTINF:-1 tvg-id="66ff0cf663292d0008320cf8" tvg-chno="583" tvg-logo="https://images.pluto.tv/channels/66ff0cf663292d0008320cf8/colorLogoPNG.png" group-title="Food & Cooking",No Reservations
 https://jmp2.uk/plu-66ff0cf663292d0008320cf8.m3u8
 #EXTINF:-1 tvg-id="CABD1700001QB" tvg-chno="584" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1700001QB_20261218T192104SQUARE.png" group-title="Food & Cooking",PBS Antiques Roadshow
@@ -116,4 +116,4 @@ https://jmp2.uk/plu-656542ae4261ca00082154a8.m3u8
 #EXTINF:-1 tvg-id="6532e7fa045c3d0008514ca7" tvg-chno="604" tvg-logo="https://images.pluto.tv/channels/6532e7fa045c3d0008514ca7/colorLogoPNG.png" group-title="Food & Cooking",Warner Bros. TV Sweet Escapes
 https://jmp2.uk/plu-6532e7fa045c3d0008514ca7.m3u8
 #EXTINF:-1 tvg-id="9995117" tvg-chno="605" tvg-logo="https://image.xumo.com/v1/channels/channel/9995117/168x168.png?type=color_onBlack" group-title="Food & Cooking",Xumo Free Food TV
-https://live-content.xumo.com/272/content/XM0SUK78LL8Z0G/27154793/master.m3u8
+https://live-content.xumo.com/272/content/XM02QPJICYUCSG/27154801/master.m3u8
