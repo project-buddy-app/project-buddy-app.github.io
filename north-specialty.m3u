@@ -1,51 +1,51 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
 #EXTINF:-1 tvg-id="5f36d726234ce10007784f2a" tvg-chno="23" tvg-logo="https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png" group-title="Specialty",The Bob Ross Channel
 https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
-#EXTINF:-1 tvg-id="CA1400020K2" tvg-chno="214" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400020K2_20260421T140333SQUARE.png&h=250" group-title="Specialty",Beach Bonfire Vibes
+#EXTINF:-1 tvg-id="CA1400020K2" tvg-chno="214" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400020K2_20260421T140333SQUARE.png" group-title="Specialty",Beach Bonfire Vibes
 https://jmp2.uk/stvp-CA1400020K2
-#EXTINF:-1 tvg-id="CA1500003ZR" tvg-chno="236" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1500003ZR_20260421T140337SQUARE.png&h=250" group-title="Specialty",Campfire Vibes
+#EXTINF:-1 tvg-id="CA1500003ZR" tvg-chno="236" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1500003ZR_20260421T140337SQUARE.png" group-title="Specialty",Campfire Vibes
 https://jmp2.uk/stvp-CA1500003ZR
-#EXTINF:-1 tvg-id="CA3600002E6" tvg-chno="246" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600002E6_20261102T091304SQUARE.png&h=250" group-title="Specialty",Christmas Vibes
+#EXTINF:-1 tvg-id="CA3600002E6" tvg-chno="246" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600002E6_20261102T091304SQUARE.png" group-title="Specialty",Christmas Vibes
 https://jmp2.uk/stvp-CA3600002E6
-#EXTINF:-1 tvg-id="CA2900005KG" tvg-chno="260" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900005KG_20260421T140401SQUARE.png&h=250" group-title="Specialty",Cozy Vibes
+#EXTINF:-1 tvg-id="CA2900005KG" tvg-chno="260" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA2900005KG_20260421T140401SQUARE.png" group-title="Specialty",Cozy Vibes
 https://jmp2.uk/stvp-CA2900005KG
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be" tvg-chno="292" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="Specialty",FashionTV
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=sKT1vHqoB47Neax3d5uh
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=kzBjefPgo1Fi4teZUksQ
 #EXTINF:-1 tvg-id="63565e744d02930007bf2818" tvg-chno="295" tvg-logo="https://images.pluto.tv/channels/63565e744d02930007bf2818/colorLogoPNG_1731835860429.png" group-title="Specialty",Festive Fireplace
 https://jmp2.uk/plu-63565e744d02930007bf2818.m3u8
-#EXTINF:-1 tvg-id="CABB260002016" tvg-chno="299" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB260002016_20260421T140519SQUARE.png&h=250" group-title="Specialty",Fireplace Vibes
+#EXTINF:-1 tvg-id="CABB260002016" tvg-chno="299" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABB260002016_20260421T140519SQUARE.png" group-title="Specialty",Fireplace Vibes
 https://jmp2.uk/stvp-CABB260002016
-#EXTINF:-1 tvg-id="CA3600003WG" tvg-chno="346" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600003WG_20261102T091310SQUARE.png&h=250" group-title="Specialty",Holiday Fireplace Vibes
+#EXTINF:-1 tvg-id="CA3600003WG" tvg-chno="346" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3600003WG_20261102T091310SQUARE.png" group-title="Specialty",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-CA3600003WG
 #EXTINF:-1 tvg-id="5f8a02476b72230007e62b7d" tvg-chno="351" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Specialty",HSN
 https://jmp2.uk/plu-5f8a02476b72230007e62b7d.m3u8
-#EXTINF:-1 tvg-id="CA140001684" tvg-chno="366" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA140001684_20260609T034632SQUARE.png&h=250" group-title="Specialty",Island Vibes
+#EXTINF:-1 tvg-id="CA140001684" tvg-chno="366" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA140001684_20260609T034632SQUARE.png" group-title="Specialty",Island Vibes
 https://jmp2.uk/stvp-CA140001684
-#EXTINF:-1 tvg-id="USBB1000002TK" tvg-chno="395" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000002TK_20260421T142928SQUARE.png&h=250" group-title="Specialty",Loupe 4K
+#EXTINF:-1 tvg-id="USBB1000002TK" tvg-chno="394" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000002TK_20260421T142928SQUARE.png" group-title="Specialty",Loupe 4K
 https://jmp2.uk/stvp-USBB1000002TK
-#EXTINF:-1 tvg-id="CA29000043R" tvg-chno="399" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000043R_20260421T140357SQUARE.png&h=250" group-title="Specialty",Luxe Fireplace Vibes
+#EXTINF:-1 tvg-id="CA29000043R" tvg-chno="398" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA29000043R_20260421T140357SQUARE.png" group-title="Specialty",Luxe Fireplace Vibes
 https://jmp2.uk/stvp-CA29000043R
-#EXTINF:-1 tvg-id="CA7000015K" tvg-chno="432" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA7000015K_20260727T081657SQUARE.png&h=250" group-title="Specialty",Ocean Vibes
+#EXTINF:-1 tvg-id="CA7000015K" tvg-chno="431" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA7000015K_20260727T081657SQUARE.png" group-title="Specialty",Ocean Vibes
 https://jmp2.uk/stvp-CA7000015K
-#EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-chno="453" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Specialty",Pluto TV Mistletoe
+#EXTINF:-1 tvg-id="5d9ccd538661290009ecbdb7" tvg-chno="452" tvg-logo="https://images.pluto.tv/channels/5d9ccd538661290009ecbdb7/colorLogoPNG_1793983999979.png" group-title="Specialty",Pluto TV Mistletoe
 https://jmp2.uk/plu-5d9ccd538661290009ecbdb7.m3u8
-#EXTINF:-1 tvg-id="5bdcdf1e851dd5632e2c11d1" tvg-chno="465" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Specialty",QVC
+#EXTINF:-1 tvg-id="5bdcdf1e851dd5632e2c11d1" tvg-chno="464" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Specialty",QVC
 https://jmp2.uk/plu-5bdcdf1e851dd5632e2c11d1.m3u8
-#EXTINF:-1 tvg-id="67817323dd7846fe546940dd" tvg-chno="466" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Specialty",QVC2
+#EXTINF:-1 tvg-id="67817323dd7846fe546940dd" tvg-chno="465" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Specialty",QVC2
 https://jmp2.uk/plu-67817323dd7846fe546940dd.m3u8
-#EXTINF:-1 tvg-id="CA1400015BB" tvg-chno="469" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400015BB_20260421T140320SQUARE.png&h=250" group-title="Specialty",Rainy Day Vibes
+#EXTINF:-1 tvg-id="CA1400015BB" tvg-chno="468" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400015BB_20260421T140320SQUARE.png" group-title="Specialty",Rainy Day Vibes
 https://jmp2.uk/stvp-CA1400015BB
-#EXTINF:-1 tvg-id="68ee9a999938143525bfc385" tvg-chno="489" tvg-logo="https://images.pluto.tv/channels/68ee9a999938143525bfc385/colorLogoPNG_1760999630595.png" group-title="Specialty",Shop LC
+#EXTINF:-1 tvg-id="68ee9a999938143525bfc385" tvg-chno="488" tvg-logo="https://images.pluto.tv/channels/68ee9a999938143525bfc385/colorLogoPNG_1760999630595.png" group-title="Specialty",Shop LC
 https://jmp2.uk/plu-68ee9a999938143525bfc385.m3u8
-#EXTINF:-1 tvg-id="6728c70fc7626f0008b27f52" tvg-chno="509" tvg-logo="https://images.pluto.tv/channels/6728c70fc7626f0008b27f52/colorLogoPNG_1731835968597.png" group-title="Specialty",Stingray Holidayscapes
+#EXTINF:-1 tvg-id="6728c70fc7626f0008b27f52" tvg-chno="508" tvg-logo="https://images.pluto.tv/channels/6728c70fc7626f0008b27f52/colorLogoPNG_1731835968597.png" group-title="Specialty",Stingray Holidayscapes
 https://jmp2.uk/plu-6728c70fc7626f0008b27f52.m3u8
-#EXTINF:-1 tvg-id="CABD1200032N6" tvg-chno="511" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200032N6_20250630T232956SQUARE.png&h=250" group-title="Specialty",Stingray Spa
+#EXTINF:-1 tvg-id="CABD1200032N6" tvg-chno="510" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200032N6_20250630T232956SQUARE.png" group-title="Specialty",Stingray Spa
 https://jmp2.uk/stvp-CABD1200032N6
-#EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-chno="512" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79876f8f79d0394ba8982259393e5e32/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260443435_StingrayZENlife_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Zen Life
+#EXTINF:-1 tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-chno="511" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79876f8f79d0394ba8982259393e5e32/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260443435_StingrayZENlife_HUDlogo_centered_260x147.png" group-title="Specialty",Stingray Zen Life
 https://jmp2.uk/rok-79876f8f79d0394ba8982259393e5e32.m3u8
-#EXTINF:-1 tvg-id="CA14000193D" tvg-chno="513" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA14000193D_20260421T140328SQUARE.png&h=250" group-title="Specialty",Storm Vibes
+#EXTINF:-1 tvg-id="CA14000193D" tvg-chno="512" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA14000193D_20260421T140328SQUARE.png" group-title="Specialty",Storm Vibes
 https://jmp2.uk/stvp-CA14000193D
-#EXTINF:-1 tvg-id="CA600002VE" tvg-chno="637" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600002VE_20250630T233024SQUARE.png&h=250" group-title="Specialty",ZenLIFE by Stingray
+#EXTINF:-1 tvg-id="CA600002VE" tvg-chno="638" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA600002VE_20250630T233024SQUARE.png" group-title="Specialty",ZenLIFE by Stingray
 https://jmp2.uk/stvp-CA600002VE
 #EXTINF:-1 tvg-id="62ea41f42db3220007db97a6" tvg-chno="830" tvg-logo="https://images.pluto.tv/channels/62ea41f42db3220007db97a6/colorLogoPNG_1796165267370.png" group-title="Specialty",Pluto TV Christmas
 https://jmp2.uk/plu-62ea41f42db3220007db97a6.m3u8
