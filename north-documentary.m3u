@@ -1,8 +1,4 @@
 #EXTM3U x-tvg-url="https://project-buddy-app.github.io/north-epg.xml"
-#EXTINF:-1 tvg-id="US3900002Q7" tvg-chno="116" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3900002Q7_20260421T143914.png" group-title="Documentary",10TV
-https://jmp2.uk/stvp-US3900002Q7
-#EXTINF:-1 tvg-id="USBD3300003ZH" tvg-chno="117" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3300003ZH_20260421T144200.png" group-title="Documentary",11ALIVE
-https://jmp2.uk/stvp-USBD3300003ZH
 #EXTINF:-1 tvg-id="66b646f9cd0d3100086af83c" tvg-chno="118" tvg-logo="https://images.pluto.tv/channels/66b646f9cd0d3100086af83c/colorLogoPNG.png" group-title="Documentary",60 Minutes
 https://jmp2.uk/plu-66b646f9cd0d3100086af83c.m3u8
 #EXTINF:-1 tvg-id="USBD27000156I" tvg-chno="119" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD27000156I_20260303T070409SQUARE.png" group-title="Documentary",Alone By History
@@ -46,7 +42,7 @@ http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-id="USBD35000428O" tvg-chno="138" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000428O_20260915T035209SQUARE.png" group-title="Documentary",History 365
 https://jmp2.uk/stvp-USBD35000428O
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f50" tvg-chno="139" tvg-logo="https://provider-static.plex.tv/epg/cms/production/122cb7c8-2f6f-429a-8299-e89d9e632925/HistoryHit_Rectangle_colour_1500x1000_logo.png" group-title="Documentary",History Hit
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f50/?X-Plex-Token=kzBjefPgo1Fi4teZUksQ
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f50/?X-Plex-Token=U2noTthPJtf5V3gmVkv6
 #EXTINF:-1 tvg-id="6ad7a1a6887970b5070d3994" tvg-chno="140" tvg-logo="https://images.pluto.tv/channels/6ad7a1a6887970b5070d3994/colorLogoPNG_1793382321239.png" group-title="Documentary",How To
 https://jmp2.uk/plu-6ad7a1a6887970b5070d3994.m3u8
 #EXTINF:-1 tvg-id="99951484" tvg-chno="141" tvg-logo="https://image.xumo.com/v1/channels/channel/99951484/168x168.png?type=color_onBlack" group-title="Documentary",Ice Road Truckers by History
@@ -101,30 +97,30 @@ https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 https://jmp2.uk/stvp-USBC2400024FN
 #EXTINF:-1 tvg-id="USBA3000043LH" tvg-chno="166" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000043LH_20260907T200450SQUARE.png" group-title="Documentary",Samsung Wild Life
 https://jmp2.uk/stvp-USBA3000043LH
-#EXTINF:-1 tvg-id="99951591" tvg-chno="167" tvg-logo="https://image.xumo.com/v1/channels/channel/99951591/168x168.png?type=color_onBlack" group-title="Documentary",Secrets of War
-https://live-content.xumo.com/4532/content/XM0WB0CZGV50B7/29666423/master.m3u8
-#EXTINF:-1 tvg-id="5f21ea08007a49000762d349" tvg-chno="168" tvg-logo="https://images.pluto.tv/channels/5f21ea08007a49000762d349/colorLogoPNG.png" group-title="Documentary",Smithsonian Channel Selects
+#EXTINF:-1 tvg-id="5f21ea08007a49000762d349" tvg-chno="167" tvg-logo="https://images.pluto.tv/channels/5f21ea08007a49000762d349/colorLogoPNG.png" group-title="Documentary",Smithsonian Channel Selects
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
-#EXTINF:-1 tvg-id="US52000010Y" tvg-chno="169" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US52000010Y_20260421T141805SQUARE.png" group-title="Documentary",StarTalk
+#EXTINF:-1 tvg-id="US52000010Y" tvg-chno="168" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US52000010Y_20260421T141805SQUARE.png" group-title="Documentary",StarTalk
 https://jmp2.uk/stvp-US52000010Y
-#EXTINF:-1 tvg-id="US4100031FK" tvg-chno="170" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100031FK_20260421T141732SQUARE.png" group-title="Documentary",The Incredible Dr. Pol
+#EXTINF:-1 tvg-id="US4100031FK" tvg-chno="169" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100031FK_20260421T141732SQUARE.png" group-title="Documentary",The Incredible Dr. Pol
 https://jmp2.uk/stvp-US4100031FK
-#EXTINF:-1 tvg-id="CABC2300001X9" tvg-chno="171" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300001X9_20250523T232007SQUARE.png" group-title="Documentary",The Jack Hanna Channel
+#EXTINF:-1 tvg-id="CABC2300001X9" tvg-chno="170" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300001X9_20250523T232007SQUARE.png" group-title="Documentary",The Jack Hanna Channel
 https://jmp2.uk/stvp-CABC2300001X9
-#EXTINF:-1 tvg-id="CA50000031X" tvg-chno="172" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA50000031X_20260324T032412SQUARE.png" group-title="Documentary",The Yorkshire Vet
+#EXTINF:-1 tvg-id="CA50000031X" tvg-chno="171" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA50000031X_20260324T032412SQUARE.png" group-title="Documentary",The Yorkshire Vet
 https://jmp2.uk/stvp-CA50000031X
-#EXTINF:-1 tvg-id="6aab1ef220ec28a21adca712" tvg-chno="173" tvg-logo="https://images.pluto.tv/channels/6aab1ef220ec28a21adca712/colorLogoPNG_1791210850118.png" group-title="Documentary",Torque by History
+#EXTINF:-1 tvg-id="6aab1ef220ec28a21adca712" tvg-chno="172" tvg-logo="https://images.pluto.tv/channels/6aab1ef220ec28a21adca712/colorLogoPNG_1791210850118.png" group-title="Documentary",Torque by History
 https://jmp2.uk/plu-6aab1ef220ec28a21adca712.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-614398a08f30fa61e0da7c97" tvg-chno="174" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f37684ab-5eb6-48dd-8999-fbb6345689d4/1500x1000-DarkBG.png" group-title="Documentary",True History
-https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-614398a08f30fa61e0da7c97/?X-Plex-Token=kzBjefPgo1Fi4teZUksQ
-#EXTINF:-1 tvg-id="US900001CX" tvg-chno="175" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US900001CX_20260421T141810SQUARE.png" group-title="Documentary",Universe: Mysteries Solved
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-614398a08f30fa61e0da7c97" tvg-chno="173" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f37684ab-5eb6-48dd-8999-fbb6345689d4/1500x1000-DarkBG.png" group-title="Documentary",True History
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-614398a08f30fa61e0da7c97/?X-Plex-Token=U2noTthPJtf5V3gmVkv6
+#EXTINF:-1 tvg-id="US900001CX" tvg-chno="174" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US900001CX_20260421T141810SQUARE.png" group-title="Documentary",Universe: Mysteries Solved
 https://jmp2.uk/stvp-US900001CX
-#EXTINF:-1 tvg-id="CAAJ3400007TS" tvg-chno="176" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400007TS_20260421T140158SQUARE.png" group-title="Documentary",WeatherSpy
+#EXTINF:-1 tvg-id="USBC600008HZ" tvg-chno="175" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600008HZ_20261125T214031.png" group-title="Documentary",Very Pennsylvania by WGAL
+https://jmp2.uk/stvp-USBC600008HZ
+#EXTINF:-1 tvg-id="USBC3600016PW" tvg-chno="176" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600016PW_20260727T081016.png" group-title="Documentary",Very South Florida by WPBF
+https://jmp2.uk/stvp-USBC3600016PW
+#EXTINF:-1 tvg-id="CAAJ3400007TS" tvg-chno="177" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400007TS_20260421T140158SQUARE.png" group-title="Documentary",WeatherSpy
 https://jmp2.uk/stvp-CAAJ3400007TS
-#EXTINF:-1 tvg-id="US3800007CR" tvg-chno="177" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3800007CR_20260421T141712SQUARE.png" group-title="Documentary",WildEarth
+#EXTINF:-1 tvg-id="US3800007CR" tvg-chno="178" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3800007CR_20260421T141712SQUARE.png" group-title="Documentary",WildEarth
 https://jmp2.uk/stvp-US3800007CR
-#EXTINF:-1 tvg-id="USBC1000013YH" tvg-chno="178" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000013YH_20261125T214211.png" group-title="Documentary",WSB Atlanta
-https://jmp2.uk/stvp-USBC1000013YH
 #EXTINF:-1 tvg-id="CABC2300002VB" tvg-chno="179" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC2300002VB_20250630T233021SQUARE.png" group-title="Documentary",Xplore
 https://jmp2.uk/stvp-CABC2300002VB
 #EXTINF:-1 tvg-id="6000a6f4c3f8550008fc9b91" tvg-chno="180" tvg-logo="https://images.pluto.tv/channels/6000a6f4c3f8550008fc9b91/colorLogoPNG_1767745185882.png" group-title="Documentary",Xtreme Outdoor by HISTORY
